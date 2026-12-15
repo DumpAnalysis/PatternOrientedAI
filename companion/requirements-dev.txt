@@ -1,0 +1,3 @@
+# Optional release-audit dependencies only; runnable examples use stdlib.
+jsonschema==4.26.0
+PyYAML==6.0.3

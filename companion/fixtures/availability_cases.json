@@ -1,0 +1,75 @@
+{
+  "profile": "poai/4",
+  "record_type": "availability_cases",
+  "cases": [
+    {
+      "case_id": "A2-LATE",
+      "cutoff": 120,
+      "target_id": "feature",
+      "nodes": [
+        {
+          "node_id": "export-1",
+          "available_at": 20,
+          "dependencies": []
+        },
+        {
+          "node_id": "late-message",
+          "available_at": 180,
+          "dependencies": []
+        },
+        {
+          "node_id": "feature",
+          "available_at": 20,
+          "dependencies": [
+            "export-1",
+            "late-message"
+          ]
+        }
+      ],
+      "expected_state": "refuted",
+      "expected_required_at": 180
+    },
+    {
+      "case_id": "A2-IN-TIME",
+      "cutoff": 120,
+      "target_id": "feature",
+      "nodes": [
+        {
+          "node_id": "export-1",
+          "available_at": 20,
+          "dependencies": []
+        },
+        {
+          "node_id": "feature",
+          "available_at": 25,
+          "dependencies": [
+            "export-1"
+          ]
+        }
+      ],
+      "expected_state": "supported",
+      "expected_required_at": 25
+    },
+    {
+      "case_id": "A2-UNKNOWN",
+      "cutoff": 120,
+      "target_id": "feature",
+      "nodes": [
+        {
+          "node_id": "export-1",
+          "available_at": null,
+          "dependencies": []
+        },
+        {
+          "node_id": "feature",
+          "available_at": 25,
+          "dependencies": [
+            "export-1"
+          ]
+        }
+      ],
+      "expected_state": "unresolved",
+      "expected_required_at": null
+    }
+  ]
+}

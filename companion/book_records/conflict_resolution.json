@@ -1,0 +1,14 @@
+{
+  "profile": "poai/4",
+  "record_type": "conflict_resolution",
+  "resolution_record_id": "resolution-conflict-1",
+  "resolution_policy_id": "policy-scope-v1",
+  "predecessor_assessment_id": "assessment-conflict-1",
+  "outcome_assessment_id": "assessment-conflict-2",
+  "outcome": "retain_unresolved",
+  "evidence_ids": [
+    "E-SUPPORT-5",
+    "E-DEFEAT-5"
+  ],
+  "reason_id": "no-controlling-evidence"
+}

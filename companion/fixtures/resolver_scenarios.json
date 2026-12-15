@@ -1,0 +1,233 @@
+{
+  "profile": "poai/4",
+  "record_type": "resolver_scenarios",
+  "resolver_version": "2.0",
+  "scenarios": [
+    {
+      "fixture_id": "wrong-release",
+      "records": [
+        {
+          "record_id": "M",
+          "kind": "memory",
+          "revision": "1",
+          "validity": "valid",
+          "next_reference": {
+            "target_id": "R",
+            "expected_kind": "report",
+            "expected_revision": "1"
+          },
+          "scope": null,
+          "question_id": null,
+          "recorded_bearing": "undetermined"
+        },
+        {
+          "record_id": "R",
+          "kind": "report",
+          "revision": "1",
+          "validity": "valid",
+          "next_reference": {
+            "target_id": "D4",
+            "expected_kind": "source",
+            "expected_revision": "1"
+          },
+          "scope": null,
+          "question_id": null,
+          "recorded_bearing": "undetermined"
+        },
+        {
+          "record_id": "D4",
+          "kind": "source",
+          "revision": "1",
+          "validity": "valid",
+          "next_reference": null,
+          "scope": {
+            "product": "Meridian",
+            "release": "4",
+            "configuration": "default"
+          },
+          "question_id": "offline_export",
+          "recorded_bearing": "supports"
+        }
+      ]
+    },
+    {
+      "fixture_id": "applicable-source",
+      "records": [
+        {
+          "record_id": "M",
+          "kind": "memory",
+          "revision": "1",
+          "validity": "valid",
+          "next_reference": {
+            "target_id": "R",
+            "expected_kind": "report",
+            "expected_revision": "1"
+          },
+          "scope": null,
+          "question_id": null,
+          "recorded_bearing": "undetermined"
+        },
+        {
+          "record_id": "R",
+          "kind": "report",
+          "revision": "1",
+          "validity": "valid",
+          "next_reference": {
+            "target_id": "D5",
+            "expected_kind": "source",
+            "expected_revision": "1"
+          },
+          "scope": null,
+          "question_id": null,
+          "recorded_bearing": "undetermined"
+        },
+        {
+          "record_id": "D5",
+          "kind": "source",
+          "revision": "1",
+          "validity": "valid",
+          "next_reference": null,
+          "scope": {
+            "product": "Meridian",
+            "release": "5",
+            "configuration": "default"
+          },
+          "question_id": "offline_export",
+          "recorded_bearing": "supports"
+        }
+      ]
+    },
+    {
+      "fixture_id": "cycle",
+      "records": [
+        {
+          "record_id": "M",
+          "kind": "memory",
+          "revision": "1",
+          "validity": "valid",
+          "next_reference": {
+            "target_id": "R",
+            "expected_kind": "report",
+            "expected_revision": "1"
+          },
+          "scope": null,
+          "question_id": null,
+          "recorded_bearing": "undetermined"
+        },
+        {
+          "record_id": "R",
+          "kind": "report",
+          "revision": "1",
+          "validity": "valid",
+          "next_reference": {
+            "target_id": "M",
+            "expected_kind": "memory",
+            "expected_revision": "1"
+          },
+          "scope": null,
+          "question_id": null,
+          "recorded_bearing": "undetermined"
+        },
+        {
+          "record_id": "D4",
+          "kind": "source",
+          "revision": "1",
+          "validity": "valid",
+          "next_reference": null,
+          "scope": {
+            "product": "Meridian",
+            "release": "4",
+            "configuration": "default"
+          },
+          "question_id": "offline_export",
+          "recorded_bearing": "supports"
+        }
+      ]
+    },
+    {
+      "fixture_id": "conflict",
+      "records": [
+        {
+          "record_id": "D5-YES",
+          "kind": "source",
+          "revision": "1",
+          "validity": "valid",
+          "next_reference": null,
+          "scope": {
+            "product": "Meridian",
+            "release": "5",
+            "configuration": "default"
+          },
+          "question_id": "offline_export",
+          "recorded_bearing": "supports"
+        },
+        {
+          "record_id": "D5-NO",
+          "kind": "source",
+          "revision": "1",
+          "validity": "valid",
+          "next_reference": null,
+          "scope": {
+            "product": "Meridian",
+            "release": "5",
+            "configuration": "default"
+          },
+          "question_id": "offline_export",
+          "recorded_bearing": "contradicts"
+        }
+      ]
+    },
+    {
+      "fixture_id": "contrary-source",
+      "records": [
+        {
+          "record_id": "D5-NO",
+          "kind": "source",
+          "revision": "1",
+          "validity": "valid",
+          "next_reference": null,
+          "scope": {
+            "product": "Meridian",
+            "release": "5",
+            "configuration": "default"
+          },
+          "question_id": "offline_export",
+          "recorded_bearing": "contradicts"
+        }
+      ]
+    },
+    {
+      "fixture_id": "mixed-sources",
+      "records": [
+        {
+          "record_id": "D4",
+          "kind": "source",
+          "revision": "1",
+          "validity": "valid",
+          "next_reference": null,
+          "scope": {
+            "product": "Meridian",
+            "release": "4",
+            "configuration": "default"
+          },
+          "question_id": "offline_export",
+          "recorded_bearing": "supports"
+        },
+        {
+          "record_id": "D5",
+          "kind": "source",
+          "revision": "1",
+          "validity": "valid",
+          "next_reference": null,
+          "scope": {
+            "product": "Meridian",
+            "release": "5",
+            "configuration": "default"
+          },
+          "question_id": "offline_export",
+          "recorded_bearing": "supports"
+        }
+      ]
+    }
+  ]
+}

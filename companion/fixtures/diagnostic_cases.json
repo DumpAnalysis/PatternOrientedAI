@@ -1,0 +1,378 @@
+{
+  "profile": "poai/4",
+  "record_type": "diagnostic_cases",
+  "checker_id": "restricted-wait-cycle/3",
+  "claim": "claimed members persist in a closed cycle",
+  "cases": [
+    {
+      "complete_capture": false,
+      "exclusive_owner_released": true,
+      "release_requires_owner_progress": true,
+      "waits": [
+        {
+          "thread": "T1",
+          "resource": "L2"
+        },
+        {
+          "thread": "T2",
+          "resource": "L1"
+        }
+      ],
+      "ownership": [],
+      "escape_threads": [],
+      "external_progress": [],
+      "capture_id": "D32-CAP-01",
+      "expected_state": "unresolved",
+      "process_id": "PROC-32",
+      "claim_threads": [
+        "T1",
+        "T2"
+      ],
+      "interval_start": 0,
+      "interval_end": 10,
+      "expected_reason": "capture_incomplete"
+    },
+    {
+      "complete_capture": true,
+      "exclusive_owner_released": true,
+      "release_requires_owner_progress": true,
+      "waits": [
+        {
+          "thread": "T1",
+          "resource": "L2"
+        },
+        {
+          "thread": "T2",
+          "resource": "L1"
+        }
+      ],
+      "ownership": [
+        {
+          "resource": "L1",
+          "owner": "T1"
+        },
+        {
+          "resource": "L2",
+          "owner": "T2"
+        }
+      ],
+      "escape_threads": [],
+      "external_progress": [],
+      "capture_id": "D32-CAP-02",
+      "expected_state": "supported",
+      "process_id": "PROC-32",
+      "claim_threads": [
+        "T1",
+        "T2"
+      ],
+      "interval_start": 0,
+      "interval_end": 10,
+      "expected_reason": "restricted_closed_cycle"
+    },
+    {
+      "complete_capture": true,
+      "exclusive_owner_released": true,
+      "release_requires_owner_progress": true,
+      "waits": [
+        {
+          "thread": "T1",
+          "resource": "L2"
+        },
+        {
+          "thread": "T2",
+          "resource": "L1"
+        }
+      ],
+      "ownership": [
+        {
+          "resource": "L1",
+          "owner": "T1"
+        },
+        {
+          "resource": "L2",
+          "owner": "T2"
+        }
+      ],
+      "escape_threads": [
+        "T2"
+      ],
+      "external_progress": [],
+      "capture_id": "D32-CAP-03",
+      "expected_state": "inapplicable",
+      "process_id": "PROC-32",
+      "claim_threads": [
+        "T1",
+        "T2"
+      ],
+      "interval_start": 0,
+      "interval_end": 10,
+      "expected_reason": "known_timeout_or_escape"
+    },
+    {
+      "complete_capture": true,
+      "exclusive_owner_released": true,
+      "release_requires_owner_progress": true,
+      "waits": [
+        {
+          "thread": "T1",
+          "resource": "L2"
+        }
+      ],
+      "ownership": [
+        {
+          "resource": "L2",
+          "owner": "T2"
+        }
+      ],
+      "escape_threads": [],
+      "external_progress": [
+        {
+          "event_id": "D32-EV-04-RESPONSE",
+          "capture_id": "D32-CAP-04",
+          "process_id": "PROC-32",
+          "event_at": 4,
+          "event": "response_completed",
+          "thread": "T2",
+          "resource": "R1"
+        },
+        {
+          "event_id": "D32-EV-04-RELEASE",
+          "capture_id": "D32-CAP-04",
+          "process_id": "PROC-32",
+          "event_at": 5,
+          "event": "lock_released",
+          "thread": "T2",
+          "resource": "L2"
+        },
+        {
+          "event_id": "D32-EV-04-RESUME",
+          "capture_id": "D32-CAP-04",
+          "process_id": "PROC-32",
+          "event_at": 6,
+          "event": "thread_resumed",
+          "thread": "T1",
+          "resource": "L2"
+        }
+      ],
+      "capture_id": "D32-CAP-04",
+      "expected_state": "refuted",
+      "process_id": "PROC-32",
+      "claim_threads": [
+        "T1",
+        "T2"
+      ],
+      "interval_start": 0,
+      "interval_end": 10,
+      "expected_reason": "observed_progress_no_closed_cycle"
+    },
+    {
+      "complete_capture": true,
+      "exclusive_owner_released": true,
+      "release_requires_owner_progress": true,
+      "waits": [
+        {
+          "thread": "T1",
+          "resource": "L2"
+        },
+        {
+          "thread": "T2",
+          "resource": "L1"
+        }
+      ],
+      "ownership": [
+        {
+          "resource": "L1",
+          "owner": "T1"
+        },
+        {
+          "resource": "L2",
+          "owner": "T2"
+        }
+      ],
+      "escape_threads": [],
+      "external_progress": [
+        {
+          "event_id": "D32-EV-05-RELEASE",
+          "capture_id": "D32-CAP-05",
+          "process_id": "PROC-32",
+          "event_at": 5,
+          "event": "lock_released",
+          "thread": "T2",
+          "resource": "L2"
+        }
+      ],
+      "capture_id": "D32-CAP-05",
+      "expected_state": "unresolved",
+      "process_id": "PROC-32",
+      "claim_threads": [
+        "T1",
+        "T2"
+      ],
+      "interval_start": 0,
+      "interval_end": 10,
+      "expected_reason": "conflicting_progress_in_interval"
+    },
+    {
+      "complete_capture": true,
+      "exclusive_owner_released": true,
+      "release_requires_owner_progress": true,
+      "waits": [
+        {
+          "thread": "T1",
+          "resource": "L2"
+        },
+        {
+          "thread": "T2",
+          "resource": "L1"
+        }
+      ],
+      "ownership": [
+        {
+          "resource": "L1",
+          "owner": "T1"
+        },
+        {
+          "resource": "L2",
+          "owner": "T2"
+        }
+      ],
+      "escape_threads": [],
+      "external_progress": [
+        {
+          "event_id": "D32-EV-06-WORK",
+          "capture_id": "D32-CAP-06",
+          "process_id": "PROC-32",
+          "event_at": 5,
+          "event": "work_completed",
+          "thread": "T9",
+          "resource": "R9"
+        }
+      ],
+      "capture_id": "D32-CAP-06",
+      "expected_state": "supported",
+      "process_id": "PROC-32",
+      "claim_threads": [
+        "T1",
+        "T2"
+      ],
+      "interval_start": 0,
+      "interval_end": 10,
+      "expected_reason": "restricted_closed_cycle"
+    },
+    {
+      "complete_capture": true,
+      "exclusive_owner_released": true,
+      "release_requires_owner_progress": true,
+      "waits": [
+        {
+          "thread": "T1",
+          "resource": "L2"
+        },
+        {
+          "thread": "T2",
+          "resource": "L1"
+        }
+      ],
+      "ownership": [
+        {
+          "resource": "L1",
+          "owner": "T1"
+        },
+        {
+          "resource": "L2",
+          "owner": "T2"
+        }
+      ],
+      "escape_threads": [],
+      "external_progress": [
+        {
+          "event_id": "D32-EV-07-RELEASE",
+          "capture_id": "D32-CAP-07",
+          "process_id": "PROC-32",
+          "event_at": 11,
+          "event": "lock_released",
+          "thread": "T2",
+          "resource": "L2"
+        }
+      ],
+      "capture_id": "D32-CAP-07",
+      "expected_state": "supported",
+      "process_id": "PROC-32",
+      "claim_threads": [
+        "T1",
+        "T2"
+      ],
+      "interval_start": 0,
+      "interval_end": 10,
+      "expected_reason": "restricted_closed_cycle"
+    },
+    {
+      "complete_capture": true,
+      "exclusive_owner_released": true,
+      "release_requires_owner_progress": true,
+      "waits": [
+        {
+          "thread": "T1",
+          "resource": "L2"
+        }
+      ],
+      "ownership": [
+        {
+          "resource": "L2",
+          "owner": "T2"
+        }
+      ],
+      "escape_threads": [],
+      "external_progress": [],
+      "capture_id": "D32-CAP-08",
+      "expected_state": "refuted",
+      "process_id": "PROC-32",
+      "claim_threads": [
+        "T1",
+        "T2"
+      ],
+      "interval_start": 0,
+      "interval_end": 10,
+      "expected_reason": "no_closed_cycle_in_capture"
+    },
+    {
+      "complete_capture": true,
+      "exclusive_owner_released": true,
+      "release_requires_owner_progress": true,
+      "waits": [
+        {
+          "thread": "T1",
+          "resource": "L2"
+        },
+        {
+          "thread": "T2",
+          "resource": "L1"
+        }
+      ],
+      "ownership": [
+        {
+          "resource": "L1",
+          "owner": "T1"
+        },
+        {
+          "resource": "L2",
+          "owner": "T2"
+        }
+      ],
+      "escape_threads": [
+        "T9"
+      ],
+      "external_progress": [],
+      "capture_id": "D32-CAP-09",
+      "expected_state": "supported",
+      "process_id": "PROC-32",
+      "claim_threads": [
+        "T1",
+        "T2"
+      ],
+      "interval_start": 0,
+      "interval_end": 10,
+      "expected_reason": "restricted_closed_cycle"
+    }
+  ]
+}

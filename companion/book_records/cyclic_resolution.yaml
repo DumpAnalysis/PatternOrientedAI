@@ -1,0 +1,12 @@
+profile: poai/4
+record_type: reference_resolution
+resolution_id: resolution-cycle
+resolver_version: "2.0"
+fixture_id: cycle
+reference_id: ref-M-cycle
+path: [M, R]
+stopped_at: M
+lookups: 2
+stop_reason: cycle
+recorded_bearing: null
+assessment_id: assessment-28

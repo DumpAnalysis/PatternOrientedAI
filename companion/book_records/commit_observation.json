@@ -1,0 +1,15 @@
+{
+  "profile": "poai/4",
+  "record_type": "action_observation",
+  "observation_id": "OBS-COMMIT-301",
+  "logical_action_id": "BUILD-REQUEST-17",
+  "attempt_id": "A1",
+  "boundary": "service_operation",
+  "event": "committed",
+  "observed_at": 3,
+  "event_at": 1,
+  "service_operation_id": "OP-301",
+  "job_id": "JOB-301",
+  "source_revision": "REV-C8",
+  "payload_id": "REQUEST-C8-v1"
+}

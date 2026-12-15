@@ -1,0 +1,4 @@
+* text=auto eol=lf
+companion/** -text
+*.csv -text
+

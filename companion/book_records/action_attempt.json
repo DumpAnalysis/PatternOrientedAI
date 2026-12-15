@@ -1,0 +1,10 @@
+{
+  "profile": "poai/4",
+  "record_type": "action_attempt",
+  "attempt_id": "A1",
+  "logical_action_id": "BUILD-REQUEST-17",
+  "payload_id": "REQUEST-C8-v1",
+  "source_revision": "REV-C8",
+  "idempotency_key": "BUILD-REQUEST-17",
+  "sent_at": 0
+}

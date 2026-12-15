@@ -1,0 +1,15 @@
+profile: poai/4
+record_type: inference_reference
+reference_id: ref-M-1
+fixture_id: wrong-release
+target_id: M
+expected_kind: memory
+expected_revision: "1"
+question_id: offline_export
+scope:
+  product: Meridian
+  release: "5"
+  configuration: default
+provenance_id: memory-log-1
+validity_rule_id: source-scope-v1
+max_lookups: 4

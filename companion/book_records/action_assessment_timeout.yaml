@@ -1,0 +1,16 @@
+profile: poai/4
+record_type: action_assessment
+assessment_id: assessment-action-1
+pattern_id: A8
+pattern_version: "4.0"
+history_id: B17-LOOKUP
+as_of: 2
+logical_action_id: BUILD-REQUEST-17
+postcondition_id: one-bound-build
+assessment_state: unresolved
+observation_ids: [OBS-TIMEOUT-A1]
+predecessor_assessment_id: null
+method_id: caller-observation-v1
+verification_scope: caller-view-only
+all_effect_count: null
+matching_effect_count: null

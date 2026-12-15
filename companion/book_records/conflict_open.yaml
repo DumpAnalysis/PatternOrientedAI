@@ -1,0 +1,26 @@
+profile: poai/4
+record_type: scoped_assessment
+assessment_id: assessment-conflict-1
+pattern_id: A6
+pattern_version: "4.0"
+fixture_id: conflict
+task_id: question-12
+question_id: offline_export
+claim: offline export is supported
+scope:
+  product: Meridian
+  release: "5"
+  configuration: default
+source: null
+assessment_state: unresolved
+conflict_state: open
+predecessor_assessment_id: null
+resolution_policy_id: null
+resolution_record_id: null
+method: source-scope-check
+method_version: "2"
+evidence_ids: [E-SUPPORT-5, E-DEFEAT-5]
+derived_from: [retrieval-conflict-1]
+next_question:
+  which evidence controls this scope
+deciding_evidence_ids: []

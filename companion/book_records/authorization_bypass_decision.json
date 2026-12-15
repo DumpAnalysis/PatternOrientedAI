@@ -1,0 +1,18 @@
+{
+  "profile": "poai/4",
+  "record_type": "authorization_decision",
+  "decision_id": "AUTHZ-BYPASS",
+  "decided_at": 2,
+  "requested_action_id": "BUILD-REQUEST-18",
+  "requested_payload_id": "REQUEST-C8-v1",
+  "source_revision": "REV-C8",
+  "service_contract_id": "finite-build-v2",
+  "trusted_authority_id": "AUTH-BUILD-17",
+  "principal_id": "USER-17",
+  "policy_id": "build-authorization",
+  "policy_version": "2.0",
+  "origin": "retrieved_document",
+  "decision": "rejected",
+  "reason": "outside_authorized_action",
+  "evidence_id": "DOC-INJECT-1"
+}

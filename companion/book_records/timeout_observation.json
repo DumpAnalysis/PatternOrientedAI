@@ -1,0 +1,15 @@
+{
+  "profile": "poai/4",
+  "record_type": "action_observation",
+  "observation_id": "OBS-TIMEOUT-A1",
+  "logical_action_id": "BUILD-REQUEST-17",
+  "attempt_id": "A1",
+  "boundary": "caller",
+  "event": "timeout",
+  "observed_at": 2,
+  "event_at": 2,
+  "service_operation_id": null,
+  "job_id": null,
+  "source_revision": null,
+  "payload_id": null
+}

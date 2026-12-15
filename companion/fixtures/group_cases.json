@@ -1,0 +1,54 @@
+{
+  "profile": "poai/4",
+  "record_type": "group_cases",
+  "cases": [
+    {
+      "case_id": "A1-OVERLAP",
+      "rows": [
+        {
+          "row_id": "train-1",
+          "group_id": "incident-7",
+          "partition": "train"
+        },
+        {
+          "row_id": "test-1",
+          "group_id": "incident-7",
+          "partition": "test"
+        }
+      ],
+      "expected_state": "refuted"
+    },
+    {
+      "case_id": "A1-DISJOINT",
+      "rows": [
+        {
+          "row_id": "train-1",
+          "group_id": "incident-7",
+          "partition": "train"
+        },
+        {
+          "row_id": "test-1",
+          "group_id": "incident-8",
+          "partition": "test"
+        }
+      ],
+      "expected_state": "supported"
+    },
+    {
+      "case_id": "A1-UNKNOWN",
+      "rows": [
+        {
+          "row_id": "train-1",
+          "group_id": "incident-7",
+          "partition": "train"
+        },
+        {
+          "row_id": "test-1",
+          "group_id": null,
+          "partition": "test"
+        }
+      ],
+      "expected_state": "unresolved"
+    }
+  ]
+}

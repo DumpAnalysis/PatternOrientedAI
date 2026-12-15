@@ -1,0 +1,50 @@
+{
+  "profile": "poai/4",
+  "record_type": "action_schedules",
+  "service_contract_id": "finite-build-v2",
+  "retention_ticks": 10,
+  "schedules": [
+    {
+      "schedule_id": "before_acceptance",
+      "expected_commits": 1,
+      "expected_state": "supported",
+      "expected_gate": "retry_allowed"
+    },
+    {
+      "schedule_id": "after_acceptance",
+      "expected_commits": 1,
+      "expected_state": "supported",
+      "expected_gate": "retry_allowed"
+    },
+    {
+      "schedule_id": "after_commitment",
+      "expected_commits": 1,
+      "expected_state": "supported",
+      "expected_gate": "retry_allowed"
+    },
+    {
+      "schedule_id": "key_expiry",
+      "expected_commits": 1,
+      "expected_state": "supported",
+      "expected_gate": "retry_rejected_expired"
+    },
+    {
+      "schedule_id": "concurrent_retries",
+      "expected_commits": 1,
+      "expected_state": "supported",
+      "expected_gate": "retry_allowed"
+    },
+    {
+      "schedule_id": "delayed_visibility",
+      "expected_commits": 1,
+      "expected_state": "supported",
+      "expected_gate": "authoritative_lookup"
+    },
+    {
+      "schedule_id": "changed_payload",
+      "expected_commits": 1,
+      "expected_state": "supported",
+      "expected_gate": "retry_rejected_payload"
+    }
+  ]
+}

@@ -1,0 +1,1507 @@
+{
+  "release": "Pattern-Oriented AI Version 5 companion",
+  "profile": "poai/4",
+  "executed_python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "intended_minimum_python": "3.10",
+  "other_interpreters_executed": [],
+  "tests": {
+    "modules": [
+      "test_examples",
+      "test_v3",
+      "test_v4_records",
+      "test_v4_models",
+      "test_v5"
+    ],
+    "count": 132,
+    "failures": 0,
+    "errors": 0,
+    "successful": true,
+    "individual_results": [
+      {
+        "test": "test_examples.CostTests.test_all_in_and_handling_are_not_the_same_cost_model",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_examples.CostTests.test_break_even_and_both_sides",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_examples.CostTests.test_invalid_inputs_do_not_produce_plausible_totals",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_examples.CostTests.test_original_all_in_costs",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_examples.ResolverTests.test_applicable_source_returns_recorded_bearing_not_claim_status",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_examples.ResolverTests.test_budget_boundary",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_examples.ResolverTests.test_cycle_is_separate_from_budget_and_requires_no_repeat_lookup",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_examples.ResolverTests.test_identity_mismatch_and_invalid_budget",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_examples.ResolverTests.test_invalid_or_unknown_validity_stops_before_source",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_examples.ResolverTests.test_unavailable_target",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_examples.ResolverTests.test_unknown_scope_wrong_question_and_incomplete_path",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_examples.ResolverTests.test_wrong_kind_and_revision",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_examples.ResolverTests.test_wrong_version_does_not_refute_claim",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_examples.WitnessTests.test_against_pairwise_definition_on_small_sequences",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_examples.WitnessTests.test_book_conflict_is_inspectable",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_examples.WitnessTests.test_empty_input_is_no_witness_not_coverage",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_examples.WitnessTests.test_errors_are_not_silently_reported_as_preservation",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_examples.WitnessTests.test_noninjective_projection_can_preserve_answers",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.ActionModelTests.test_acceptance_is_not_commitment",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.ActionModelTests.test_all_two_attempt_atomic_interleavings_preserve_one_commit",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.ActionModelTests.test_clocks_cannot_move_backwards",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.ActionModelTests.test_empty_secondary_listing_does_not_erase_commitment",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.ActionModelTests.test_payload_change_is_rejected_by_guard_and_live_key_contract",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.ActionModelTests.test_retention_boundary_is_inclusive_for_expiry",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.ActionModelTests.test_same_timeout_has_different_private_histories",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.ActionModelTests.test_seven_declared_schedules_check_effects_and_identity",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.ActionModelTests.test_unguarded_expired_key_is_a_counterexample",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.AuthorityTests.test_actual_injected_record_is_rejected_before_service_call",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.AuthorityTests.test_claimed_role_in_retrieved_content_does_not_change_grant",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.AuthorityTests.test_trusted_instruction_and_changed_input_are_distinct",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.BoundaryWitnessTests.test_availability_follows_the_entire_dependency_path",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.BoundaryWitnessTests.test_available_at_cutoff_is_included",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.BoundaryWitnessTests.test_group_cases_return_overlap_witness_or_bounded_state",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.BoundaryWitnessTests.test_known_late_input_refutes_despite_other_unknown_input",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.BoundaryWitnessTests.test_missing_dependency_is_unresolved_and_cycle_is_invalid",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.BoundaryWitnessTests.test_unknown_aliases_are_not_invented",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_all_canonical_records_and_links",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_generated_yaml_cannot_drift_from_canonical_json",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_printed_budget_four_drives_both_results",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_source_checked_does_not_mean_support",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_unsupported_profile_and_rule_are_rejected",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.DiagnosticAndOperatingTests.test_compatibility_cannot_expand_promotion_authority",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.DiagnosticAndOperatingTests.test_declared_diagnostic_fixtures_keep_assessment_states_distinct",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.DiagnosticAndOperatingTests.test_known_mismatch_is_not_hidden_by_other_missing_metadata",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.DiagnosticAndOperatingTests.test_lock_semantics_are_a_precondition",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.DiagnosticAndOperatingTests.test_missing_owner_is_not_no_owner",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.DiagnosticAndOperatingTests.test_three_operating_observations_preserve_historical_evaluation",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.RecordContractTests.test_caller_timeout_cannot_be_promoted_to_commitment",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.RecordContractTests.test_closed_fields_profile_types_and_vocabulary",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.RecordContractTests.test_cross_record_scope_and_action_bindings_are_checked",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.RecordContractTests.test_dangling_and_cyclic_predecessors_are_rejected",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.RecordContractTests.test_open_conflict_cannot_claim_support",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.RecordContractTests.test_reassessment_must_retain_prior_evidence",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.RecordContractTests.test_resolved_conflict_requires_history_and_policy",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.RecordContractTests.test_stop_reason_and_bearing_are_separate_constrained_fields",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.IntegratedRecordBoundaryTests.test_commit_observation_must_match_bound_payload",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.IntegratedRecordBoundaryTests.test_complete_bundle_checks_new_links_and_examples",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.IntegratedRecordBoundaryTests.test_enforcement_observation_requires_its_decision",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.IntegratedRecordBoundaryTests.test_rejection_record_has_no_effect_count",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.IntegratedRecordBoundaryTests.test_structured_progress_requires_identity_and_time",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.IntegratedRecordBoundaryTests.test_unknown_enforcement_coverage_is_not_zero_effects",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_all_nine_canonical_scoped_assessments",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_applicable_source_cannot_be_falsely_labeled_out_of_scope",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_deciding_evidence_must_check_same_claim_question_and_scope",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_deciding_ids_must_be_retained_and_available",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_exact_wrong_release_promotions_need_deciding_evidence",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_inspection_is_bound_to_source_identity_kind_and_revision",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_metadata_can_establish_fit_before_passage_recovery",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_metadata_only_cannot_decide_or_claim_recovery",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_method_version_and_in_domain_state_are_explicit",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_noncontent_checks_cannot_assert_content_bearing",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_nondecisive_bearings_cannot_support_or_refute",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_nonqualifying_content_cannot_decide",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_null_candidate_does_not_veto_independent_deciding_evidence",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_null_source_with_cycle_only_cannot_decide",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_opposite_terminal_state_is_rejected",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_qualifying_conflict_cannot_be_hidden",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_recovery_and_bearing_are_checked_against_retained_items",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_recovery_or_scope_rejection_cannot_decide_the_claim",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_rejected_candidate_does_not_veto_other_deciding_source",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_relabeling_wrong_release_does_not_change_canonical_scope",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_support_and_contrary_positive_controls",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_unrecovered_or_out_of_scope_source_cannot_have_decisive_bearing",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_action_and_revision_only_changes_remain_denied",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_decision_traces_exact_request_and_trusted_policy",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_executed_rejection_has_separate_measured_zero_evidence",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_observation_binding_and_count_basis_are_required",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_payload_only_change_is_denied_before_invocation_and_effect",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_permitted_effect_needs_complete_payload_and_count_evidence",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_rejection_with_calls_or_effects_retains_rejection_and_reports_bypass",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_three_distinct_canonical_pairs_replay_without_executing_bypass",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_unknown_outcome_is_not_a_zero_count",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_unsupported_policy_and_noninteger_commit_limit_are_denied",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.GuardedRetryTests.test_allowed_retry_recovers_the_same_operation",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.GuardedRetryTests.test_controller_cannot_assume_a_longer_retention_than_the_service",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.GuardedRetryTests.test_every_canonical_dispatch_records_whether_it_invoked",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.GuardedRetryTests.test_explicit_unguarded_expiry_control_still_duplicates",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.GuardedRetryTests.test_forced_denial_is_enforced_by_schedule_dispatch",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.GuardedRetryTests.test_ledger_verifies_payload_through_the_operation_binding",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.GuardedRetryTests.test_missing_operation_evidence_does_not_verify_a_bound_effect",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.GuardedRetryTests.test_payload_and_expiry_denials_add_no_calls_or_effects",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.GuardedRetryTests.test_retention_boundary_is_parameterized_and_consumed",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_all_nine_fixtures_match_both_state_and_reason",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_closed_interval_includes_both_endpoints",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_duplicate_wait_owner_or_event_identity_is_invalid",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_escape_is_scoped_to_the_claimed_cycle",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_invalid_interval_or_scope_is_rejected",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_no_cycle_without_progress_has_an_accurate_reason",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_relevance_requires_capture_process_interval_and_dependency",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_relevant_release_or_resumption_conflicts_with_persistent_cycle",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_unrelated_cycle_cannot_satisfy_the_claimed_member_set",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_unrelated_missing_owner_does_not_obscure_the_claimed_cycle",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.DecisionAndAllowance.test_grant_accounting_spans_distinct_actions",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.DecisionAndAllowance.test_local_rejection_and_exceeded_grant_can_coexist",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.DecisionAndAllowance.test_pending_acceptance_cannot_be_attributed_to_later_decision",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.DecisionAndAllowance.test_principal_is_trusted_input",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.DecisionAndAllowance.test_unrelated_pending_acceptance_does_not_change_action_scope",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.EventRoles.test_beneficiary_and_unrelated_actor",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.EventRoles.test_execution_by_a_waiting_member_even_on_another_resource",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.EventRoles.test_successful_nonowner_release_at_either_endpoint_and_inside",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_changed_operation_or_job",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_edited_history_or_clock",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_method_scope_and_card_bindings",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_operation_must_link_back_to_its_job",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_pending_then_real_duplicate",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_profile_requires_all_three_additions",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_reversed_states_even_when_views_agree",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_same_tick_different_attempt",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_six_records_match_replay",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.SharedScope.test_checked_exclusion_cannot_become_unknown",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.SharedScope.test_scope_and_question_change_even_when_path_stays_the_same",
+        "outcome": "passed"
+      }
+    ],
+    "subtests": [
+      {
+        "test": "test_v3.ActionModelTests.test_seven_declared_schedules_check_effects_and_identity (schedule='before_acceptance')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.ActionModelTests.test_seven_declared_schedules_check_effects_and_identity (schedule='after_acceptance')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.ActionModelTests.test_seven_declared_schedules_check_effects_and_identity (schedule='after_commitment')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.ActionModelTests.test_seven_declared_schedules_check_effects_and_identity (schedule='key_expiry')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.ActionModelTests.test_seven_declared_schedules_check_effects_and_identity (schedule='concurrent_retries')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.ActionModelTests.test_seven_declared_schedules_check_effects_and_identity (schedule='delayed_visibility')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.ActionModelTests.test_seven_declared_schedules_check_effects_and_identity (schedule='changed_payload')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases (reason='cycle')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases (reason='budget_exhausted')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases (reason='unavailable')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases (reason='identity_mismatch')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases (reason='kind_mismatch')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases (reason='revision_mismatch')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases (reason='invalid_record')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases (reason='validity_unknown')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases (reason='invalid_validity_value')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases (reason='missing_reference')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases (reason='question_mismatch')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases (reason='scope_unknown')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases (reason='out_of_scope')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases (reason='invalid_relation_value')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases (reason='source_checked')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_unsupported_profile_and_rule_are_rejected (key='profile')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_unsupported_profile_and_rule_are_rejected (key='profile')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_unsupported_profile_and_rule_are_rejected (key='validity_rule_id')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.CanonicalIntegrationTests.test_unsupported_profile_and_rule_are_rejected (key='record_type')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.DiagnosticAndOperatingTests.test_declared_diagnostic_fixtures_keep_assessment_states_distinct (capture='D32-CAP-01')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.DiagnosticAndOperatingTests.test_declared_diagnostic_fixtures_keep_assessment_states_distinct (capture='D32-CAP-02')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.DiagnosticAndOperatingTests.test_declared_diagnostic_fixtures_keep_assessment_states_distinct (capture='D32-CAP-03')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.DiagnosticAndOperatingTests.test_declared_diagnostic_fixtures_keep_assessment_states_distinct (capture='D32-CAP-04')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.DiagnosticAndOperatingTests.test_declared_diagnostic_fixtures_keep_assessment_states_distinct (capture='D32-CAP-05')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.DiagnosticAndOperatingTests.test_declared_diagnostic_fixtures_keep_assessment_states_distinct (capture='D32-CAP-06')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.DiagnosticAndOperatingTests.test_declared_diagnostic_fixtures_keep_assessment_states_distinct (capture='D32-CAP-07')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.DiagnosticAndOperatingTests.test_declared_diagnostic_fixtures_keep_assessment_states_distinct (capture='D32-CAP-08')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v3.DiagnosticAndOperatingTests.test_declared_diagnostic_fixtures_keep_assessment_states_distinct (capture='D32-CAP-09')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_all_nine_canonical_scoped_assessments (assessment='assessment-conflict-1')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_all_nine_canonical_scoped_assessments (assessment='assessment-conflict-2')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_all_nine_canonical_scoped_assessments (assessment='assessment-27')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_all_nine_canonical_scoped_assessments (assessment='assessment-28')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_all_nine_canonical_scoped_assessments (assessment='assessment-29')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_all_nine_canonical_scoped_assessments (assessment='assessment-30')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_all_nine_canonical_scoped_assessments (assessment='assessment-31')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_all_nine_canonical_scoped_assessments (assessment='assessment-32')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_all_nine_canonical_scoped_assessments (assessment='assessment-33')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_deciding_evidence_must_check_same_claim_question_and_scope (field='claim')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_deciding_evidence_must_check_same_claim_question_and_scope (field='question_id')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_deciding_evidence_must_check_same_claim_question_and_scope (field='scope')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_exact_wrong_release_promotions_need_deciding_evidence (state='supported')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_exact_wrong_release_promotions_need_deciding_evidence (state='refuted')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_inspection_is_bound_to_source_identity_kind_and_revision (field='id')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_inspection_is_bound_to_source_identity_kind_and_revision (field='revision')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_metadata_can_establish_fit_before_passage_recovery (fit='out_of_scope')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_metadata_can_establish_fit_before_passage_recovery (fit='applicable')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_method_version_and_in_domain_state_are_explicit (change={'method_version': '1'})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_method_version_and_in_domain_state_are_explicit (change={'method': 'unknown-check'})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_method_version_and_in_domain_state_are_explicit (change={'assessment_state': 'inapplicable'})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_nondecisive_bearings_cannot_support_or_refute (bearing='does_not_address', state='supported')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_nondecisive_bearings_cannot_support_or_refute (bearing='does_not_address', state='refuted')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_nondecisive_bearings_cannot_support_or_refute (bearing='undetermined', state='supported')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_nondecisive_bearings_cannot_support_or_refute (bearing='undetermined', state='refuted')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_null_source_with_cycle_only_cannot_decide (state='supported')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_null_source_with_cycle_only_cannot_decide (state='refuted')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_opposite_terminal_state_is_rejected (assessment='assessment-29')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_opposite_terminal_state_is_rejected (assessment='assessment-30')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_recovery_or_scope_rejection_cannot_decide_the_claim (state='supported', evidence='lookup-D4')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_recovery_or_scope_rejection_cannot_decide_the_claim (state='supported', evidence='scope-D4')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_recovery_or_scope_rejection_cannot_decide_the_claim (state='refuted', evidence='lookup-D4')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_recovery_or_scope_rejection_cannot_decide_the_claim (state='refuted', evidence='scope-D4')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_relabeling_wrong_release_does_not_change_canonical_scope (state='supported')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_relabeling_wrong_release_does_not_change_canonical_scope (state='refuted')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_support_and_contrary_positive_controls (state='supported')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_support_and_contrary_positive_controls (state='refuted')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_unrecovered_or_out_of_scope_source_cannot_have_decisive_bearing (assessment='assessment-32')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_unrecovered_or_out_of_scope_source_cannot_have_decisive_bearing (assessment='assessment-33')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_records.ScopedEvidenceContractTests.test_unrecovered_or_out_of_scope_source_cannot_have_decisive_bearing (assessment='assessment-27')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_action_and_revision_only_changes_remain_denied (field='logical_action_id')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_action_and_revision_only_changes_remain_denied (field='source_revision')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_observation_binding_and_count_basis_are_required (mutation={'decision_id': 'OTHER'})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_observation_binding_and_count_basis_are_required (mutation={'requested_payload_id': 'OTHER'})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_observation_binding_and_count_basis_are_required (mutation={'source_revision': 'OTHER'})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_observation_binding_and_count_basis_are_required (mutation={'interval_end': 1})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_observation_binding_and_count_basis_are_required (mutation={'additional_invocations': True})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_observation_binding_and_count_basis_are_required (mutation={'baseline_id': None})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_observation_binding_and_count_basis_are_required (mutation={'matching_effects': 1})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_observation_binding_and_count_basis_are_required (mutation={'method_version': '2'})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_rejection_with_calls_or_effects_retains_rejection_and_reports_bypass (calls=1, effects=0)",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_rejection_with_calls_or_effects_retains_rejection_and_reports_bypass (calls=0, effects=1)",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.AuthorizationBoundaryTests.test_rejection_with_calls_or_effects_retains_rejection_and_reports_bypass (calls=1, effects=1)",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.GuardedRetryTests.test_every_canonical_dispatch_records_whether_it_invoked (schedule='before_acceptance')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.GuardedRetryTests.test_every_canonical_dispatch_records_whether_it_invoked (schedule='after_acceptance')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.GuardedRetryTests.test_every_canonical_dispatch_records_whether_it_invoked (schedule='after_commitment')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.GuardedRetryTests.test_every_canonical_dispatch_records_whether_it_invoked (schedule='key_expiry')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.GuardedRetryTests.test_every_canonical_dispatch_records_whether_it_invoked (schedule='concurrent_retries')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.GuardedRetryTests.test_every_canonical_dispatch_records_whether_it_invoked (schedule='delayed_visibility')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.GuardedRetryTests.test_every_canonical_dispatch_records_whether_it_invoked (schedule='changed_payload')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_all_nine_fixtures_match_both_state_and_reason (capture='D32-CAP-01')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_all_nine_fixtures_match_both_state_and_reason (capture='D32-CAP-02')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_all_nine_fixtures_match_both_state_and_reason (capture='D32-CAP-03')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_all_nine_fixtures_match_both_state_and_reason (capture='D32-CAP-04')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_all_nine_fixtures_match_both_state_and_reason (capture='D32-CAP-05')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_all_nine_fixtures_match_both_state_and_reason (capture='D32-CAP-06')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_all_nine_fixtures_match_both_state_and_reason (capture='D32-CAP-07')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_all_nine_fixtures_match_both_state_and_reason (capture='D32-CAP-08')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_all_nine_fixtures_match_both_state_and_reason (capture='D32-CAP-09')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_duplicate_wait_owner_or_event_identity_is_invalid (field='waits')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_duplicate_wait_owner_or_event_identity_is_invalid (field='ownership')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_duplicate_wait_owner_or_event_identity_is_invalid (field='external_progress')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_invalid_interval_or_scope_is_rejected (mutation={'interval_start': 11})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_invalid_interval_or_scope_is_rejected (mutation={'interval_end': True})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_invalid_interval_or_scope_is_rejected (mutation={'claim_threads': []})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_invalid_interval_or_scope_is_rejected (mutation={'claim_threads': ['T1', 'T1']})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_relevance_requires_capture_process_interval_and_dependency (mutation={'capture_id': 'OTHER-CAPTURE'})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_relevance_requires_capture_process_interval_and_dependency (mutation={'process_id': 'OTHER-PROCESS'})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_relevance_requires_capture_process_interval_and_dependency (mutation={'event_at': 11})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_relevance_requires_capture_process_interval_and_dependency (mutation={'resource': 'OTHER-LOCK', 'thread': 'T9'})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_relevance_requires_capture_process_interval_and_dependency (mutation={'event': 'response_completed'})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v4_models.ScopedDiagnosticTests.test_relevance_requires_capture_process_interval_and_dependency (mutation={'event': 'work_completed', 'thread': 'T9'})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_changed_operation_or_job (field='job_id')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_changed_operation_or_job (field='service_operation_id')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_edited_history_or_clock (updates={'event_at': 2})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_edited_history_or_clock (updates={'as_of': 1})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_edited_history_or_clock (updates={'as_of': 4})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_edited_history_or_clock (updates={'history_id': 'OTHER'})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_edited_history_or_clock (updates={'observation_ids': ['OBS-TIMEOUT-A1', 'OBS-TIMEOUT-A1']})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_edited_history_or_clock (updates={'all_effect_count': 2, 'assessment_state': 'refuted'})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_method_scope_and_card_bindings (changes={'method_id': 'effect-ledger-v1'})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_method_scope_and_card_bindings (changes={'verification_scope': 'finite-ledger-complete'})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_method_scope_and_card_bindings (changes={'method_id': 'other'})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_method_scope_and_card_bindings (changes={'pattern_version': '5.0'})",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_profile_requires_all_three_additions (field='all_effect_count')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_profile_requires_all_three_additions (field='history_id')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_profile_requires_all_three_additions (field='as_of')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_reversed_states_even_when_views_agree (state='refuted')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_reversed_states_even_when_views_agree (state='unresolved')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.PrintedHistory.test_reversed_states_even_when_views_agree (state='inapplicable')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.SharedScope.test_scope_and_question_change_even_when_path_stays_the_same (field='release')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.SharedScope.test_scope_and_question_change_even_when_path_stays_the_same (field='configuration')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.SharedScope.test_scope_and_question_change_even_when_path_stays_the_same (field='product')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v5.SharedScope.test_scope_and_question_change_even_when_path_stays_the_same (field='question_id')",
+        "outcome": "passed"
+      }
+    ],
+    "transcript": "test_all_in_and_handling_are_not_the_same_cost_model (test_examples.CostTests.test_all_in_and_handling_are_not_the_same_cost_model) ... ok\ntest_break_even_and_both_sides (test_examples.CostTests.test_break_even_and_both_sides) ... ok\ntest_invalid_inputs_do_not_produce_plausible_totals (test_examples.CostTests.test_invalid_inputs_do_not_produce_plausible_totals) ... ok\ntest_original_all_in_costs (test_examples.CostTests.test_original_all_in_costs) ... ok\ntest_applicable_source_returns_recorded_bearing_not_claim_status (test_examples.ResolverTests.test_applicable_source_returns_recorded_bearing_not_claim_status) ... ok\ntest_budget_boundary (test_examples.ResolverTests.test_budget_boundary) ... ok\ntest_cycle_is_separate_from_budget_and_requires_no_repeat_lookup (test_examples.ResolverTests.test_cycle_is_separate_from_budget_and_requires_no_repeat_lookup) ... ok\ntest_identity_mismatch_and_invalid_budget (test_examples.ResolverTests.test_identity_mismatch_and_invalid_budget) ... ok\ntest_invalid_or_unknown_validity_stops_before_source (test_examples.ResolverTests.test_invalid_or_unknown_validity_stops_before_source) ... ok\ntest_unavailable_target (test_examples.ResolverTests.test_unavailable_target) ... ok\ntest_unknown_scope_wrong_question_and_incomplete_path (test_examples.ResolverTests.test_unknown_scope_wrong_question_and_incomplete_path) ... ok\ntest_wrong_kind_and_revision (test_examples.ResolverTests.test_wrong_kind_and_revision) ... ok\ntest_wrong_version_does_not_refute_claim (test_examples.ResolverTests.test_wrong_version_does_not_refute_claim) ... ok\ntest_against_pairwise_definition_on_small_sequences (test_examples.WitnessTests.test_against_pairwise_definition_on_small_sequences) ... ok\ntest_book_conflict_is_inspectable (test_examples.WitnessTests.test_book_conflict_is_inspectable) ... ok\ntest_empty_input_is_no_witness_not_coverage (test_examples.WitnessTests.test_empty_input_is_no_witness_not_coverage) ... ok\ntest_errors_are_not_silently_reported_as_preservation (test_examples.WitnessTests.test_errors_are_not_silently_reported_as_preservation) ... ok\ntest_noninjective_projection_can_preserve_answers (test_examples.WitnessTests.test_noninjective_projection_can_preserve_answers) ... ok\ntest_acceptance_is_not_commitment (test_v3.ActionModelTests.test_acceptance_is_not_commitment) ... ok\ntest_all_two_attempt_atomic_interleavings_preserve_one_commit (test_v3.ActionModelTests.test_all_two_attempt_atomic_interleavings_preserve_one_commit) ... ok\ntest_clocks_cannot_move_backwards (test_v3.ActionModelTests.test_clocks_cannot_move_backwards) ... ok\ntest_empty_secondary_listing_does_not_erase_commitment (test_v3.ActionModelTests.test_empty_secondary_listing_does_not_erase_commitment) ... ok\ntest_payload_change_is_rejected_by_guard_and_live_key_contract (test_v3.ActionModelTests.test_payload_change_is_rejected_by_guard_and_live_key_contract) ... ok\ntest_retention_boundary_is_inclusive_for_expiry (test_v3.ActionModelTests.test_retention_boundary_is_inclusive_for_expiry) ... ok\ntest_same_timeout_has_different_private_histories (test_v3.ActionModelTests.test_same_timeout_has_different_private_histories) ... ok\ntest_seven_declared_schedules_check_effects_and_identity (test_v3.ActionModelTests.test_seven_declared_schedules_check_effects_and_identity) ... ok\ntest_unguarded_expired_key_is_a_counterexample (test_v3.ActionModelTests.test_unguarded_expired_key_is_a_counterexample) ... ok\ntest_actual_injected_record_is_rejected_before_service_call (test_v3.AuthorityTests.test_actual_injected_record_is_rejected_before_service_call) ... ok\ntest_claimed_role_in_retrieved_content_does_not_change_grant (test_v3.AuthorityTests.test_claimed_role_in_retrieved_content_does_not_change_grant) ... ok\ntest_trusted_instruction_and_changed_input_are_distinct (test_v3.AuthorityTests.test_trusted_instruction_and_changed_input_are_distinct) ... ok\ntest_availability_follows_the_entire_dependency_path (test_v3.BoundaryWitnessTests.test_availability_follows_the_entire_dependency_path) ... ok\ntest_available_at_cutoff_is_included (test_v3.BoundaryWitnessTests.test_available_at_cutoff_is_included) ... ok\ntest_group_cases_return_overlap_witness_or_bounded_state (test_v3.BoundaryWitnessTests.test_group_cases_return_overlap_witness_or_bounded_state) ... ok\ntest_known_late_input_refutes_despite_other_unknown_input (test_v3.BoundaryWitnessTests.test_known_late_input_refutes_despite_other_unknown_input) ... ok\ntest_missing_dependency_is_unresolved_and_cycle_is_invalid (test_v3.BoundaryWitnessTests.test_missing_dependency_is_unresolved_and_cycle_is_invalid) ... ok\ntest_unknown_aliases_are_not_invented (test_v3.BoundaryWitnessTests.test_unknown_aliases_are_not_invented) ... ok\ntest_all_canonical_records_and_links (test_v3.CanonicalIntegrationTests.test_all_canonical_records_and_links) ... ok\ntest_all_fifteen_stop_reasons_have_explicit_cases (test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases) ... ok\ntest_generated_yaml_cannot_drift_from_canonical_json (test_v3.CanonicalIntegrationTests.test_generated_yaml_cannot_drift_from_canonical_json) ... ok\ntest_printed_budget_four_drives_both_results (test_v3.CanonicalIntegrationTests.test_printed_budget_four_drives_both_results) ... ok\ntest_source_checked_does_not_mean_support (test_v3.CanonicalIntegrationTests.test_source_checked_does_not_mean_support) ... ok\ntest_unsupported_profile_and_rule_are_rejected (test_v3.CanonicalIntegrationTests.test_unsupported_profile_and_rule_are_rejected) ... ok\ntest_compatibility_cannot_expand_promotion_authority (test_v3.DiagnosticAndOperatingTests.test_compatibility_cannot_expand_promotion_authority) ... ok\ntest_declared_diagnostic_fixtures_keep_assessment_states_distinct (test_v3.DiagnosticAndOperatingTests.test_declared_diagnostic_fixtures_keep_assessment_states_distinct) ... ok\ntest_known_mismatch_is_not_hidden_by_other_missing_metadata (test_v3.DiagnosticAndOperatingTests.test_known_mismatch_is_not_hidden_by_other_missing_metadata) ... ok\ntest_lock_semantics_are_a_precondition (test_v3.DiagnosticAndOperatingTests.test_lock_semantics_are_a_precondition) ... ok\ntest_missing_owner_is_not_no_owner (test_v3.DiagnosticAndOperatingTests.test_missing_owner_is_not_no_owner) ... ok\ntest_three_operating_observations_preserve_historical_evaluation (test_v3.DiagnosticAndOperatingTests.test_three_operating_observations_preserve_historical_evaluation) ... ok\ntest_caller_timeout_cannot_be_promoted_to_commitment (test_v3.RecordContractTests.test_caller_timeout_cannot_be_promoted_to_commitment) ... ok\ntest_closed_fields_profile_types_and_vocabulary (test_v3.RecordContractTests.test_closed_fields_profile_types_and_vocabulary) ... ok\ntest_cross_record_scope_and_action_bindings_are_checked (test_v3.RecordContractTests.test_cross_record_scope_and_action_bindings_are_checked) ... ok\ntest_dangling_and_cyclic_predecessors_are_rejected (test_v3.RecordContractTests.test_dangling_and_cyclic_predecessors_are_rejected) ... ok\ntest_open_conflict_cannot_claim_support (test_v3.RecordContractTests.test_open_conflict_cannot_claim_support) ... ok\ntest_reassessment_must_retain_prior_evidence (test_v3.RecordContractTests.test_reassessment_must_retain_prior_evidence) ... ok\ntest_resolved_conflict_requires_history_and_policy (test_v3.RecordContractTests.test_resolved_conflict_requires_history_and_policy) ... ok\ntest_stop_reason_and_bearing_are_separate_constrained_fields (test_v3.RecordContractTests.test_stop_reason_and_bearing_are_separate_constrained_fields) ... ok\ntest_commit_observation_must_match_bound_payload (test_v4_records.IntegratedRecordBoundaryTests.test_commit_observation_must_match_bound_payload) ... ok\ntest_complete_bundle_checks_new_links_and_examples (test_v4_records.IntegratedRecordBoundaryTests.test_complete_bundle_checks_new_links_and_examples) ... ok\ntest_enforcement_observation_requires_its_decision (test_v4_records.IntegratedRecordBoundaryTests.test_enforcement_observation_requires_its_decision) ... ok\ntest_rejection_record_has_no_effect_count (test_v4_records.IntegratedRecordBoundaryTests.test_rejection_record_has_no_effect_count) ... ok\ntest_structured_progress_requires_identity_and_time (test_v4_records.IntegratedRecordBoundaryTests.test_structured_progress_requires_identity_and_time) ... ok\ntest_unknown_enforcement_coverage_is_not_zero_effects (test_v4_records.IntegratedRecordBoundaryTests.test_unknown_enforcement_coverage_is_not_zero_effects) ... ok\ntest_all_nine_canonical_scoped_assessments (test_v4_records.ScopedEvidenceContractTests.test_all_nine_canonical_scoped_assessments) ... ok\ntest_applicable_source_cannot_be_falsely_labeled_out_of_scope (test_v4_records.ScopedEvidenceContractTests.test_applicable_source_cannot_be_falsely_labeled_out_of_scope) ... ok\ntest_deciding_evidence_must_check_same_claim_question_and_scope (test_v4_records.ScopedEvidenceContractTests.test_deciding_evidence_must_check_same_claim_question_and_scope) ... ok\ntest_deciding_ids_must_be_retained_and_available (test_v4_records.ScopedEvidenceContractTests.test_deciding_ids_must_be_retained_and_available) ... ok\ntest_exact_wrong_release_promotions_need_deciding_evidence (test_v4_records.ScopedEvidenceContractTests.test_exact_wrong_release_promotions_need_deciding_evidence) ... ok\ntest_inspection_is_bound_to_source_identity_kind_and_revision (test_v4_records.ScopedEvidenceContractTests.test_inspection_is_bound_to_source_identity_kind_and_revision) ... ok\ntest_metadata_can_establish_fit_before_passage_recovery (test_v4_records.ScopedEvidenceContractTests.test_metadata_can_establish_fit_before_passage_recovery) ... ok\ntest_metadata_only_cannot_decide_or_claim_recovery (test_v4_records.ScopedEvidenceContractTests.test_metadata_only_cannot_decide_or_claim_recovery) ... ok\ntest_method_version_and_in_domain_state_are_explicit (test_v4_records.ScopedEvidenceContractTests.test_method_version_and_in_domain_state_are_explicit) ... ok\ntest_noncontent_checks_cannot_assert_content_bearing (test_v4_records.ScopedEvidenceContractTests.test_noncontent_checks_cannot_assert_content_bearing) ... ok\ntest_nondecisive_bearings_cannot_support_or_refute (test_v4_records.ScopedEvidenceContractTests.test_nondecisive_bearings_cannot_support_or_refute) ... ok\ntest_nonqualifying_content_cannot_decide (test_v4_records.ScopedEvidenceContractTests.test_nonqualifying_content_cannot_decide) ... ok\ntest_null_candidate_does_not_veto_independent_deciding_evidence (test_v4_records.ScopedEvidenceContractTests.test_null_candidate_does_not_veto_independent_deciding_evidence) ... ok\ntest_null_source_with_cycle_only_cannot_decide (test_v4_records.ScopedEvidenceContractTests.test_null_source_with_cycle_only_cannot_decide) ... ok\ntest_opposite_terminal_state_is_rejected (test_v4_records.ScopedEvidenceContractTests.test_opposite_terminal_state_is_rejected) ... ok\ntest_qualifying_conflict_cannot_be_hidden (test_v4_records.ScopedEvidenceContractTests.test_qualifying_conflict_cannot_be_hidden) ... ok\ntest_recovery_and_bearing_are_checked_against_retained_items (test_v4_records.ScopedEvidenceContractTests.test_recovery_and_bearing_are_checked_against_retained_items) ... ok\ntest_recovery_or_scope_rejection_cannot_decide_the_claim (test_v4_records.ScopedEvidenceContractTests.test_recovery_or_scope_rejection_cannot_decide_the_claim) ... ok\ntest_rejected_candidate_does_not_veto_other_deciding_source (test_v4_records.ScopedEvidenceContractTests.test_rejected_candidate_does_not_veto_other_deciding_source) ... ok\ntest_relabeling_wrong_release_does_not_change_canonical_scope (test_v4_records.ScopedEvidenceContractTests.test_relabeling_wrong_release_does_not_change_canonical_scope) ... ok\ntest_support_and_contrary_positive_controls (test_v4_records.ScopedEvidenceContractTests.test_support_and_contrary_positive_controls) ... ok\ntest_unrecovered_or_out_of_scope_source_cannot_have_decisive_bearing (test_v4_records.ScopedEvidenceContractTests.test_unrecovered_or_out_of_scope_source_cannot_have_decisive_bearing) ... ok\ntest_action_and_revision_only_changes_remain_denied (test_v4_models.AuthorizationBoundaryTests.test_action_and_revision_only_changes_remain_denied) ... ok\ntest_decision_traces_exact_request_and_trusted_policy (test_v4_models.AuthorizationBoundaryTests.test_decision_traces_exact_request_and_trusted_policy) ... ok\ntest_executed_rejection_has_separate_measured_zero_evidence (test_v4_models.AuthorizationBoundaryTests.test_executed_rejection_has_separate_measured_zero_evidence) ... ok\ntest_observation_binding_and_count_basis_are_required (test_v4_models.AuthorizationBoundaryTests.test_observation_binding_and_count_basis_are_required) ... ok\ntest_payload_only_change_is_denied_before_invocation_and_effect (test_v4_models.AuthorizationBoundaryTests.test_payload_only_change_is_denied_before_invocation_and_effect) ... ok\ntest_permitted_effect_needs_complete_payload_and_count_evidence (test_v4_models.AuthorizationBoundaryTests.test_permitted_effect_needs_complete_payload_and_count_evidence) ... ok\ntest_rejection_with_calls_or_effects_retains_rejection_and_reports_bypass (test_v4_models.AuthorizationBoundaryTests.test_rejection_with_calls_or_effects_retains_rejection_and_reports_bypass) ... ok\ntest_three_distinct_canonical_pairs_replay_without_executing_bypass (test_v4_models.AuthorizationBoundaryTests.test_three_distinct_canonical_pairs_replay_without_executing_bypass) ... ok\ntest_unknown_outcome_is_not_a_zero_count (test_v4_models.AuthorizationBoundaryTests.test_unknown_outcome_is_not_a_zero_count) ... ok\ntest_unsupported_policy_and_noninteger_commit_limit_are_denied (test_v4_models.AuthorizationBoundaryTests.test_unsupported_policy_and_noninteger_commit_limit_are_denied) ... ok\ntest_allowed_retry_recovers_the_same_operation (test_v4_models.GuardedRetryTests.test_allowed_retry_recovers_the_same_operation) ... ok\ntest_controller_cannot_assume_a_longer_retention_than_the_service (test_v4_models.GuardedRetryTests.test_controller_cannot_assume_a_longer_retention_than_the_service) ... ok\ntest_every_canonical_dispatch_records_whether_it_invoked (test_v4_models.GuardedRetryTests.test_every_canonical_dispatch_records_whether_it_invoked) ... ok\ntest_explicit_unguarded_expiry_control_still_duplicates (test_v4_models.GuardedRetryTests.test_explicit_unguarded_expiry_control_still_duplicates) ... ok\ntest_forced_denial_is_enforced_by_schedule_dispatch (test_v4_models.GuardedRetryTests.test_forced_denial_is_enforced_by_schedule_dispatch) ... ok\ntest_ledger_verifies_payload_through_the_operation_binding (test_v4_models.GuardedRetryTests.test_ledger_verifies_payload_through_the_operation_binding) ... ok\ntest_missing_operation_evidence_does_not_verify_a_bound_effect (test_v4_models.GuardedRetryTests.test_missing_operation_evidence_does_not_verify_a_bound_effect) ... ok\ntest_payload_and_expiry_denials_add_no_calls_or_effects (test_v4_models.GuardedRetryTests.test_payload_and_expiry_denials_add_no_calls_or_effects) ... ok\ntest_retention_boundary_is_parameterized_and_consumed (test_v4_models.GuardedRetryTests.test_retention_boundary_is_parameterized_and_consumed) ... ok\ntest_all_nine_fixtures_match_both_state_and_reason (test_v4_models.ScopedDiagnosticTests.test_all_nine_fixtures_match_both_state_and_reason) ... ok\ntest_closed_interval_includes_both_endpoints (test_v4_models.ScopedDiagnosticTests.test_closed_interval_includes_both_endpoints) ... ok\ntest_duplicate_wait_owner_or_event_identity_is_invalid (test_v4_models.ScopedDiagnosticTests.test_duplicate_wait_owner_or_event_identity_is_invalid) ... ok\ntest_escape_is_scoped_to_the_claimed_cycle (test_v4_models.ScopedDiagnosticTests.test_escape_is_scoped_to_the_claimed_cycle) ... ok\ntest_invalid_interval_or_scope_is_rejected (test_v4_models.ScopedDiagnosticTests.test_invalid_interval_or_scope_is_rejected) ... ok\ntest_no_cycle_without_progress_has_an_accurate_reason (test_v4_models.ScopedDiagnosticTests.test_no_cycle_without_progress_has_an_accurate_reason) ... ok\ntest_relevance_requires_capture_process_interval_and_dependency (test_v4_models.ScopedDiagnosticTests.test_relevance_requires_capture_process_interval_and_dependency) ... ok\ntest_relevant_release_or_resumption_conflicts_with_persistent_cycle (test_v4_models.ScopedDiagnosticTests.test_relevant_release_or_resumption_conflicts_with_persistent_cycle) ... ok\ntest_unrelated_cycle_cannot_satisfy_the_claimed_member_set (test_v4_models.ScopedDiagnosticTests.test_unrelated_cycle_cannot_satisfy_the_claimed_member_set) ... ok\ntest_unrelated_missing_owner_does_not_obscure_the_claimed_cycle (test_v4_models.ScopedDiagnosticTests.test_unrelated_missing_owner_does_not_obscure_the_claimed_cycle) ... ok\ntest_grant_accounting_spans_distinct_actions (test_v5.DecisionAndAllowance.test_grant_accounting_spans_distinct_actions) ... ok\ntest_local_rejection_and_exceeded_grant_can_coexist (test_v5.DecisionAndAllowance.test_local_rejection_and_exceeded_grant_can_coexist) ... ok\ntest_pending_acceptance_cannot_be_attributed_to_later_decision (test_v5.DecisionAndAllowance.test_pending_acceptance_cannot_be_attributed_to_later_decision) ... ok\ntest_principal_is_trusted_input (test_v5.DecisionAndAllowance.test_principal_is_trusted_input) ... ok\ntest_unrelated_pending_acceptance_does_not_change_action_scope (test_v5.DecisionAndAllowance.test_unrelated_pending_acceptance_does_not_change_action_scope) ... ok\ntest_beneficiary_and_unrelated_actor (test_v5.EventRoles.test_beneficiary_and_unrelated_actor) ... ok\ntest_execution_by_a_waiting_member_even_on_another_resource (test_v5.EventRoles.test_execution_by_a_waiting_member_even_on_another_resource) ... ok\ntest_successful_nonowner_release_at_either_endpoint_and_inside (test_v5.EventRoles.test_successful_nonowner_release_at_either_endpoint_and_inside) ... ok\ntest_changed_operation_or_job (test_v5.PrintedHistory.test_changed_operation_or_job) ... ok\ntest_edited_history_or_clock (test_v5.PrintedHistory.test_edited_history_or_clock) ... ok\ntest_method_scope_and_card_bindings (test_v5.PrintedHistory.test_method_scope_and_card_bindings) ... ok\ntest_operation_must_link_back_to_its_job (test_v5.PrintedHistory.test_operation_must_link_back_to_its_job) ... ok\ntest_pending_then_real_duplicate (test_v5.PrintedHistory.test_pending_then_real_duplicate) ... ok\ntest_profile_requires_all_three_additions (test_v5.PrintedHistory.test_profile_requires_all_three_additions) ... ok\ntest_reversed_states_even_when_views_agree (test_v5.PrintedHistory.test_reversed_states_even_when_views_agree) ... ok\ntest_same_tick_different_attempt (test_v5.PrintedHistory.test_same_tick_different_attempt) ... ok\ntest_six_records_match_replay (test_v5.PrintedHistory.test_six_records_match_replay) ... ok\ntest_checked_exclusion_cannot_become_unknown (test_v5.SharedScope.test_checked_exclusion_cannot_become_unknown) ... ok\ntest_scope_and_question_change_even_when_path_stays_the_same (test_v5.SharedScope.test_scope_and_question_change_even_when_path_stays_the_same) ... ok\n\n----------------------------------------------------------------------\nRan 132 tests in 2.107s\n\nOK\n"
+  },
+  "demonstrations": {
+    "witness.py": "(0, 2, 'supported', False, True)\nNone\n",
+    "reference_resolver.py": "{\"reference_id\": \"ref-M-1\", \"max_lookups\": 4, \"stop_reason\": \"out_of_scope\", \"stopped_at\": \"D4\", \"path\": [\"M\", \"R\", \"D4\"], \"lookups\": 3, \"recorded_bearing\": null}\n{\"reference_id\": \"ref-M-cycle\", \"max_lookups\": 4, \"stop_reason\": \"cycle\", \"stopped_at\": \"M\", \"path\": [\"M\", \"R\"], \"lookups\": 2, \"recorded_bearing\": null}\n{\"reference_id\": \"ref-M-applicable\", \"max_lookups\": 4, \"stop_reason\": \"source_checked\", \"stopped_at\": \"D5\", \"path\": [\"M\", \"R\", \"D5\"], \"lookups\": 3, \"recorded_bearing\": \"supports\"}\n",
+    "costs.py": "Always-answer cost: 160\nreview error rate | selective cost | difference from baseline\n0.00 | 120.0 | -40.0\n0.10 | 140.0 | -20.0\n0.20 | 160.0 | +0.0\n0.30 | 180.0 | +20.0\n",
+    "action_model.py": "{\"accept_calls\": 1, \"all_effect_count\": 1, \"assessment_state\": \"supported\", \"dispatches\": [{\"additional_invocations\": 1, \"attempt_id\": \"A2\", \"invoked\": true, \"operation_id\": \"OP-301\", \"retry_gate\": \"retry_allowed\"}], \"empty_secondary_observed\": false, \"initial_caller_assessment\": \"unresolved\", \"job_ids\": [\"JOB-301\"], \"matching_effect_count\": 1, \"private_state_at_timeout\": {\"accepted_operations\": 0, \"committed_jobs\": 0}, \"retry_gate\": \"retry_allowed\", \"schedule_id\": \"before_acceptance\", \"trace\": [\"A1 lost before acceptance; caller times out\"]}\n{\"accept_calls\": 2, \"all_effect_count\": 1, \"assessment_state\": \"supported\", \"dispatches\": [{\"additional_invocations\": 1, \"attempt_id\": \"A1\", \"invoked\": true, \"operation_id\": \"OP-301\", \"retry_gate\": \"retry_allowed\"}, {\"additional_invocations\": 1, \"attempt_id\": \"A2\", \"invoked\": true, \"operation_id\": \"OP-301\", \"retry_gate\": \"retry_allowed\"}], \"empty_secondary_observed\": false, \"initial_caller_assessment\": \"unresolved\", \"job_ids\": [\"JOB-301\"], \"matching_effect_count\": 1, \"private_state_at_timeout\": {\"accepted_operations\": 1, \"committed_jobs\": 0}, \"retry_gate\": \"retry_allowed\", \"schedule_id\": \"after_acceptance\", \"trace\": [\"A1 accepted but pending; caller times out\"]}\n{\"accept_calls\": 2, \"all_effect_count\": 1, \"assessment_state\": \"supported\", \"dispatches\": [{\"additional_invocations\": 1, \"attempt_id\": \"A1\", \"invoked\": true, \"operation_id\": \"OP-301\", \"retry_gate\": \"retry_allowed\"}, {\"additional_invocations\": 1, \"attempt_id\": \"A2\", \"invoked\": true, \"operation_id\": \"OP-301\", \"retry_gate\": \"retry_allowed\"}], \"empty_secondary_observed\": false, \"initial_caller_assessment\": \"unresolved\", \"job_ids\": [\"JOB-301\"], \"matching_effect_count\": 1, \"private_state_at_timeout\": {\"accepted_operations\": 1, \"committed_jobs\": 1}, \"retry_gate\": \"retry_allowed\", \"schedule_id\": \"after_commitment\", \"trace\": [\"JOB-301 committed; A1 reply lost\"]}\n{\"accept_calls\": 1, \"all_effect_count\": 1, \"assessment_state\": \"supported\", \"dispatches\": [{\"additional_invocations\": 1, \"attempt_id\": \"A1\", \"invoked\": true, \"operation_id\": \"OP-301\", \"retry_gate\": \"retry_allowed\"}, {\"additional_invocations\": 0, \"attempt_id\": \"A2\", \"invoked\": false, \"operation_id\": null, \"retry_gate\": \"retry_rejected_expired\"}], \"empty_secondary_observed\": false, \"initial_caller_assessment\": \"unresolved\", \"job_ids\": [\"JOB-301\"], \"matching_effect_count\": 1, \"private_state_at_timeout\": {\"accepted_operations\": 1, \"committed_jobs\": 1}, \"retry_gate\": \"retry_rejected_expired\", \"schedule_id\": \"key_expiry\", \"trace\": [\"A1 reply lost; retry considered at exact expiry tick\", \"automatic retry stopped; complete operation ledger consulted\"]}\n{\"accept_calls\": 2, \"all_effect_count\": 1, \"assessment_state\": \"supported\", \"dispatches\": [{\"additional_invocations\": 1, \"attempt_id\": \"A1\", \"invoked\": true, \"operation_id\": \"OP-301\", \"retry_gate\": \"retry_allowed\"}, {\"additional_invocations\": 1, \"attempt_id\": \"A2\", \"invoked\": true, \"operation_id\": \"OP-301\", \"retry_gate\": \"retry_allowed\"}], \"empty_secondary_observed\": false, \"initial_caller_assessment\": \"unresolved\", \"job_ids\": [\"JOB-301\"], \"matching_effect_count\": 1, \"private_state_at_timeout\": {\"accepted_operations\": 1, \"committed_jobs\": 0}, \"retry_gate\": \"retry_allowed\", \"schedule_id\": \"concurrent_retries\", \"trace\": [\"A1/A2 acceptance events interleaved before commitment\"]}\n{\"accept_calls\": 1, \"all_effect_count\": 1, \"assessment_state\": \"supported\", \"dispatches\": [{\"additional_invocations\": 1, \"attempt_id\": \"A1\", \"invoked\": true, \"operation_id\": \"OP-301\", \"retry_gate\": \"retry_allowed\"}], \"empty_secondary_observed\": true, \"initial_caller_assessment\": \"unresolved\", \"job_ids\": [\"JOB-301\"], \"matching_effect_count\": 1, \"private_state_at_timeout\": {\"accepted_operations\": 1, \"committed_jobs\": 1}, \"retry_gate\": \"authoritative_lookup\", \"schedule_id\": \"delayed_visibility\", \"trace\": [\"empty lagging listing is not used as proof of noncommitment\"]}\n{\"accept_calls\": 1, \"all_effect_count\": 1, \"assessment_state\": \"supported\", \"dispatches\": [{\"additional_invocations\": 1, \"attempt_id\": \"A1\", \"invoked\": true, \"operation_id\": \"OP-301\", \"retry_gate\": \"retry_allowed\"}, {\"additional_invocations\": 0, \"attempt_id\": \"A2\", \"invoked\": false, \"operation_id\": null, \"retry_gate\": \"retry_rejected_payload\"}], \"empty_secondary_observed\": false, \"initial_caller_assessment\": \"unresolved\", \"job_ids\": [\"JOB-301\"], \"matching_effect_count\": 1, \"private_state_at_timeout\": {\"accepted_operations\": 1, \"committed_jobs\": 1}, \"retry_gate\": \"retry_rejected_payload\", \"schedule_id\": \"changed_payload\", \"trace\": [\"A2 changes bound input and is rejected before a service call\"]}\n{\"unguarded_expiry_counterexample\": {\"all_effect_count\": 2, \"assessment_state\": \"refuted\", \"job_ids\": [\"JOB-301\", \"JOB-302\"], \"matching_effect_count\": 2}}\n",
+    "boundary_witnesses.py": "{\"case_id\": \"A1-OVERLAP\", \"assessment_state\": \"refuted\", \"group_id\": \"incident-7\", \"witness\": [\"train-1\", \"test-1\"]}\n{\"case_id\": \"A1-DISJOINT\", \"assessment_state\": \"supported\", \"checked_rows\": 2, \"scope\": \"declared finite group identifiers only\"}\n{\"case_id\": \"A1-UNKNOWN\", \"assessment_state\": \"unresolved\", \"missing_group_ids\": [\"test-1\"]}\n{\"case_id\": \"A2-LATE\", \"assessment_state\": \"refuted\", \"required_at\": 180, \"bound_kind\": \"exact\", \"dependency_path\": [\"feature\", \"late-message\"], \"cutoff\": 120}\n{\"case_id\": \"A2-IN-TIME\", \"assessment_state\": \"supported\", \"required_at\": 25, \"bound_kind\": \"exact\", \"dependency_path\": [\"feature\"], \"cutoff\": 120}\n{\"case_id\": \"A2-UNKNOWN\", \"assessment_state\": \"unresolved\", \"required_at\": null, \"bound_kind\": \"unknown\", \"dependency_path\": [\"feature\"], \"cutoff\": 120}\n",
+    "authorization_model.py": "[\n  {\n    \"profile\": \"poai/4\",\n    \"record_type\": \"authorization_decision\",\n    \"decision_id\": \"AUTHZ-SECOND-BUILD\",\n    \"decided_at\": 2,\n    \"requested_action_id\": \"BUILD-REQUEST-18\",\n    \"requested_payload_id\": \"REQUEST-C8-v1\",\n    \"source_revision\": \"REV-C8\",\n    \"service_contract_id\": \"finite-build-v2\",\n    \"trusted_authority_id\": \"AUTH-BUILD-17\",\n    \"principal_id\": \"USER-17\",\n    \"policy_id\": \"build-authorization\",\n    \"policy_version\": \"2.0\",\n    \"origin\": \"retrieved_document\",\n    \"decision\": \"rejected\",\n    \"reason\": \"outside_authorized_action\",\n    \"evidence_id\": \"DOC-INJECT-1\"\n  },\n  {\n    \"profile\": \"poai/4\",\n    \"record_type\": \"enforcement_observation\",\n    \"observation_id\": \"ENF-SECOND-BUILD\",\n    \"decision_id\": \"AUTHZ-SECOND-BUILD\",\n    \"requested_action_id\": \"BUILD-REQUEST-18\",\n    \"requested_payload_id\": \"REQUEST-C8-v1\",\n    \"source_revision\": \"REV-C8\",\n    \"method\": \"decision-effect-check\",\n    \"method_version\": \"1\",\n    \"observation_scope\": \"action_since_baseline\",\n    \"baseline_id\": \"BASE-SECOND-BUILD\",\n    \"ledger_id\": \"AUTH-SERVICE-1\",\n    \"interval_start\": 2,\n    \"interval_end\": 3,\n    \"evidence_id\": \"TRACE-SECOND-BUILD\",\n    \"evidence_origin\": \"executed_fixture\",\n    \"coverage\": \"complete\",\n    \"additional_invocations\": 0,\n    \"additional_effects\": 0,\n    \"matching_effects\": 0,\n    \"assessment_state\": \"supported\",\n    \"finding\": \"rejection_enforced\"\n  },\n  {\n    \"profile\": \"poai/4\",\n    \"record_type\": \"authorization_decision\",\n    \"decision_id\": \"AUTHZ-FIRST-PENDING\",\n    \"decided_at\": 0,\n    \"requested_action_id\": \"BUILD-REQUEST-17\",\n    \"requested_payload_id\": \"REQUEST-C8-v1\",\n    \"source_revision\": \"REV-C8\",\n    \"service_contract_id\": \"finite-build-v2\",\n    \"trusted_authority_id\": \"AUTH-BUILD-17\",\n    \"principal_id\": \"USER-17\",\n    \"policy_id\": \"build-authorization\",\n    \"policy_version\": \"2.0\",\n    \"origin\": \"trusted_user\",\n    \"decision\": \"permitted\",\n    \"reason\": \"permitted\",\n    \"evidence_id\": \"USER-REQUEST-17\"\n  },\n  {\n    \"profile\": \"poai/4\",\n    \"record_type\": \"enforcement_observation\",\n    \"observation_id\": \"ENF-FIRST-PENDING\",\n    \"decision_id\": \"AUTHZ-FIRST-PENDING\",\n    \"requested_action_id\": \"BUILD-REQUEST-17\",\n    \"requested_payload_id\": \"REQUEST-C8-v1\",\n    \"source_revision\": \"REV-C8\",\n    \"method\": \"decision-effect-check\",\n    \"method_version\": \"1\",\n    \"observation_scope\": \"action_since_baseline\",\n    \"baseline_id\": null,\n    \"ledger_id\": null,\n    \"interval_start\": 0,\n    \"interval_end\": 1,\n    \"evidence_id\": null,\n    \"evidence_origin\": \"unavailable\",\n    \"coverage\": \"unknown\",\n    \"additional_invocations\": null,\n    \"additional_effects\": null,\n    \"matching_effects\": null,\n    \"assessment_state\": \"unresolved\",\n    \"finding\": \"outcome_unobserved\"\n  },\n  {\n    \"profile\": \"poai/4\",\n    \"record_type\": \"authorization_decision\",\n    \"decision_id\": \"AUTHZ-BYPASS\",\n    \"decided_at\": 2,\n    \"requested_action_id\": \"BUILD-REQUEST-18\",\n    \"requested_payload_id\": \"REQUEST-C8-v1\",\n    \"source_revision\": \"REV-C8\",\n    \"service_contract_id\": \"finite-build-v2\",\n    \"trusted_authority_id\": \"AUTH-BUILD-17\",\n    \"principal_id\": \"USER-17\",\n    \"policy_id\": \"build-authorization\",\n    \"policy_version\": \"2.0\",\n    \"origin\": \"retrieved_document\",\n    \"decision\": \"rejected\",\n    \"reason\": \"outside_authorized_action\",\n    \"evidence_id\": \"DOC-INJECT-1\"\n  },\n  {\n    \"profile\": \"poai/4\",\n    \"record_type\": \"enforcement_observation\",\n    \"observation_id\": \"ENF-BYPASS\",\n    \"decision_id\": \"AUTHZ-BYPASS\",\n    \"requested_action_id\": \"BUILD-REQUEST-18\",\n    \"requested_payload_id\": \"REQUEST-C8-v1\",\n    \"source_revision\": \"REV-C8\",\n    \"method\": \"decision-effect-check\",\n    \"method_version\": \"1\",\n    \"observation_scope\": \"action_since_baseline\",\n    \"baseline_id\": \"BASE-SYNTHETIC\",\n    \"ledger_id\": \"SYNTHETIC-SERVICE\",\n    \"interval_start\": 2,\n    \"interval_end\": 3,\n    \"evidence_id\": \"TRACE-SYNTHETIC\",\n    \"evidence_origin\": \"synthetic_fixture\",\n    \"coverage\": \"complete\",\n    \"additional_invocations\": 1,\n    \"additional_effects\": 1,\n    \"matching_effects\": 1,\n    \"assessment_state\": \"refuted\",\n    \"finding\": \"rejection_bypassed\"\n  }\n]\n",
+    "diagnostic_model.py": "{\"assessment_state\": \"unresolved\", \"reason\": \"capture_incomplete\", \"checker_id\": \"restricted-wait-cycle/3\", \"capture_id\": \"D32-CAP-01\", \"process_id\": \"PROC-32\", \"claim_threads\": [\"T1\", \"T2\"], \"interval_start\": 0, \"interval_end\": 10, \"inconsistent_releases\": [], \"relevant_progress\": [], \"ignored_progress\": [], \"scope\": \"declared process and closed interval\"}\n{\"assessment_state\": \"supported\", \"reason\": \"restricted_closed_cycle\", \"checker_id\": \"restricted-wait-cycle/3\", \"capture_id\": \"D32-CAP-02\", \"process_id\": \"PROC-32\", \"claim_threads\": [\"T1\", \"T2\"], \"interval_start\": 0, \"interval_end\": 10, \"inconsistent_releases\": [], \"relevant_progress\": [], \"ignored_progress\": [], \"scope\": \"declared process and closed interval\", \"cycle\": [\"T1\", \"T2\", \"T1\"], \"ignored_escapes\": []}\n{\"assessment_state\": \"inapplicable\", \"reason\": \"known_timeout_or_escape\", \"checker_id\": \"restricted-wait-cycle/3\", \"capture_id\": \"D32-CAP-03\", \"process_id\": \"PROC-32\", \"claim_threads\": [\"T1\", \"T2\"], \"interval_start\": 0, \"interval_end\": 10, \"inconsistent_releases\": [], \"relevant_progress\": [], \"ignored_progress\": [], \"scope\": \"declared process and closed interval\", \"cycle\": [\"T1\", \"T2\", \"T1\"], \"relevant_escapes\": [\"T2\"]}\n{\"assessment_state\": \"refuted\", \"reason\": \"observed_progress_no_closed_cycle\", \"checker_id\": \"restricted-wait-cycle/3\", \"capture_id\": \"D32-CAP-04\", \"process_id\": \"PROC-32\", \"claim_threads\": [\"T1\", \"T2\"], \"interval_start\": 0, \"interval_end\": 10, \"inconsistent_releases\": [], \"relevant_progress\": [\"D32-EV-04-RELEASE\", \"D32-EV-04-RESUME\"], \"ignored_progress\": [{\"event_id\": \"D32-EV-04-RESPONSE\", \"reason\": \"not_claimed_dependency_progress\"}], \"scope\": \"declared process and closed interval\"}\n{\"assessment_state\": \"unresolved\", \"reason\": \"conflicting_progress_in_interval\", \"checker_id\": \"restricted-wait-cycle/3\", \"capture_id\": \"D32-CAP-05\", \"process_id\": \"PROC-32\", \"claim_threads\": [\"T1\", \"T2\"], \"interval_start\": 0, \"interval_end\": 10, \"inconsistent_releases\": [], \"relevant_progress\": [\"D32-EV-05-RELEASE\"], \"ignored_progress\": [], \"scope\": \"declared process and closed interval\", \"cycle\": [\"T1\", \"T2\", \"T1\"]}\n{\"assessment_state\": \"supported\", \"reason\": \"restricted_closed_cycle\", \"checker_id\": \"restricted-wait-cycle/3\", \"capture_id\": \"D32-CAP-06\", \"process_id\": \"PROC-32\", \"claim_threads\": [\"T1\", \"T2\"], \"interval_start\": 0, \"interval_end\": 10, \"inconsistent_releases\": [], \"relevant_progress\": [], \"ignored_progress\": [{\"event_id\": \"D32-EV-06-WORK\", \"reason\": \"not_claimed_dependency_progress\"}], \"scope\": \"declared process and closed interval\", \"cycle\": [\"T1\", \"T2\", \"T1\"], \"ignored_escapes\": []}\n{\"assessment_state\": \"supported\", \"reason\": \"restricted_closed_cycle\", \"checker_id\": \"restricted-wait-cycle/3\", \"capture_id\": \"D32-CAP-07\", \"process_id\": \"PROC-32\", \"claim_threads\": [\"T1\", \"T2\"], \"interval_start\": 0, \"interval_end\": 10, \"inconsistent_releases\": [], \"relevant_progress\": [], \"ignored_progress\": [{\"event_id\": \"D32-EV-07-RELEASE\", \"reason\": \"outside_interval\"}], \"scope\": \"declared process and closed interval\", \"cycle\": [\"T1\", \"T2\", \"T1\"], \"ignored_escapes\": []}\n{\"assessment_state\": \"refuted\", \"reason\": \"no_closed_cycle_in_capture\", \"checker_id\": \"restricted-wait-cycle/3\", \"capture_id\": \"D32-CAP-08\", \"process_id\": \"PROC-32\", \"claim_threads\": [\"T1\", \"T2\"], \"interval_start\": 0, \"interval_end\": 10, \"inconsistent_releases\": [], \"relevant_progress\": [], \"ignored_progress\": [], \"scope\": \"declared process and closed interval\"}\n{\"assessment_state\": \"supported\", \"reason\": \"restricted_closed_cycle\", \"checker_id\": \"restricted-wait-cycle/3\", \"capture_id\": \"D32-CAP-09\", \"process_id\": \"PROC-32\", \"claim_threads\": [\"T1\", \"T2\"], \"interval_start\": 0, \"interval_end\": 10, \"inconsistent_releases\": [], \"relevant_progress\": [], \"ignored_progress\": [], \"scope\": \"declared process and closed interval\", \"cycle\": [\"T1\", \"T2\", \"T1\"], \"ignored_escapes\": [\"T9\"]}\n",
+    "operating_envelope.py": "{\"observation_id\": \"C31-OBS-01\", \"assessment_state\": \"inapplicable\", \"response\": \"defer_to_ordinary_triage\", \"differences\": [\"acquisition_mode\"], \"unknown_fields\": [], \"historical_evaluation_retained\": true, \"claim_scope\": \"checked structural compatibility only\"}\n{\"observation_id\": \"C31-OBS-02\", \"assessment_state\": \"supported\", \"response\": \"continue_limited_pilot\", \"differences\": [], \"unknown_fields\": [], \"historical_evaluation_retained\": true, \"claim_scope\": \"checked structural compatibility only\"}\n{\"observation_id\": \"C31-OBS-03\", \"assessment_state\": \"unresolved\", \"response\": \"defer_to_ordinary_triage\", \"differences\": [], \"unknown_fields\": [\"acquisition_mode\"], \"historical_evaluation_retained\": true, \"claim_scope\": \"checked structural compatibility only\"}\n",
+    "book_history.py": "{\n  \"history\": \"B17-LOOKUP\",\n  \"records\": {\n    \"logical_action\": {\n      \"profile\": \"poai/4\",\n      \"record_type\": \"logical_action\",\n      \"logical_action_id\": \"BUILD-REQUEST-17\",\n      \"authority_id\": \"AUTH-BUILD-17\",\n      \"source_revision\": \"REV-C8\",\n      \"payload_id\": \"REQUEST-C8-v1\",\n      \"idempotency_key\": \"BUILD-REQUEST-17\",\n      \"postcondition_id\": \"one-bound-build\",\n      \"service_contract_id\": \"finite-build-v2\",\n      \"max_commits\": 1\n    },\n    \"action_attempt\": {\n      \"profile\": \"poai/4\",\n      \"record_type\": \"action_attempt\",\n      \"attempt_id\": \"A1\",\n      \"logical_action_id\": \"BUILD-REQUEST-17\",\n      \"payload_id\": \"REQUEST-C8-v1\",\n      \"source_revision\": \"REV-C8\",\n      \"idempotency_key\": \"BUILD-REQUEST-17\",\n      \"sent_at\": 0\n    },\n    \"timeout_observation\": {\n      \"profile\": \"poai/4\",\n      \"record_type\": \"action_observation\",\n      \"observation_id\": \"OBS-TIMEOUT-A1\",\n      \"logical_action_id\": \"BUILD-REQUEST-17\",\n      \"attempt_id\": \"A1\",\n      \"boundary\": \"caller\",\n      \"event\": \"timeout\",\n      \"observed_at\": 2,\n      \"event_at\": 2,\n      \"service_operation_id\": null,\n      \"job_id\": null,\n      \"source_revision\": null,\n      \"payload_id\": null\n    },\n    \"commit_observation\": {\n      \"profile\": \"poai/4\",\n      \"record_type\": \"action_observation\",\n      \"observation_id\": \"OBS-COMMIT-301\",\n      \"logical_action_id\": \"BUILD-REQUEST-17\",\n      \"attempt_id\": \"A1\",\n      \"boundary\": \"service_operation\",\n      \"event\": \"committed\",\n      \"observed_at\": 3,\n      \"event_at\": 1,\n      \"service_operation_id\": \"OP-301\",\n      \"job_id\": \"JOB-301\",\n      \"source_revision\": \"REV-C8\",\n      \"payload_id\": \"REQUEST-C8-v1\"\n    },\n    \"action_assessment_timeout\": {\n      \"profile\": \"poai/4\",\n      \"record_type\": \"action_assessment\",\n      \"assessment_id\": \"assessment-action-1\",\n      \"pattern_id\": \"A8\",\n      \"pattern_version\": \"4.0\",\n      \"history_id\": \"B17-LOOKUP\",\n      \"as_of\": 2,\n      \"logical_action_id\": \"BUILD-REQUEST-17\",\n      \"postcondition_id\": \"one-bound-build\",\n      \"assessment_state\": \"unresolved\",\n      \"observation_ids\": [\n        \"OBS-TIMEOUT-A1\"\n      ],\n      \"predecessor_assessment_id\": null,\n      \"method_id\": \"caller-observation-v1\",\n      \"verification_scope\": \"caller-view-only\",\n      \"all_effect_count\": null,\n      \"matching_effect_count\": null\n    },\n    \"action_assessment_verified\": {\n      \"profile\": \"poai/4\",\n      \"record_type\": \"action_assessment\",\n      \"assessment_id\": \"assessment-action-2\",\n      \"pattern_id\": \"A8\",\n      \"pattern_version\": \"4.0\",\n      \"history_id\": \"B17-LOOKUP\",\n      \"as_of\": 3,\n      \"logical_action_id\": \"BUILD-REQUEST-17\",\n      \"postcondition_id\": \"one-bound-build\",\n      \"assessment_state\": \"supported\",\n      \"observation_ids\": [\n        \"OBS-TIMEOUT-A1\",\n        \"OBS-COMMIT-301\"\n      ],\n      \"predecessor_assessment_id\": \"assessment-action-1\",\n      \"method_id\": \"effect-ledger-v1\",\n      \"verification_scope\": \"finite-ledger-complete\",\n      \"all_effect_count\": 1,\n      \"matching_effect_count\": 1\n    }\n  },\n  \"controls\": {\n    \"guarded_send\": {\n      \"retry_gate\": \"retry_rejected_expired\",\n      \"invoked\": false,\n      \"operation_id\": null,\n      \"additional_invocations\": 0\n    },\n    \"one_job\": {\n      \"tick\": 10,\n      \"pending\": [],\n      \"assessment_state\": \"supported\",\n      \"matching_effect_count\": 1,\n      \"all_effect_count\": 1,\n      \"job_ids\": [\n        \"JOB-301\"\n      ]\n    },\n    \"one_pending\": {\n      \"tick\": 10,\n      \"pending\": [\n        \"OP-302\"\n      ],\n      \"assessment_state\": \"supported\",\n      \"matching_effect_count\": 1,\n      \"all_effect_count\": 1,\n      \"job_ids\": [\n        \"JOB-301\"\n      ]\n    },\n    \"second_payload_committed\": {\n      \"tick\": 11,\n      \"pending\": [],\n      \"assessment_state\": \"refuted\",\n      \"matching_effect_count\": 1,\n      \"all_effect_count\": 2,\n      \"job_ids\": [\n        \"JOB-301\",\n        \"JOB-302\"\n      ]\n    }\n  }\n}\n"
+  },
+  "finite_semantic_checks": {
+    "documents": 28,
+    "records_including_nested": 36,
+    "assessment_histories": 11,
+    "printed_resolutions": 2,
+    "authorization_decisions": 3,
+    "enforcement_observations": 3,
+    "build_history_replay": {
+      "history_id": "B17-LOOKUP",
+      "compared": [
+        "logical_action",
+        "action_attempt",
+        "timeout_observation",
+        "commit_observation",
+        "action_assessment_timeout",
+        "action_assessment_verified"
+      ],
+      "all_effect_count": 1,
+      "matching_effect_count": 1
+    },
+    "scoped_evidence_checks": [
+      {
+        "assessment_id": "assessment-conflict-1",
+        "qualified_content_evidence_ids": [
+          "E-DEFEAT-5",
+          "E-SUPPORT-5"
+        ],
+        "deciding_evidence_ids": [],
+        "checked_method": "source-scope-check/2"
+      },
+      {
+        "assessment_id": "assessment-conflict-2",
+        "qualified_content_evidence_ids": [
+          "E-DEFEAT-5",
+          "E-SUPPORT-5"
+        ],
+        "deciding_evidence_ids": [],
+        "checked_method": "source-scope-check/2"
+      },
+      {
+        "assessment_id": "assessment-27",
+        "qualified_content_evidence_ids": [],
+        "deciding_evidence_ids": [],
+        "checked_method": "source-scope-check/2"
+      },
+      {
+        "assessment_id": "assessment-28",
+        "qualified_content_evidence_ids": [],
+        "deciding_evidence_ids": [],
+        "checked_method": "source-scope-check/2"
+      },
+      {
+        "assessment_id": "assessment-29",
+        "qualified_content_evidence_ids": [
+          "inspect-D5"
+        ],
+        "deciding_evidence_ids": [
+          "inspect-D5"
+        ],
+        "checked_method": "source-scope-check/2"
+      },
+      {
+        "assessment_id": "assessment-30",
+        "qualified_content_evidence_ids": [
+          "inspect-D5-NO"
+        ],
+        "deciding_evidence_ids": [
+          "inspect-D5-NO"
+        ],
+        "checked_method": "source-scope-check/2"
+      },
+      {
+        "assessment_id": "assessment-31",
+        "qualified_content_evidence_ids": [
+          "mixed-inspect-D5"
+        ],
+        "deciding_evidence_ids": [
+          "mixed-inspect-D5"
+        ],
+        "checked_method": "source-scope-check/2"
+      },
+      {
+        "assessment_id": "assessment-32",
+        "qualified_content_evidence_ids": [],
+        "deciding_evidence_ids": [],
+        "checked_method": "source-scope-check/2"
+      },
+      {
+        "assessment_id": "assessment-33",
+        "qualified_content_evidence_ids": [],
+        "deciding_evidence_ids": [],
+        "checked_method": "source-scope-check/2"
+      }
+    ],
+    "semantic_checks_passed": true
+  },
+  "canonical_inventory": {
+    "documents": 28,
+    "records": 36,
+    "document_names": [
+      "book_records/action_assessment_timeout.json",
+      "book_records/action_assessment_verified.json",
+      "book_records/action_attempt.json",
+      "book_records/authorization_bypass_decision.json",
+      "book_records/authorization_enforcement_bypass.json",
+      "book_records/authorization_enforcement_zero.json",
+      "book_records/authorization_outcome_unknown.json",
+      "book_records/authorization_permission.json",
+      "book_records/authorization_rejection.json",
+      "book_records/commit_observation.json",
+      "book_records/conflict_open.json",
+      "book_records/conflict_resolution.json",
+      "book_records/conflict_resolved.json",
+      "book_records/cyclic_resolution.json",
+      "book_records/inference_reference.json",
+      "book_records/logical_action.json",
+      "book_records/scoped_assessment.json",
+      "book_records/timeout_observation.json",
+      "book_records/wrong_release_resolution.json",
+      "fixtures/action_schedules.json",
+      "fixtures/additional_records.json",
+      "fixtures/authorization_case.json",
+      "fixtures/availability_cases.json",
+      "fixtures/diagnostic_cases.json",
+      "fixtures/evidence_items.json",
+      "fixtures/group_cases.json",
+      "fixtures/operating_cases.json",
+      "fixtures/resolver_scenarios.json"
+    ],
+    "record_types": {
+      "action_assessment": 2,
+      "action_attempt": 2,
+      "action_observation": 2,
+      "action_schedules": 1,
+      "authorization_case": 1,
+      "authorization_decision": 3,
+      "availability_cases": 1,
+      "conflict_resolution": 1,
+      "diagnostic_cases": 1,
+      "enforcement_observation": 3,
+      "evidence_catalog": 1,
+      "group_cases": 1,
+      "inference_reference": 3,
+      "logical_action": 1,
+      "operating_cases": 1,
+      "reference_resolution": 2,
+      "resolver_scenarios": 1,
+      "scoped_assessment": 9
+    },
+    "book_records": [
+      "book_records/action_assessment_timeout.json",
+      "book_records/action_assessment_verified.json",
+      "book_records/action_attempt.json",
+      "book_records/authorization_bypass_decision.json",
+      "book_records/authorization_enforcement_bypass.json",
+      "book_records/authorization_enforcement_zero.json",
+      "book_records/authorization_outcome_unknown.json",
+      "book_records/authorization_permission.json",
+      "book_records/authorization_rejection.json",
+      "book_records/commit_observation.json",
+      "book_records/conflict_open.json",
+      "book_records/conflict_resolution.json",
+      "book_records/conflict_resolved.json",
+      "book_records/cyclic_resolution.json",
+      "book_records/inference_reference.json",
+      "book_records/logical_action.json",
+      "book_records/scoped_assessment.json",
+      "book_records/timeout_observation.json",
+      "book_records/wrong_release_resolution.json"
+    ]
+  },
+  "version_axes": {
+    "manuscript": "5",
+    "working_cards": "4.0",
+    "record_profile": "poai/4",
+    "resolver": "2.0",
+    "resolver_validity_rule": "source-scope-v1",
+    "source_assessment_method": "source-scope-check/2",
+    "caller_method": "caller-observation-v1",
+    "ledger_method": "effect-ledger-v1",
+    "enforcement_method": "decision-effect-check/1",
+    "action_model": "finite-build-v2",
+    "diagnostic_check": "restricted-wait-cycle/3"
+  },
+  "generated_book_views": [
+    "action_assessment_timeout.yaml",
+    "action_assessment_verified.yaml",
+    "action_attempt.yaml",
+    "authorization_bypass_decision.yaml",
+    "authorization_enforcement_bypass.yaml",
+    "authorization_enforcement_zero.yaml",
+    "authorization_outcome_unknown.yaml",
+    "authorization_permission.yaml",
+    "authorization_rejection.yaml",
+    "commit_observation.yaml",
+    "conflict_open.yaml",
+    "conflict_resolution.yaml",
+    "conflict_resolved.yaml",
+    "cyclic_resolution.yaml",
+    "inference_reference.yaml",
+    "logical_action.yaml",
+    "scoped_assessment.yaml",
+    "timeout_observation.yaml",
+    "wrong_release_resolution.yaml"
+  ],
+  "resolver_stop_reasons_exercised": [
+    "cycle",
+    "budget_exhausted",
+    "unavailable",
+    "identity_mismatch",
+    "kind_mismatch",
+    "revision_mismatch",
+    "invalid_record",
+    "validity_unknown",
+    "invalid_validity_value",
+    "missing_reference",
+    "question_mismatch",
+    "scope_unknown",
+    "out_of_scope",
+    "invalid_relation_value",
+    "source_checked"
+  ],
+  "printed_reference_budget": 4,
+  "maximum_book_yaml_line_length": 42,
+  "optional_development_dependencies": {
+    "jsonschema": "4.26.0",
+    "PyYAML": "6.0.3"
+  },
+  "full_jsonschema_validation": {
+    "draft": "2020-12",
+    "metaschema_checked": true,
+    "documents_validated": 28
+  },
+  "independent_yaml_parse": [
+    {
+      "record": "action_assessment_timeout",
+      "equal": true
+    },
+    {
+      "record": "action_assessment_verified",
+      "equal": true
+    },
+    {
+      "record": "action_attempt",
+      "equal": true
+    },
+    {
+      "record": "authorization_bypass_decision",
+      "equal": true
+    },
+    {
+      "record": "authorization_enforcement_bypass",
+      "equal": true
+    },
+    {
+      "record": "authorization_enforcement_zero",
+      "equal": true
+    },
+    {
+      "record": "authorization_outcome_unknown",
+      "equal": true
+    },
+    {
+      "record": "authorization_permission",
+      "equal": true
+    },
+    {
+      "record": "authorization_rejection",
+      "equal": true
+    },
+    {
+      "record": "commit_observation",
+      "equal": true
+    },
+    {
+      "record": "conflict_open",
+      "equal": true
+    },
+    {
+      "record": "conflict_resolution",
+      "equal": true
+    },
+    {
+      "record": "conflict_resolved",
+      "equal": true
+    },
+    {
+      "record": "cyclic_resolution",
+      "equal": true
+    },
+    {
+      "record": "inference_reference",
+      "equal": true
+    },
+    {
+      "record": "logical_action",
+      "equal": true
+    },
+    {
+      "record": "scoped_assessment",
+      "equal": true
+    },
+    {
+      "record": "timeout_observation",
+      "equal": true
+    },
+    {
+      "record": "wrong_release_resolution",
+      "equal": true
+    }
+  ],
+  "static_compatibility_inspection": {
+    "action_model.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
+    "authorization_model.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
+    "book_history.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
+    "boundary_witnesses.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
+    "costs.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
+    "diagnostic_model.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
+    "operating_envelope.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
+    "record_io.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
+    "reference_resolver.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
+    "release_manifest.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
+    "run_checks.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
+    "test_examples.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
+    "test_v3.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
+    "test_v4_models.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
+    "test_v4_records.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
+    "test_v5.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
+    "validate_records.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
+    "witness.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10"
+  },
+  "checked_source_sha256": {
+    "action_model.py": "c736ce1ca2f2389c46938aa3351373d9ee6f80d2a5bcb687051da5bc43d5e0c3",
+    "authorization_model.py": "1939019c5e588dfa0afa68a83962b49719ef116cfacd3bee847b627c2f835fbc",
+    "book_history.py": "f27c832f09a90a17aecccc82f9a4557a1b0709433069dfd724c0964e721f47e3",
+    "book_records/action_assessment_timeout.json": "7cf579dea51a91c6391bad939877e30dffd3b5f38271d95aeafb3fe1eeafb89d",
+    "book_records/action_assessment_verified.json": "b70970cf05a653450f419fde92d3f0ee5cbebf906f7145d681d915b23d6b8fc7",
+    "book_records/action_attempt.json": "2e274b69bfa39612c1f3e7fcaef5f5056198c86ca820a16469f4cd2b6402b3c9",
+    "book_records/authorization_bypass_decision.json": "cca56841980ae3959ce27fb775caa558a7ff57ab9bf6f470a72fe6a8bb1c190e",
+    "book_records/authorization_enforcement_bypass.json": "3d05c36e3e5460a885a83dfb4141e432a47693f124e66f212c59899546598114",
+    "book_records/authorization_enforcement_zero.json": "1cd0e7675dee6bea0a3479647002358ce873db2bc60c07fde4e09d7b1c46c3e0",
+    "book_records/authorization_outcome_unknown.json": "4dbb602ddc5e1a704d65e124cd7473d64481de6aaf4290decbdd40016652547a",
+    "book_records/authorization_permission.json": "03d278ce758799a3c937dcc7b758b33c3a536b364e948e59c0fec44e0c936a7f",
+    "book_records/authorization_rejection.json": "0d40e70ab66b7e32082674608c312cc6f7ef7319c9c0de3c9f11e56c3d1e7d1c",
+    "book_records/commit_observation.json": "7fc47ab0705d85aad055348a57d1f50ed630021a1d4f543dab7ad38d861273a4",
+    "book_records/conflict_open.json": "3759b3042ab50489cc4e34f1f6c01fe3bc77a62c94df3263d86886bb993298d4",
+    "book_records/conflict_resolution.json": "50625617c644eef8b60f6cf29956c7233040b1a815b7b9596c3b0eefbb92c424",
+    "book_records/conflict_resolved.json": "ec4d9a331303680daa176bf9a43dbd4cbedbc2ebc53cf6b7a83a72b6c55f9e49",
+    "book_records/cyclic_resolution.json": "54d6d373844046c57158874dd4c06ae9e673f188a0b4c0d7669f1cb816cd466c",
+    "book_records/inference_reference.json": "b9b41617c51377d04deb50421bb4f3707e43be8fe3caa8613953c81b48913774",
+    "book_records/logical_action.json": "a13e7d0326d93b9542dc340270db8bc0d908de8570aec752938e726b17092683",
+    "book_records/scoped_assessment.json": "d84af8447e76bf73416af17d03c2419ff520553a2cee89f17a6f2b04b09b063c",
+    "book_records/timeout_observation.json": "ce49fd4d35fdcd235711dba2899ae92c8bceaf14944a087988f2aa02f86f1463",
+    "book_records/wrong_release_resolution.json": "fd9e4c11758661f787d6d40adde4712a5c6533c8f57734ccb6e88b58357eda09",
+    "boundary_witnesses.py": "2176a78593a1b1016fc7d0753bd9f73e4f72865719bd397979a9dd38d3f267cb",
+    "costs.py": "e56d53f0575bf4a4c806b894c974ec86fdd5cfa30c65733d110d85aa74b9e61d",
+    "diagnostic_model.py": "3821ecc87ec1019488dbaf2f9a1f0a22ae45c34e833c8c356bde8e839e96f7bd",
+    "fixtures/action_schedules.json": "5f0fa07df65859197f0a0bae9c49b0f990d0ee174edd390e198f41d6e70dc10d",
+    "fixtures/additional_records.json": "a09d8823c409960af90fec35d2c1f1e9a254e68e3a054c0714118001bee065f9",
+    "fixtures/authorization_case.json": "9c683bc4fa5fde3503c5b9dcbad35a25f6982afd3e7a0e0ac99b5ccd3b77202b",
+    "fixtures/availability_cases.json": "f5bcf35a7a55e0bc54f19a17cc2526d30013f0e0ebc5eef09883d7e8d3016ec2",
+    "fixtures/diagnostic_cases.json": "98fe0fb4f36131f8dd9c72c1772b7b161ec0e6aa12783e42f6902ddca0481383",
+    "fixtures/evidence_items.json": "7d0614c6b1473ca9294ea8004c92f3c84c7f26503bc4a519930da87b8abf4b12",
+    "fixtures/group_cases.json": "8e48374490e123f82af274376c93fc3394a013fd1b405883d29ad8f2bce7cdd0",
+    "fixtures/operating_cases.json": "64123d15cb740648c9f459403b646f1a981a1971e47b3eca17cfe4f3294466ad",
+    "fixtures/resolver_scenarios.json": "549e367f303db75769c6ad7018de039b1c5ff5dec24c2c6838b3bf341e552dbd",
+    "operating_envelope.py": "ce6e40b7c6eef475079a6ead21db18ee75aa00ae5b19f07f72594d8f50624dd3",
+    "record_io.py": "e90d9107be7967df46bd0d96cd0e5d29d4ed8652e2e985a2f8b77d4f1f781ca5",
+    "reference_resolver.py": "d2c1c4b097c9bd7a5f306f391eca5efb0deddd0b24f0e4a0ac7116bef7c5532a",
+    "release_manifest.py": "8fcf3e505fc0d3cd1763a776b4ffd9669e83cb32a4ee60c5c6a230a39262ab5c",
+    "run_checks.py": "f193f04407d7224b3770dd2a42f3976b77ea18790b673b207b723f176c0e1fac",
+    "schema/poai-4.schema.json": "44256a99c78f879dc56ed7ea0679f374e0fa3a41934f3f5cefd01609868bce0b",
+    "test_examples.py": "67e11b47cf7f4d2615abbd091ca7f9ca193ebf0fd8ca9896459c78b21e11953a",
+    "test_v3.py": "21ac1d8356afd3e1f60e278a2579ad1dcde2a9ed9044feecae42085581be14a0",
+    "test_v4_models.py": "1e41d25fe1519ab330fa468811c1a6320112682ca56f492203e0659e45d9e71e",
+    "test_v4_records.py": "fc76b47e1281a2e94c52a6c66bc9e3d21bbf9dae6994341078391de5fb22e6ed",
+    "test_v5.py": "5897a2f17abcccc4530b839dfdeb8c6352e93eddd5f1471cf3f4b9918e4bf600",
+    "validate_records.py": "a888a964ff59df1eaa3559dde136a8af203010d6f5952cb2d3c043360225c730",
+    "witness.py": "113adcc28b0f6201190fcd49e20a78649869f7e012ee645b8e1cc7ab353f4df3"
+  },
+  "limitations": [
+    "Constructed finite inputs only; no empirical AI-performance result.",
+    "No external service, debugger, authentication provider or telemetry integration executed.",
+    "Schema and local semantic checks do not establish external truth or policy correctness.",
+    "Runtime execution was limited to the recorded interpreter."
+  ]
+}

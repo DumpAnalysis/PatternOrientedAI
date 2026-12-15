@@ -1,0 +1,18 @@
+{
+  "profile": "poai/4",
+  "record_type": "reference_resolution",
+  "resolution_id": "resolution-wrong-release",
+  "resolver_version": "2.0",
+  "fixture_id": "wrong-release",
+  "reference_id": "ref-M-1",
+  "path": [
+    "M",
+    "R",
+    "D4"
+  ],
+  "stopped_at": "D4",
+  "lookups": 3,
+  "stop_reason": "out_of_scope",
+  "recorded_bearing": null,
+  "assessment_id": "assessment-27"
+}

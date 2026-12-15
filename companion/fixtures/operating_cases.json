@@ -1,0 +1,68 @@
+{
+  "profile": "poai/4",
+  "record_type": "operating_cases",
+  "envelope_id": "C31-ENV-01",
+  "evaluation_claim": "structural compatibility",
+  "evaluated_conditions": {
+    "model_id": "M31",
+    "release_id": "R31",
+    "input_schema": "triage/1",
+    "service_configuration": "standard",
+    "acquisition_mode": "direct",
+    "feature_cutoff_seconds": 120,
+    "permission_scope": "advisory_only"
+  },
+  "promotion": {
+    "promotion_id": "C31-PROMOTE-01",
+    "permission_scope": "advisory_only",
+    "mode": "limited_monitored_pilot",
+    "authorized_by": "triage-owner/fixture",
+    "permitted_population": "standard-service incidents",
+    "review_arrangement": "designated reviewers; ordinary triage remains available",
+    "stopping_route": "defer_to_ordinary_triage"
+  },
+  "observations": [
+    {
+      "observation_id": "C31-OBS-01",
+      "conditions": {
+        "model_id": "M31",
+        "release_id": "R31",
+        "input_schema": "triage/1",
+        "service_configuration": "standard",
+        "acquisition_mode": "buffered",
+        "feature_cutoff_seconds": 120,
+        "permission_scope": "advisory_only"
+      },
+      "expected_state": "inapplicable",
+      "expected_response": "defer_to_ordinary_triage"
+    },
+    {
+      "observation_id": "C31-OBS-02",
+      "conditions": {
+        "model_id": "M31",
+        "release_id": "R31",
+        "input_schema": "triage/1",
+        "service_configuration": "standard",
+        "acquisition_mode": "direct",
+        "feature_cutoff_seconds": 120,
+        "permission_scope": "advisory_only"
+      },
+      "expected_state": "supported",
+      "expected_response": "continue_limited_pilot"
+    },
+    {
+      "observation_id": "C31-OBS-03",
+      "conditions": {
+        "model_id": "M31",
+        "release_id": "R31",
+        "input_schema": "triage/1",
+        "service_configuration": "standard",
+        "acquisition_mode": null,
+        "feature_cutoff_seconds": 120,
+        "permission_scope": "advisory_only"
+      },
+      "expected_state": "unresolved",
+      "expected_response": "defer_to_ordinary_triage"
+    }
+  ]
+}

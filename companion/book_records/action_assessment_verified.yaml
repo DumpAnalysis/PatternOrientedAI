@@ -1,0 +1,19 @@
+profile: poai/4
+record_type: action_assessment
+assessment_id: assessment-action-2
+pattern_id: A8
+pattern_version: "4.0"
+history_id: B17-LOOKUP
+as_of: 3
+logical_action_id: BUILD-REQUEST-17
+postcondition_id: one-bound-build
+assessment_state: supported
+observation_ids:
+  - OBS-TIMEOUT-A1
+  - OBS-COMMIT-301
+predecessor_assessment_id:
+  assessment-action-1
+method_id: effect-ledger-v1
+verification_scope: finite-ledger-complete
+all_effect_count: 1
+matching_effect_count: 1
