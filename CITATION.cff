@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this software snapshot and the corresponding manuscript version when reporting results."
+type: software
+title: "Pattern-Oriented AI — Executable Companion"
+authors:
+  - family-names: "Vostokov"
+    given-names: "Dmitry"
+    affiliation: "Software Diagnostics Institute"
+version: "book-v6"
+date-released: "2026-12-15"
+abstract: "Finite experiments for fourteen working cards, with scoped assessment records, action histories and diagnostic controls."
+keywords:
+  - pattern languages
+  - artificial intelligence
+  - software diagnostics
+  - observability
+  - software testing
+license-url: "https://polyformproject.org/licenses/strict/1.0.0/"

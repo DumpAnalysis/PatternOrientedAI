@@ -1,10 +1,19 @@
-# Pattern-Oriented AI: Version 5 companion
+# Pattern-Oriented AI: Version 6 companion
 
 This package makes the book's finite examples executable and connects printed
 records to the same inputs used by the checks. It contains **constructed local
 fixtures**. It makes no network calls, measures no model performance, and does
 not implement a production evidence, authorization, diagnostics, or build
 service. Earlier release artifacts are preserved separately.
+
+## The book-v6 experiments
+
+`card_labs.py` runs 42 examples for the fourteen working cards. The card
+guide in `Card_evidence.csv` maps the claims to printed pages, function
+names, test names and limits. Use `python card_labs.py --card A5 --json`
+to inspect one card or `python card_labs.py` for the full list. The data in
+`experiments/` are exercise inputs, separate from the 28 documents in
+the closed poai/4 record profile.
 
 ## Run
 
@@ -19,6 +28,7 @@ can therefore cause the original manifest check to report a difference.
 Regenerating the manifest would replace the release baseline.
 
 ```bash
+python card_labs.py --card A5 --json
 python witness.py
 python reference_resolver.py
 python costs.py
@@ -28,13 +38,13 @@ python boundary_witnesses.py
 python authorization_model.py
 python diagnostic_model.py
 python operating_envelope.py
-python -m unittest -v test_examples test_v3 test_v4_records test_v4_models test_v5
+python -m unittest -v test_examples test_v3 test_v4_records test_v4_models test_v5 test_v6
 python validate_records.py
 python record_io.py --check
 python run_checks.py
 ```
 
-`python run_checks.py` runs all five test modules, the declared demonstrations, finite semantic
+`python run_checks.py` runs all six test modules, the declared demonstrations, finite semantic
 checks, generated-view comparison, and compatibility inspection, then writes
 `results/check_results.json`. It records the actual interpreter and input
 hashes. It does not install dependencies or runtimes.
@@ -77,7 +87,7 @@ Version identifiers have separate scopes:
 
 | Artifact or contract | Identity in this release |
 | --- | --- |
-| Manuscript | Version 5 |
+| Manuscript | Version 6 |
 | Working pattern cards | Version 4.0 |
 | Application record profile | `poai/4` |
 | Reference resolver | Version 2.0 |
@@ -209,7 +219,7 @@ effect count, job identity, and source revision rather than merely counting
 successful replies. A separate intentionally unguarded expiry example creates
 JOB-301 and JOB-302 and refutes an unbounded same-key retry guarantee.
 
-The Version 5 checks vary retention and time, exercise the guarded-send path,
+The Version 6 checks vary retention and time, exercise the guarded-send path,
 and inspect payload and operation bindings in the ledger. A rejected guard
 decision adds no service invocation or committed effect. Direct service calls in low-level
 contract tests and the expiry counterexample deliberately isolate the service
@@ -303,5 +313,5 @@ contains exact test and demonstration output. `REVIEW_QUESTIONS.md` expands the
 book's fourteen questions. `MANIFEST.json` hashes the payload without attempting
 to hash itself. Generated Python caches are not payload.
 
-No license has been selected or inferred from another publication. Public
-repository publication and reuse licensing remain the author's decisions.
+See LICENSE.md in this directory for the PolyForm Strict License 1.0.0
+and the additional private noncommercial exercise permission.

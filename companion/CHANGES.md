@@ -1,14 +1,22 @@
-# Version 5 companion changes
+# Companion history
 
-The manuscript keeps 32 chapters and 14 working cards. The card revision is
-4.0 and the resolver is 2.0. This release uses record profile poai/4.
+## book-v6 · 15 December 2026
 
-| Area | Observable change | Files |
-| --- | --- | --- |
-| Printed history | Six records are compared with the replay at ticks 0–3. The separate expiry control counts every job. | book_history.py, action_model.py |
-| Record semantics | The validator compares the question, target scope, known source qualifications, assessment time, counts, method and record lineage. | validate_records.py, schema/poai-4.schema.json |
-| Authority | The supplied principal is trusted. Pending work for the requested action blocks attribution. A distinct helper checks grant charges. | authorization_model.py |
-| Diagnostic events | Actor execution, recipient-only completion and contradictory ownership are distinguished over a closed interval. | diagnostic_model.py, test_v4_models.py |
-| Regression examples | Nineteen additional cases include record substitutions and positive controls. | test_v5.py |
-| Reader aids | The evidence map identifies partial examples and exercises. The record index and migration notes cover the named replay. | Card_evidence.csv, book_records/INDEX.md, schema/MIGRATION.md |
-| Release | Verify the original manifest before producing new run evidence in a working copy. | README.md, CHECKS.md, release_manifest.py |
+- Added 42 executable cases across the fourteen working cards, with a guide
+  to the corresponding laboratory pages in Appendix C.
+- Added 26 tests. The suite also exercises 90 legal orderings of three
+  acceptances and their commitment requests within the retention window.
+- Added a repository verifier, twelve record mutations, a four-version
+  workflow, a card guide, research questions and citation metadata.
+- Retained all nineteen printed JSON records and their YAML views byte for
+  byte. Their format is poai/4. The working cards retain revision 4.0, the
+  resolver remains 2.0 and the wait-cycle checker remains at revision 3.
+- Kept the book and print-production materials separate from this project.
+
+## book-v5 · 15 December 2026
+
+The original Version 5 companion introduced the named B17-LOOKUP replay,
+both effect counts, cross-record scope checks and separate grant accounting.
+The companion folder in this snapshot preserves that release's 77 manifest
+entries and its manifest. Its original 132 tests provide the baseline.
+The license at the repository root governs this distribution.

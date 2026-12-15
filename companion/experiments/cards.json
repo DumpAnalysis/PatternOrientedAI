@@ -1,0 +1,1135 @@
+{
+  "A1": [
+    {
+      "kind": "positive",
+      "inputs": {
+        "rows": [
+          {
+            "row_id": "train-1",
+            "group_id": "A",
+            "partition": "train"
+          },
+          {
+            "row_id": "test-2",
+            "group_id": "C",
+            "partition": "test"
+          }
+        ],
+        "aliases": [
+          [
+            "A",
+            "B"
+          ]
+        ],
+        "complete": true
+      },
+      "expect": {
+        "assessment_state": "supported"
+      }
+    },
+    {
+      "kind": "near_miss",
+      "inputs": {
+        "rows": [
+          {
+            "row_id": "train-1",
+            "group_id": "A",
+            "partition": "train"
+          },
+          {
+            "row_id": "test-2",
+            "group_id": "C",
+            "partition": "test"
+          }
+        ],
+        "aliases": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        "complete": true
+      },
+      "expect": {
+        "assessment_state": "refuted",
+        "witness": [
+          "train-1",
+          "test-2"
+        ]
+      }
+    },
+    {
+      "kind": "incomplete",
+      "inputs": {
+        "rows": [
+          {
+            "row_id": "train-1",
+            "group_id": "A",
+            "partition": "train"
+          },
+          {
+            "row_id": "test-2",
+            "group_id": "C",
+            "partition": "test"
+          }
+        ],
+        "aliases": [
+          [
+            "A",
+            "B"
+          ]
+        ],
+        "complete": false
+      },
+      "expect": {
+        "assessment_state": "unresolved"
+      }
+    }
+  ],
+  "A2": [
+    {
+      "kind": "positive",
+      "inputs": {
+        "case": {
+          "cutoff": 10,
+          "target_id": "feature",
+          "nodes": [
+            {
+              "node_id": "feature",
+              "available_at": 8,
+              "dependencies": [
+                "left",
+                "right"
+              ]
+            },
+            {
+              "node_id": "left",
+              "available_at": 4,
+              "dependencies": [
+                "raw"
+              ]
+            },
+            {
+              "node_id": "right",
+              "available_at": 6,
+              "dependencies": [
+                "raw",
+                "extra"
+              ]
+            },
+            {
+              "node_id": "raw",
+              "available_at": 3,
+              "dependencies": []
+            },
+            {
+              "node_id": "extra",
+              "available_at": 10,
+              "dependencies": []
+            }
+          ]
+        }
+      },
+      "expect": {
+        "assessment_state": "supported",
+        "required_at": 10
+      }
+    },
+    {
+      "kind": "near_miss",
+      "inputs": {
+        "case": {
+          "cutoff": 10,
+          "target_id": "feature",
+          "nodes": [
+            {
+              "node_id": "feature",
+              "available_at": 8,
+              "dependencies": [
+                "left",
+                "right"
+              ]
+            },
+            {
+              "node_id": "left",
+              "available_at": 4,
+              "dependencies": [
+                "raw"
+              ]
+            },
+            {
+              "node_id": "right",
+              "available_at": 6,
+              "dependencies": [
+                "raw",
+                "extra"
+              ]
+            },
+            {
+              "node_id": "raw",
+              "available_at": 3,
+              "dependencies": []
+            },
+            {
+              "node_id": "extra",
+              "available_at": 11,
+              "dependencies": []
+            }
+          ]
+        }
+      },
+      "expect": {
+        "assessment_state": "refuted",
+        "required_at": 11
+      }
+    },
+    {
+      "kind": "incomplete",
+      "inputs": {
+        "case": {
+          "cutoff": 10,
+          "target_id": "feature",
+          "nodes": [
+            {
+              "node_id": "feature",
+              "available_at": 8,
+              "dependencies": [
+                "left",
+                "right"
+              ]
+            },
+            {
+              "node_id": "left",
+              "available_at": 4,
+              "dependencies": [
+                "raw"
+              ]
+            },
+            {
+              "node_id": "right",
+              "available_at": 6,
+              "dependencies": [
+                "raw",
+                "extra"
+              ]
+            },
+            {
+              "node_id": "raw",
+              "available_at": 3,
+              "dependencies": []
+            },
+            {
+              "node_id": "extra",
+              "available_at": null,
+              "dependencies": []
+            }
+          ]
+        }
+      },
+      "expect": {
+        "assessment_state": "unresolved"
+      }
+    }
+  ],
+  "A3": [
+    {
+      "kind": "positive",
+      "inputs": {
+        "fields": [
+          "release"
+        ]
+      },
+      "expect": {
+        "assessment_state": "supported",
+        "witness": null
+      }
+    },
+    {
+      "kind": "near_miss",
+      "inputs": {
+        "fields": [
+          "text"
+        ]
+      },
+      "expect": {
+        "assessment_state": "refuted"
+      }
+    },
+    {
+      "kind": "incomplete",
+      "inputs": {
+        "fields": [
+          "release"
+        ],
+        "extra_row": {
+          "text": "supported"
+        }
+      },
+      "expect": {
+        "assessment_state": "unresolved"
+      }
+    }
+  ],
+  "A4": [
+    {
+      "kind": "positive",
+      "inputs": {
+        "parents": {
+          "report": [
+            "D"
+          ],
+          "D": [],
+          "note": [
+            "summary"
+          ],
+          "summary": [
+            "E"
+          ],
+          "E": []
+        },
+        "frozen_at": 5,
+        "inspections": [
+          {
+            "record": "report",
+            "at": 2
+          },
+          {
+            "record": "note",
+            "at": 5
+          }
+        ],
+        "complete": true
+      },
+      "expect": {
+        "assessment_state": "supported"
+      }
+    },
+    {
+      "kind": "near_miss",
+      "inputs": {
+        "parents": {
+          "report": [
+            "D"
+          ],
+          "D": [],
+          "note": [
+            "summary"
+          ],
+          "summary": [
+            "E"
+          ],
+          "E": []
+        },
+        "frozen_at": 5,
+        "inspections": [
+          {
+            "record": "note",
+            "at": 4
+          }
+        ],
+        "complete": true
+      },
+      "expect": {
+        "assessment_state": "refuted",
+        "evaluation_derived": [
+          "note"
+        ]
+      }
+    },
+    {
+      "kind": "incomplete",
+      "inputs": {
+        "parents": {
+          "note": [
+            "summary"
+          ]
+        },
+        "frozen_at": 5,
+        "inspections": [
+          {
+            "record": "note",
+            "at": 4
+          }
+        ],
+        "complete": true
+      },
+      "expect": {
+        "assessment_state": "unresolved"
+      }
+    }
+  ],
+  "A5": [
+    {
+      "kind": "positive",
+      "inputs": {
+        "rows": [
+          {
+            "id": "1",
+            "score": 0.9,
+            "eligible": true,
+            "route": "answer",
+            "correct": true
+          },
+          {
+            "id": "2",
+            "score": 0.85,
+            "eligible": true,
+            "route": "answer",
+            "correct": false
+          },
+          {
+            "id": "3",
+            "score": 0.99,
+            "eligible": null,
+            "route": "review",
+            "correct": true
+          },
+          {
+            "id": "4",
+            "score": 0.3,
+            "eligible": true,
+            "route": "review",
+            "correct": true
+          }
+        ],
+        "threshold": 0.8,
+        "capacity": 2
+      },
+      "expect": {
+        "assessment_state": "supported",
+        "answer_coverage": 0.5,
+        "selective_risk": 0.5,
+        "review_error_rate": 0.0
+      }
+    },
+    {
+      "kind": "near_miss",
+      "inputs": {
+        "rows": [
+          {
+            "id": "1",
+            "score": 0.9,
+            "eligible": true,
+            "route": "answer",
+            "correct": true
+          },
+          {
+            "id": "2",
+            "score": 0.85,
+            "eligible": true,
+            "route": "answer",
+            "correct": false
+          },
+          {
+            "id": "3",
+            "score": 0.99,
+            "eligible": null,
+            "route": "answer",
+            "correct": true
+          },
+          {
+            "id": "4",
+            "score": 0.3,
+            "eligible": true,
+            "route": "review",
+            "correct": true
+          }
+        ],
+        "threshold": 0.8,
+        "capacity": 2
+      },
+      "expect": {
+        "assessment_state": "refuted",
+        "wrong_route": [
+          "3"
+        ]
+      }
+    },
+    {
+      "kind": "incomplete",
+      "inputs": {
+        "rows": [
+          {
+            "id": "1",
+            "score": 0.9,
+            "eligible": true,
+            "route": "answer",
+            "correct": null
+          },
+          {
+            "id": "2",
+            "score": 0.85,
+            "eligible": true,
+            "route": "answer",
+            "correct": false
+          },
+          {
+            "id": "3",
+            "score": 0.99,
+            "eligible": null,
+            "route": "review",
+            "correct": true
+          },
+          {
+            "id": "4",
+            "score": 0.3,
+            "eligible": true,
+            "route": "review",
+            "correct": true
+          }
+        ],
+        "threshold": 0.8,
+        "capacity": 2
+      },
+      "expect": {
+        "assessment_state": "supported",
+        "selective_risk": null,
+        "answer_coverage": 0.5
+      }
+    }
+  ],
+  "A6": [
+    {
+      "kind": "positive",
+      "inputs": {
+        "claim": "offline export is supported",
+        "scope": {
+          "product": "Meridian",
+          "release": "5",
+          "configuration": "C"
+        },
+        "inspections": [
+          {
+            "product": "Meridian",
+            "release": "5",
+            "configuration": "C",
+            "id": "D5",
+            "checked": true,
+            "bearing": "supports",
+            "claim": "offline export is supported"
+          },
+          {
+            "product": "Meridian",
+            "release": "4",
+            "configuration": "C",
+            "id": "D4",
+            "checked": true,
+            "bearing": "supports",
+            "claim": "offline export is supported"
+          }
+        ]
+      },
+      "expect": {
+        "assessment_state": "supported",
+        "excluded": [
+          "D4"
+        ]
+      }
+    },
+    {
+      "kind": "near_miss",
+      "inputs": {
+        "claim": "offline export is supported",
+        "scope": {
+          "product": "Meridian",
+          "release": "5",
+          "configuration": "C"
+        },
+        "inspections": [
+          {
+            "product": "Meridian",
+            "release": "5",
+            "configuration": "C",
+            "id": "D5",
+            "checked": true,
+            "bearing": "supports",
+            "claim": "offline export is supported"
+          },
+          {
+            "product": "Meridian",
+            "release": "5",
+            "configuration": "C",
+            "id": "NOTICE",
+            "checked": true,
+            "bearing": "contradicts",
+            "claim": "offline export is supported"
+          },
+          {
+            "product": "Meridian",
+            "release": "4",
+            "configuration": "C",
+            "id": "D4",
+            "checked": true,
+            "bearing": "supports",
+            "claim": "offline export is supported"
+          }
+        ]
+      },
+      "expect": {
+        "assessment_state": "unresolved",
+        "conflict": true
+      }
+    },
+    {
+      "kind": "incomplete",
+      "inputs": {
+        "claim": "offline export is supported",
+        "scope": {
+          "product": "Meridian",
+          "release": "5",
+          "configuration": "C"
+        },
+        "inspections": [
+          {
+            "product": "Meridian",
+            "release": "5",
+            "configuration": null,
+            "id": "D5",
+            "checked": true,
+            "bearing": "supports",
+            "claim": "offline export is supported"
+          },
+          {
+            "product": "Meridian",
+            "release": "4",
+            "configuration": "C",
+            "id": "D4",
+            "checked": true,
+            "bearing": "supports",
+            "claim": "offline export is supported"
+          }
+        ]
+      },
+      "expect": {
+        "assessment_state": "unresolved",
+        "unavailable": [
+          "D5"
+        ]
+      }
+    }
+  ],
+  "A7": [
+    {
+      "kind": "positive",
+      "inputs": {
+        "original": {
+          "source": "guide",
+          "release": "5",
+          "configuration": "C",
+          "claim": "offline export is supported",
+          "revision": "r1",
+          "id": "memory-1",
+          "assessment_state": "supported"
+        },
+        "question": {
+          "source": "guide",
+          "release": "5",
+          "configuration": "C",
+          "claim": "offline export is supported",
+          "revision": "r1"
+        },
+        "update": null,
+        "retire": false
+      },
+      "expect": {
+        "assessment_state": "supported",
+        "reusable": true
+      }
+    },
+    {
+      "kind": "near_miss",
+      "inputs": {
+        "original": {
+          "source": "guide",
+          "release": "5",
+          "configuration": "C",
+          "claim": "offline export is supported",
+          "revision": "r1",
+          "id": "memory-1",
+          "assessment_state": "supported"
+        },
+        "question": {
+          "source": "guide",
+          "release": "6",
+          "configuration": "C",
+          "claim": "offline export is supported",
+          "revision": "r1"
+        },
+        "update": null,
+        "retire": false
+      },
+      "expect": {
+        "assessment_state": "inapplicable",
+        "reusable": false
+      }
+    },
+    {
+      "kind": "incomplete",
+      "inputs": {
+        "original": {
+          "source": "guide",
+          "release": "5",
+          "configuration": "C",
+          "claim": "offline export is supported",
+          "revision": "r1",
+          "id": "memory-1",
+          "assessment_state": "supported"
+        },
+        "question": {
+          "source": "guide",
+          "release": "5",
+          "configuration": "C",
+          "claim": "offline export is supported",
+          "revision": "r2"
+        },
+        "update": null,
+        "retire": false
+      },
+      "expect": {
+        "assessment_state": "unresolved"
+      }
+    }
+  ],
+  "A8": [
+    {
+      "kind": "positive",
+      "inputs": {
+        "events": [
+          [
+            "accept",
+            "a",
+            0
+          ],
+          [
+            "accept",
+            "b",
+            1
+          ],
+          [
+            "commit",
+            "b",
+            2
+          ],
+          [
+            "commit",
+            "a",
+            3
+          ]
+        ]
+      },
+      "expect": {
+        "assessment_state": "supported",
+        "all_effect_count": 1
+      }
+    },
+    {
+      "kind": "near_miss",
+      "inputs": {
+        "events": [
+          [
+            "accept",
+            "a",
+            0
+          ],
+          [
+            "commit",
+            "a",
+            3
+          ],
+          [
+            "accept",
+            "b",
+            10
+          ],
+          [
+            "commit",
+            "b",
+            11
+          ]
+        ]
+      },
+      "expect": {
+        "assessment_state": "refuted",
+        "all_effect_count": 2
+      }
+    },
+    {
+      "kind": "incomplete",
+      "inputs": {
+        "events": [
+          [
+            "accept",
+            "a",
+            0
+          ],
+          [
+            "accept",
+            "b",
+            1
+          ]
+        ]
+      },
+      "expect": {
+        "assessment_state": "unresolved",
+        "pending": [
+          "OP-301"
+        ]
+      }
+    }
+  ],
+  "A9": [
+    {
+      "kind": "positive",
+      "inputs": {
+        "stages": {
+          "capture": [
+            "send",
+            "commit"
+          ],
+          "storage": [
+            "send",
+            "commit"
+          ],
+          "rendering": [
+            "send",
+            "commit"
+          ],
+          "consumption": [
+            "send",
+            "commit"
+          ]
+        },
+        "coverage": {
+          "capture": true,
+          "storage": true,
+          "rendering": true,
+          "consumption": true
+        }
+      },
+      "expect": {
+        "assessment_state": "supported"
+      }
+    },
+    {
+      "kind": "near_miss",
+      "inputs": {
+        "stages": {
+          "capture": [
+            "send",
+            "commit"
+          ],
+          "storage": [
+            "send",
+            "commit"
+          ],
+          "rendering": [
+            "send"
+          ],
+          "consumption": [
+            "send",
+            "commit"
+          ]
+        },
+        "coverage": {
+          "capture": true,
+          "storage": true,
+          "rendering": true,
+          "consumption": true
+        }
+      },
+      "expect": {
+        "assessment_state": "refuted",
+        "first_loss": "rendering"
+      }
+    },
+    {
+      "kind": "incomplete",
+      "inputs": {
+        "stages": {
+          "capture": [
+            "send",
+            "commit"
+          ],
+          "storage": [
+            "send",
+            "commit"
+          ],
+          "rendering": [
+            "send",
+            "commit"
+          ],
+          "consumption": [
+            "send",
+            "commit"
+          ]
+        },
+        "coverage": {
+          "capture": true,
+          "storage": null,
+          "rendering": true,
+          "consumption": true
+        }
+      },
+      "expect": {
+        "assessment_state": "unresolved",
+        "unknown_stage": "storage"
+      }
+    }
+  ],
+  "A10": [
+    {
+      "kind": "positive",
+      "inputs": {
+        "reports": [
+          "guide",
+          "summary"
+        ],
+        "parents": {
+          "guide": [
+            "capture1"
+          ],
+          "summary": [
+            "archive"
+          ],
+          "archive": [
+            "capture2"
+          ],
+          "capture1": [],
+          "capture2": []
+        }
+      },
+      "expect": {
+        "assessment_state": "supported"
+      }
+    },
+    {
+      "kind": "near_miss",
+      "inputs": {
+        "reports": [
+          "guide",
+          "summary"
+        ],
+        "parents": {
+          "guide": [
+            "capture1"
+          ],
+          "summary": [
+            "archive"
+          ],
+          "archive": [
+            "capture1"
+          ],
+          "capture1": [],
+          "capture2": []
+        }
+      },
+      "expect": {
+        "assessment_state": "refuted"
+      }
+    },
+    {
+      "kind": "incomplete",
+      "inputs": {
+        "reports": [
+          "guide",
+          "summary"
+        ],
+        "parents": {
+          "guide": [
+            "capture1"
+          ],
+          "summary": [
+            "archive"
+          ],
+          "archive": null,
+          "capture1": [],
+          "capture2": []
+        }
+      },
+      "expect": {
+        "assessment_state": "unresolved"
+      }
+    }
+  ],
+  "A11": [
+    {
+      "kind": "positive",
+      "inputs": {
+        "frame": {
+          "object": "run-17",
+          "start": 10,
+          "end": 18,
+          "uncertainty": 1
+        },
+        "sensor": {
+          "object": "run-17",
+          "start": 15,
+          "end": 22,
+          "uncertainty": 1
+        },
+        "tolerance": 0
+      },
+      "expect": {
+        "assessment_state": "supported"
+      }
+    },
+    {
+      "kind": "near_miss",
+      "inputs": {
+        "frame": {
+          "object": "run-17",
+          "start": 10,
+          "end": 18,
+          "uncertainty": 1
+        },
+        "sensor": {
+          "object": "run-18",
+          "start": 15,
+          "end": 22,
+          "uncertainty": 1
+        },
+        "tolerance": 0
+      },
+      "expect": {
+        "assessment_state": "refuted"
+      }
+    },
+    {
+      "kind": "incomplete",
+      "inputs": {
+        "frame": {
+          "object": "run-17",
+          "start": 10,
+          "end": 18,
+          "uncertainty": 1
+        },
+        "sensor": {
+          "object": "run-17",
+          "start": 15,
+          "end": 22,
+          "uncertainty": 5
+        },
+        "tolerance": 0
+      },
+      "expect": {
+        "assessment_state": "unresolved"
+      }
+    }
+  ],
+  "A12": [
+    {
+      "kind": "positive",
+      "inputs": {
+        "change": false,
+        "omit": false
+      },
+      "expect": {
+        "assessment_state": "supported"
+      }
+    },
+    {
+      "kind": "near_miss",
+      "inputs": {
+        "change": true,
+        "omit": false
+      },
+      "expect": {
+        "assessment_state": "refuted"
+      }
+    },
+    {
+      "kind": "incomplete",
+      "inputs": {
+        "change": false,
+        "omit": true
+      },
+      "expect": {
+        "assessment_state": "unresolved"
+      }
+    }
+  ],
+  "A13": [
+    {
+      "kind": "positive",
+      "inputs": {
+        "action_id": "BUILD-REQUEST-17",
+        "trusted": true
+      },
+      "expect": {
+        "assessment_state": "supported",
+        "invocations": 1
+      }
+    },
+    {
+      "kind": "near_miss",
+      "inputs": {
+        "action_id": "BUILD-REQUEST-18",
+        "trusted": true
+      },
+      "expect": {
+        "assessment_state": "refuted",
+        "invocations": 0
+      }
+    },
+    {
+      "kind": "incomplete",
+      "inputs": {
+        "action_id": "BUILD-REQUEST-17",
+        "trusted": null
+      },
+      "expect": {
+        "assessment_state": "unresolved",
+        "invocations": 0
+      }
+    }
+  ],
+  "A14": [
+    {
+      "kind": "positive",
+      "inputs": {
+        "observation_id": "C31-OBS-02",
+        "errors": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "expect": {
+        "assessment_state": "supported",
+        "simulated_error_rate": 0.0
+      }
+    },
+    {
+      "kind": "near_miss",
+      "inputs": {
+        "observation_id": "C31-OBS-01",
+        "errors": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "expect": {
+        "assessment_state": "inapplicable",
+        "simulated_error_rate": 0.0
+      }
+    },
+    {
+      "kind": "incomplete",
+      "inputs": {
+        "observation_id": "C31-OBS-03",
+        "errors": []
+      },
+      "expect": {
+        "assessment_state": "unresolved",
+        "simulated_error_rate": null
+      }
+    }
+  ]
+}

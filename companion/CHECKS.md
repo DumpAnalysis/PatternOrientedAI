@@ -1,46 +1,31 @@
-# Version 5 execution record
+# Version 6 verification
 
-On 15 December 2026 the full set of **132 tests passed** on Python 3.12.16
-and again on Python 3.13.5. Failures and errors were zero in both runs.
-These counts refer to the same test inventory, not 264 distinct checks.
+The delivered report is the Python 3.12.16 run with jsonschema 4.26.0 and
+PyYAML 6.0.3. A separate working copy was checked under Python 3.13.5 using
+the standard library. The suite contains the 132 earlier tests and 26 new
+tests. The 42 cases and 90 orderings are embedded in that suite. Adding these
+numbers together would overstate the test count.
 
-| Test module | Tests |
-| --- | ---: |
-| test_examples | 18 |
-| test_v3 | 38 |
-| test_v4_records | 28 |
-| test_v4_models | 29 |
-| test_v5 | 19 |
+## Repeat from this directory
 
-The included `results/check_results.json` records the 3.12.16 run with
-`--jsonschema --audit-yaml`. It validates 28 JSON documents with 36 records
-including those nested in collections. Draft 2020-12 validation used
-jsonschema 4.26.0. PyYAML 6.0.3 independently parsed all 19 generated views.
-Their longest line is 42 characters. Nine demonstration modules ran.
-The complete book package also contains the independent 3.13.5 report,
-which used the standard library only. The 18 Python files passed a grammar
-check for 3.10. This release was not executed under Python 3.10 or 3.11.
+First use `python release_manifest.py --check`. In a separate working copy,
+run `python run_checks.py`. This writes `results/check_results.json`, a hashed
+payload file. For optional independent checks add `--jsonschema --audit-yaml`
+with the versions in requirements-dev.txt. The report names each test and
+records the outputs, card cases, interpreter and checked source hashes.
 
-## Claim and check map
+## Repeat from the repository root
 
-| Check | Evidence in test_v5 |
-| --- | --- |
-| Named history and contradictory substitutions | PrintedHistory |
-| Identical stopping reason with a different target | SharedScope |
-| Principal, pending work, local decisions and grant charges | DecisionAndAllowance |
-| Event roles and closed-interval endpoints | EventRoles |
+`python tools/verify.py` uses a temporary copy. It compares all six replayed
+records with the printed source files, matches the card guide to passing tests,
+and checks 12 single-field mutations in memory. `python tools/verify.py --audit`
+also checks the full Draft 2020-12 schema and parses all YAML views independently.
+The original companion manifest must still verify when the run finishes.
 
-`Card_evidence.csv` gives the associated card examples. The complete package
-also reports 12 single-field changes to separate JSON copies. All 12 were
-rejected by record validation and by the test run after regeneration and
-comparison of the generated views with the canonical inputs.
-These trials check the named fixtures and selected changes. They provide no
-measurement of occurrence rates or production reliability.
+## Interpretation
 
-## Repeating the checks
-
-First run `python release_manifest.py --check` in the original extracted
-directory. Run `python run_checks.py` in a separate working copy because it
-rewrites the hashed file `results/check_results.json`. To repeat the optional
-checks, use the versions in requirements-dev.txt and include both flags.
-The code makes no network requests and installs no packages.
+The examples check 28 canonical JSON documents with 36 records including
+nested records. Nineteen generated YAML views fit in 42 columns. The
+experiments directory contains separate teaching inputs. The 3.10 syntax
+test and planned four-version workflow are distinct from the recorded
+3.12 and 3.13 local runs. No hosted job result is implied.

@@ -13,6 +13,7 @@ import io
 import json
 import runpy
 import sys
+from pathlib import Path
 import unittest
 from collections import Counter
 from record_io import ROOT, canonical_documents, generated_book_records, load_json
@@ -50,11 +51,11 @@ def main():
     args = parser.parse_args()
     sys.dont_write_bytecode = True
     stream = io.StringIO()
-    test_modules = ["test_examples", "test_v3", "test_v4_records", "test_v4_models", "test_v5"]
+    test_modules = ["test_examples", "test_v3", "test_v4_records", "test_v4_models", "test_v5", "test_v6"]
     suite = unittest.defaultTestLoader.loadTestsFromNames(test_modules)
     result = unittest.TextTestRunner(stream=stream, verbosity=2, resultclass=RecordedResult).run(suite)
-    report = {"release": "Pattern-Oriented AI Version 5 companion", "profile": "poai/4",
-              "executed_python": sys.version, "executable": sys.executable,
+    report = {"release": "Pattern-Oriented AI Version 6 companion", "profile": "poai/4",
+              "executed_python": sys.version, "executable": Path(sys.executable).name,
               "intended_minimum_python": "3.10", "other_interpreters_executed": [],
               "tests": {"modules": test_modules, "count": result.testsRun, "failures": len(result.failures),
                         "errors": len(result.errors), "successful": result.wasSuccessful(),
@@ -67,7 +68,7 @@ def main():
         print(stream.getvalue())
         return 1
     modules = ["witness", "reference_resolver", "costs", "action_model",
-               "boundary_witnesses", "authorization_model", "diagnostic_model", "operating_envelope", "book_history"]
+               "boundary_witnesses", "authorization_model", "diagnostic_model", "operating_envelope", "book_history", "card_labs"]
     for module in modules:
         output = io.StringIO()
         with contextlib.redirect_stdout(output):
@@ -88,7 +89,7 @@ def main():
         "book_records": [name for name, _ in documents if name.startswith("book_records/")],
     }
     report["version_axes"] = {
-        "manuscript": "5", "working_cards": "4.0", "record_profile": "poai/4",
+        "manuscript": "6", "working_cards": "4.0", "record_profile": "poai/4",
         "resolver": "2.0", "resolver_validity_rule": "source-scope-v1",
         "source_assessment_method": "source-scope-check/2",
         "caller_method": "caller-observation-v1", "ledger_method": "effect-ledger-v1",
@@ -126,7 +127,9 @@ def main():
         ast.parse(path.read_text(), filename=path.name, feature_version=(3, 10))
         syntax[path.name] = "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10"
     report["static_compatibility_inspection"] = syntax
-    hashed = list(ROOT.glob("*.py")) + list((ROOT / "book_records").glob("*.json")) + list((ROOT / "fixtures").glob("*.json")) + list((ROOT / "schema").glob("*.json"))
+    from card_labs import run_cases
+    report["card_examples"] = run_cases()
+    hashed = list((ROOT / "experiments").glob("*.json")) + list(ROOT.glob("*.py")) + list((ROOT / "book_records").glob("*.json")) + list((ROOT / "fixtures").glob("*.json")) + list((ROOT / "schema").glob("*.json"))
     report["checked_source_sha256"] = {
         path.relative_to(ROOT).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
         for path in sorted(hashed)}

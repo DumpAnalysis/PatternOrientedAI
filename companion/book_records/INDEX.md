@@ -1,4 +1,4 @@
-# Version 5 book record selection: poai/4
+# Version 6 book record selection: poai/4
 
 Each YAML view is generated from its same-named canonical JSON file by
 `python record_io.py`. All emitted lines fit within 42 columns. Typesetting

@@ -16,7 +16,7 @@ No live exporter, MCP server, or telemetry collector is deployed by this code.
 
 | Identity | Meaning in this release |
 | --- | --- |
-| Manuscript Version 5 | Book edition |
+| Manuscript Version 6 | Book edition |
 | `pattern_version: "4.0"` | Revision of the working pattern card |
 | `profile: poai/4` | Incompatible record and semantic contract revision |
 | Resolver `2.0` | Traversal implementation; unchanged in this edition |
