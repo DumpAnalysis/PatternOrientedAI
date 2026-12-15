@@ -2,11 +2,13 @@
 
 Dmitry Vostokov. *Pattern-Oriented AI. A Language for Building, Understanding,
 and Evolving Intelligent Systems*. Software Diagnostics Institute, first
-manuscript edition, Version 6, 15 December 2026.
+manuscript edition, Version 7, 15 December 2026.
+
+**ISBN-13** 978-1-919135-23-6 (book).
 
 The 4 × 6 interior has 348 pages including ten preliminary pages. The table
 uses printed folios. Add ten for the PDF page. The companion snapshot
-identifier is `book-v6`. All examples use constructed data. The book is
+identifier is `book-v7`. All examples use constructed data. The book is
 distributed separately.
 
 ## Working cards and laboratory pages

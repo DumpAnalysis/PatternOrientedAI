@@ -10,7 +10,7 @@ the state concerns routing, while selective risk has its own field.
 
 ## A1. Experimental Unit Boundary
 
-**Do the partitions share an experimental unit?** Connect B to C and trace the path from A. The repeated group crosses the split.
+**Do the two partitions keep experimental units separate?** Connect B to C and trace the path from A. The repeated group crosses the split.
 
 The three results are supported, refuted, unresolved. Discover and verify aliases in the original population.
 
@@ -28,7 +28,7 @@ working card begins on page 239 and its laboratory is on page 301.
 
 ## A3. Representation Witness
 
-**Can one representation require two answers?** Dropping release collapses rows 0 and 2, whose release-5 answers differ.
+**Does each projected value preserve a single answer in this fixture?** Rows 0 and 2 coincide in text, yet their release-5 answers differ. A fourth incomplete row leaves that pair intact.
 
 The three results are supported, refuted, unresolved. Repeat with unseen rows and a second target question.
 
@@ -37,7 +37,7 @@ working card begins on page 241 and its laboratory is on page 302.
 
 ## A4. Feedback Boundary
 
-**Did E guide selection before freezing?** Move a read of a derived note from tick 5 to 4. The summary crosses the boundary even when E stays hidden.
+**Did the selector avoid reading E or its derivatives before the freeze?** Move the note from tick 5 to 4. The path through the summary reaches E even if E has earlier sources. This establishes access alone.
 
 The three results are supported, refuted, unresolved. Account for unrecorded human feedback and order simultaneous events.
 
@@ -109,7 +109,7 @@ working card begins on page 257 and its laboratory is on page 306.
 
 ## A12. Verified Outcome
 
-**Were the delivered bytes checked?** Change the miniature guide after its two checks. Both old attestations refer to different bytes.
+**Do the original checks cover the delivered bytes?** Change the link. Both original results expire. On the new bytes the locator passes and the click fails.
 
 The three results are supported, refuted, unresolved. Exercise the reader operations on the final exported book.
 

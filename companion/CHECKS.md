@@ -1,10 +1,11 @@
-# Version 6 verification
+# Version 7 verification
 
 The delivered report is the Python 3.12.16 run with jsonschema 4.26.0 and
 PyYAML 6.0.3. A separate working copy was checked under Python 3.13.5 using
-the standard library. The suite contains the 132 earlier tests and 26 new
-tests. The 42 cases and 90 orderings are embedded in that suite. Adding these
-numbers together would overstate the test count.
+the standard library. The suite contains 158 earlier tests and 20 new
+tests. The 42 card cases, 64 feedback graphs and 90 legal orderings are
+exercised within the 178 tests. The repository verifier also tries twelve
+record changes outside this count.
 
 ## Repeat from this directory
 
@@ -26,6 +27,8 @@ The original companion manifest must still verify when the run finishes.
 
 The examples check 28 canonical JSON documents with 36 records including
 nested records. Nineteen generated YAML views fit in 42 columns. The
-experiments directory contains separate teaching inputs. The 3.10 syntax
-test and planned four-version workflow are distinct from the recorded
-3.12 and 3.13 local runs. No hosted job result is implied.
+experiments directory contains separate teaching inputs. Each report covers its recorded interpreter.
+A grammar check with the 3.10 feature setting is a parsing check. For
+separate executions on Python 3.10 through 3.13, consult the
+[workflow runs](https://github.com/DumpAnalysis/PatternOrientedAI/actions)
+for the commit you are testing. The 3.12 job also performs the full audit.

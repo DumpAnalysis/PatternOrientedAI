@@ -1,4 +1,4 @@
-# Two experiments to repeat
+# Experiments to repeat
 
 Run these commands from the repository root. Start in an unchanged copy.
 
@@ -73,3 +73,44 @@ print(result["over_capacity"], result["assessment_state"])
 The two deferred cases exceed capacity. The result is `True refuted`.
 Try changing the threshold and explain each routed case before recomputing
 the two denominators.
+
+## A4 · Did the selector read evaluation material before the freeze?
+
+From the companion directory, try the following in Python.
+
+```python
+from card_labs import feedback
+from record_io import load_json
+
+case = load_json("experiments/cards.json")["A4"][0]["inputs"]
+print(feedback(**case)["assessment_state"])
+case["inspections"][1]["at"] = 4
+print(feedback(**case)["evaluation_paths"])
+case["parents"].update(E=["capture"], capture=[])
+print(feedback(**case)["evaluation_paths"])
+del case["parents"]["summary"]
+print(feedback(**case)["assessment_state"])
+```
+
+The freeze comes first at tick 5. The initial result is `supported`.
+At tick 4 the note leads through the summary to E. Adding the capture
+keeps the same witness. Removing the summary's ancestry makes the
+result `unresolved`. The log tells us what the selector read.
+To establish an effect on its choice, we would need further evidence.
+
+## A3 and A12 · What survived the change?
+
+```python
+from card_labs import projection, delivery_demo
+
+pair = projection(["text"], {"text": "other"})
+print(pair["witness"], pair["missing_rows"])
+report = delivery_demo(change=True, omit=False)
+print(report["stale"], report["fresh_checks"])
+```
+
+The pair still identifies rows 0 and 2. Row 3 lacks a release. In the
+delivery example both earlier checks refer to the old file. The fresh
+locator succeeds and the fresh click fails. The two examples differ in
+what changed. Adding a row leaves the first three rows in place. Editing
+a link changes the very file whose identity the two checks recorded.

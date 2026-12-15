@@ -1,4 +1,4 @@
-# Pattern-Oriented AI: Version 6 companion
+# Pattern-Oriented AI: Version 7 companion
 
 This package makes the book's finite examples executable and connects printed
 records to the same inputs used by the checks. It contains **constructed local
@@ -6,7 +6,7 @@ fixtures**. It makes no network calls, measures no model performance, and does
 not implement a production evidence, authorization, diagnostics, or build
 service. Earlier release artifacts are preserved separately.
 
-## The book-v6 experiments
+## The book-v7 experiments
 
 `card_labs.py` runs 42 examples for the fourteen working cards. The card
 guide in `Card_evidence.csv` maps the claims to printed pages, function
@@ -15,9 +15,21 @@ to inspect one card or `python card_labs.py` for the full list. The data in
 `experiments/` are exercise inputs, separate from the 28 documents in
 the closed poai/4 record profile.
 
+### Reading the evidence
+
+- A3 returns the original row numbers for a conflicting pair. The fields
+  `complete` and `missing_rows` describe coverage independently.
+- For A4 the access log orders the freeze before a read at the same tick.
+  `evaluation_paths` supplies a witness for each early read reaching E.
+  A10 separately traces acquisitions.
+- For A12 the original obligations refer to a particular file. `stale`
+  lists results bound to other bytes. `failed` covers failed or omitted
+  obligations on a complete record. `unknown` retains gaps. The example
+  runs `fresh_checks` on the delivered bytes as a distinct second step.
+
 ## Run
 
-The intended minimum is Python 3.10. The two release runs used Python
+The intended minimum is Python 3.10. The local release checks used Python
 3.12.16 and 3.13.5. See CHECKS.md for the precise scope.
 
 **Verify before running the examples.** In the extracted companion directory run
@@ -87,7 +99,7 @@ Version identifiers have separate scopes:
 
 | Artifact or contract | Identity in this release |
 | --- | --- |
-| Manuscript | Version 6 |
+| Manuscript | Version 7 |
 | Working pattern cards | Version 4.0 |
 | Application record profile | `poai/4` |
 | Reference resolver | Version 2.0 |
@@ -219,7 +231,7 @@ effect count, job identity, and source revision rather than merely counting
 successful replies. A separate intentionally unguarded expiry example creates
 JOB-301 and JOB-302 and refutes an unbounded same-key retry guarantee.
 
-The Version 6 checks vary retention and time, exercise the guarded-send path,
+The service checks vary retention and time, exercise the guarded-send path,
 and inspect payload and operation bindings in the ledger. A rejected guard
 decision adds no service invocation or committed effect. Direct service calls in low-level
 contract tests and the expiry counterexample deliberately isolate the service

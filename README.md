@@ -8,7 +8,7 @@ the answer, then remove that observation and see what the evidence still support
 
 This is the executable companion to *Pattern-Oriented AI — A Language for
 Building, Understanding, and Evolving Intelligent Systems*. Manuscript
-Version 6 corresponds to the `book-v6` snapshot. The book is distributed
+Version 7 corresponds to the `book-v7` snapshot. The book is distributed
 separately. The exercises work offline on constructed data.
 
 ## Start with one question
@@ -27,6 +27,11 @@ A9 follows a commitment through capture, storage, rendering and consumption.
 In the near miss, rendering hides commitment. Both histories now display
 the same send. A8 asks what can be inferred when the complete job ledger
 becomes available. Reproduce the sequence in the [worked example](docs/examples/README.md).
+
+For the feedback experiment, run `python companion/card_labs.py --card A4 --json`.
+Keep the development read fixed. When the note moves from tick 5 to tick 4,
+`evaluation_paths` shows how the selector reached E before the freeze.
+The worked example also adds an earlier source to E.
 
 ## Choose a route
 
@@ -55,7 +60,7 @@ network request, account, model download or GPU is needed.
 
 ## Verification
 
-`python tools/verify.py` checks the untouched companion, reruns the tests
+`python tools/verify.py` checks the untouched companion, reruns the 178 tests
 in a fresh copy, compares the named history with the printed files and
 tries twelve single-field changes. It also checks the map against actual
 test identifiers. To add Draft 2020-12 validation and an independent YAML

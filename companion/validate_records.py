@@ -117,6 +117,7 @@ def scoped_evidence_checks(assessment, evidence, scenarios):
     from reference_resolver import load_scenario
 
     label = assessment["assessment_id"] + ": "
+    require(assessment["pattern_id"] == "A6", label + "source-scope-check/2 requires A6")
     require((assessment["method"], assessment["method_version"]) ==
             ("source-scope-check", "2"), label + "unsupported assessment method")
     require(assessment["assessment_state"] in {"supported", "refuted", "unresolved"},
@@ -221,6 +222,24 @@ def scoped_evidence_checks(assessment, evidence, scenarios):
             "deciding_evidence_ids": list(deciding), "checked_method": "source-scope-check/2"}
 
 
+def printed_resolution_checks(documents):
+    """Bind the two printed examples after general semantic validation."""
+    intended = {
+        "book_records/wrong_release_resolution.json": ("ref-M-1", "assessment-27"),
+        "book_records/cyclic_resolution.json": ("ref-M-cycle", "assessment-28"),
+    }
+    by_name = dict(documents)
+    links = {}
+    for name, (reference, assessment) in intended.items():
+        item = by_name.get(name)
+        require(item is not None and item.get("record_type") == "reference_resolution",
+                name + ": missing printed resolution")
+        require(item["reference_id"] == reference and item["assessment_id"] == assessment,
+                name + ": printed replay requires " + reference + " and " + assessment)
+        links[name] = assessment
+    return links
+
+
 def semantic_checks(documents=None):
     """Check the named finite contracts and links, never external truth."""
     documents = list(canonical_documents()) if documents is None else documents
@@ -247,6 +266,7 @@ def semantic_checks(documents=None):
     actions = index(["logical_action"], "logical_action_id")
     attempts = index(["action_attempt"], "attempt_id")
     observations = index(["action_observation"], "observation_id")
+    index(["reference_resolution"], "resolution_id")
     resolutions = index(["conflict_resolution"], "resolution_record_id")
     decisions = index(["authorization_decision"], "decision_id")
     enforcement = index(["enforcement_observation"], "observation_id")
@@ -296,6 +316,20 @@ def semantic_checks(documents=None):
                 "reference and assessment must share the question and scope")
         require(reference["max_lookups"] == 4, "printed reference budget differs")
 
+    # Validate in both directions. An orphan record is invisible to a walk
+    # starting only at resolved assessments. Subject and retention are checked
+    # by the predecessor walk above, policy and evidence by the walk below.
+    for rid, resolution in resolutions.items():
+        prior = assessments.get(resolution["predecessor_assessment_id"])
+        outcome = assessments.get(resolution["outcome_assessment_id"])
+        require(prior is not None and prior["record_type"] == "scoped_assessment"
+                and prior["conflict_state"] == "open", rid + ": open predecessor required")
+        require(outcome is not None and outcome["record_type"] == "scoped_assessment"
+                and outcome["conflict_state"] == "resolved", rid + ": resolved outcome required")
+        require(outcome["resolution_record_id"] == rid, rid + ": outcome must link back")
+        require(outcome["predecessor_assessment_id"] == prior["assessment_id"],
+                rid + ": outcome must retain the same predecessor")
+
     source_checks = []
     for assessment in by_type.get("scoped_assessment", []):
         source_checks.append(scoped_evidence_checks(assessment, evidence, scenarios))
@@ -308,7 +342,6 @@ def semantic_checks(documents=None):
             require(resolution["resolution_policy_id"] == assessment["resolution_policy_id"], "resolution policy mismatch")
             require(set(resolution["evidence_ids"]) == set(assessment["evidence_ids"]), "resolution evidence mismatch")
             require(assessment["assessment_state"] == "unresolved", "retain_unresolved policy outcome changed")
-            require(assessments[assessment["predecessor_assessment_id"]]["conflict_state"] == "open", "resolution must retain prior open conflict")
 
     for attempt in attempts.values():
         require(attempt["logical_action_id"] in actions, "attempt has no logical action")
@@ -425,7 +458,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--jsonschema", action="store_true", help="also run optional full Draft 2020-12 validation")
     args = parser.parse_args()
-    output = semantic_checks()
+    documents = list(canonical_documents())
+    output = semantic_checks(documents)
+    output["printed_assessment_links"] = printed_resolution_checks(documents)
     if args.jsonschema:
         output["optional_full_schema_validation"] = full_jsonschema_check()
     print(json.dumps(output, indent=2))

@@ -178,7 +178,7 @@ class CardTests(unittest.TestCase):
         self.assertEqual(lab.outcome(b"a", ["x"], [skip], True)["failed"], ["x"])
 
     def test_a12_checked_bytes_must_be_delivered(self):
-        self.assertEqual(lab.delivery_demo(True, False)["failed"], ["locator", "click"])
+        self.assertEqual(lab.delivery_demo(True, False)["stale"], ["locator", "click"])
         self.assertEqual(lab.delivery_demo(False, True)["unknown"], ["click"])
         self.assertEqual(lab.delivery_demo(False, False)["assessment_state"], "supported")
 

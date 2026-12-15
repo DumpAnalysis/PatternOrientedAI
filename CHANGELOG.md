@@ -1,5 +1,21 @@
 # Companion history
 
+## book-v7 · 15 December 2026
+
+- A4 follows a read all the way to E even if E has earlier inputs. A10
+  still compares acquisition roots. One test enumerates 64 forward graphs.
+- A3 retains a known conflicting pair when coverage is incomplete. A12
+  separates stale evidence from fresh results on the delivered bytes.
+- The validator checks both ends of a conflict resolution and unique
+  reference resolution IDs. Scoped assessments require A6. The printed
+  replay requires the exact assessments cited in the book.
+- Added 20 regression tests for a total of 178. The 42 teaching cases
+  and all 19 printed JSON records and their YAML views remain available.
+  The printed records and views are byte-identical to book-v6.
+- Each report describes one invocation. See the [completed four-job
+  run for book-v6](https://github.com/DumpAnalysis/PatternOrientedAI/actions/runs/49609702923)
+  for the preceding release.
+
 ## book-v6 · 15 December 2026
 
 - Added 42 executable cases across the fourteen working cards, with a guide

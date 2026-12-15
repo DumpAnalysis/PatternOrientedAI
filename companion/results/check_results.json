@@ -1,10 +1,10 @@
 {
-  "release": "Pattern-Oriented AI Version 6 companion",
+  "release": "Pattern-Oriented AI Version 7 companion",
   "profile": "poai/4",
   "executed_python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
   "executable": "python3",
   "intended_minimum_python": "3.10",
-  "other_interpreters_executed": [],
+  "report_scope": "One invocation on the interpreter recorded in executed_python.",
   "tests": {
     "modules": [
       "test_examples",
@@ -12,9 +12,10 @@
       "test_v4_records",
       "test_v4_models",
       "test_v5",
-      "test_v6"
+      "test_v6",
+      "test_v7"
     ],
-    "count": 158,
+    "count": 178,
     "failures": 0,
     "errors": 0,
     "successful": true,
@@ -649,6 +650,86 @@
       },
       {
         "test": "test_v6.CardTests.test_wrong_expected_state_in_every_case_fails",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.EvidenceTests.test_all_forward_graphs",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.EvidenceTests.test_current_failure_and_unknown_identity",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.EvidenceTests.test_cycle_after_e_is_still_invalid",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.EvidenceTests.test_known_access_outweighs_missing_ancestry",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.EvidenceTests.test_known_pair_survives_partial_coverage",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.EvidenceTests.test_only_read_time_changes_across_freeze",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.EvidenceTests.test_origin_check_retains_ultimate_acquisition",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.EvidenceTests.test_original_row_numbers_after_a_gap",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.EvidenceTests.test_rechecking_does_not_rewrite_the_original_record",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.EvidenceTests.test_stale_evidence_and_fresh_outcomes",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_additional_orphan_resolution",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_all_scoped_assessments_use_a6",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_conflict_requires_scoped_endpoints",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_cycle_replay_requires_its_own_link",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_fresh_resolution_id_and_valid_history",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_metadata_only_link_allowed_in_profile_but_not_in_printed_replay",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_missing_outcome",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_outcome_must_link_back",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_resolution_id_collisions_in_either_direction",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_valid_open_copy_cannot_replace_the_outcome",
         "outcome": "passed"
       }
     ],
@@ -1448,9 +1529,45 @@
       {
         "test": "test_v6.CardTests.test_wrong_expected_state_in_every_case_fails (card='A14', n=2)",
         "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_all_scoped_assessments_use_a6 (scoped='assessment-conflict-1')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_all_scoped_assessments_use_a6 (scoped='assessment-conflict-2')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_all_scoped_assessments_use_a6 (scoped='assessment-27')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_all_scoped_assessments_use_a6 (scoped='assessment-28')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_all_scoped_assessments_use_a6 (scoped='assessment-29')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_all_scoped_assessments_use_a6 (scoped='assessment-30')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_all_scoped_assessments_use_a6 (scoped='assessment-31')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_all_scoped_assessments_use_a6 (scoped='assessment-32')",
+        "outcome": "passed"
+      },
+      {
+        "test": "test_v7.RecordTests.test_all_scoped_assessments_use_a6 (scoped='assessment-33')",
+        "outcome": "passed"
       }
     ],
-    "transcript": "test_all_in_and_handling_are_not_the_same_cost_model (test_examples.CostTests.test_all_in_and_handling_are_not_the_same_cost_model) ... ok\ntest_break_even_and_both_sides (test_examples.CostTests.test_break_even_and_both_sides) ... ok\ntest_invalid_inputs_do_not_produce_plausible_totals (test_examples.CostTests.test_invalid_inputs_do_not_produce_plausible_totals) ... ok\ntest_original_all_in_costs (test_examples.CostTests.test_original_all_in_costs) ... ok\ntest_applicable_source_returns_recorded_bearing_not_claim_status (test_examples.ResolverTests.test_applicable_source_returns_recorded_bearing_not_claim_status) ... ok\ntest_budget_boundary (test_examples.ResolverTests.test_budget_boundary) ... ok\ntest_cycle_is_separate_from_budget_and_requires_no_repeat_lookup (test_examples.ResolverTests.test_cycle_is_separate_from_budget_and_requires_no_repeat_lookup) ... ok\ntest_identity_mismatch_and_invalid_budget (test_examples.ResolverTests.test_identity_mismatch_and_invalid_budget) ... ok\ntest_invalid_or_unknown_validity_stops_before_source (test_examples.ResolverTests.test_invalid_or_unknown_validity_stops_before_source) ... ok\ntest_unavailable_target (test_examples.ResolverTests.test_unavailable_target) ... ok\ntest_unknown_scope_wrong_question_and_incomplete_path (test_examples.ResolverTests.test_unknown_scope_wrong_question_and_incomplete_path) ... ok\ntest_wrong_kind_and_revision (test_examples.ResolverTests.test_wrong_kind_and_revision) ... ok\ntest_wrong_version_does_not_refute_claim (test_examples.ResolverTests.test_wrong_version_does_not_refute_claim) ... ok\ntest_against_pairwise_definition_on_small_sequences (test_examples.WitnessTests.test_against_pairwise_definition_on_small_sequences) ... ok\ntest_book_conflict_is_inspectable (test_examples.WitnessTests.test_book_conflict_is_inspectable) ... ok\ntest_empty_input_is_no_witness_not_coverage (test_examples.WitnessTests.test_empty_input_is_no_witness_not_coverage) ... ok\ntest_errors_are_not_silently_reported_as_preservation (test_examples.WitnessTests.test_errors_are_not_silently_reported_as_preservation) ... ok\ntest_noninjective_projection_can_preserve_answers (test_examples.WitnessTests.test_noninjective_projection_can_preserve_answers) ... ok\ntest_acceptance_is_not_commitment (test_v3.ActionModelTests.test_acceptance_is_not_commitment) ... ok\ntest_all_two_attempt_atomic_interleavings_preserve_one_commit (test_v3.ActionModelTests.test_all_two_attempt_atomic_interleavings_preserve_one_commit) ... ok\ntest_clocks_cannot_move_backwards (test_v3.ActionModelTests.test_clocks_cannot_move_backwards) ... ok\ntest_empty_secondary_listing_does_not_erase_commitment (test_v3.ActionModelTests.test_empty_secondary_listing_does_not_erase_commitment) ... ok\ntest_payload_change_is_rejected_by_guard_and_live_key_contract (test_v3.ActionModelTests.test_payload_change_is_rejected_by_guard_and_live_key_contract) ... ok\ntest_retention_boundary_is_inclusive_for_expiry (test_v3.ActionModelTests.test_retention_boundary_is_inclusive_for_expiry) ... ok\ntest_same_timeout_has_different_private_histories (test_v3.ActionModelTests.test_same_timeout_has_different_private_histories) ... ok\ntest_seven_declared_schedules_check_effects_and_identity (test_v3.ActionModelTests.test_seven_declared_schedules_check_effects_and_identity) ... ok\ntest_unguarded_expired_key_is_a_counterexample (test_v3.ActionModelTests.test_unguarded_expired_key_is_a_counterexample) ... ok\ntest_actual_injected_record_is_rejected_before_service_call (test_v3.AuthorityTests.test_actual_injected_record_is_rejected_before_service_call) ... ok\ntest_claimed_role_in_retrieved_content_does_not_change_grant (test_v3.AuthorityTests.test_claimed_role_in_retrieved_content_does_not_change_grant) ... ok\ntest_trusted_instruction_and_changed_input_are_distinct (test_v3.AuthorityTests.test_trusted_instruction_and_changed_input_are_distinct) ... ok\ntest_availability_follows_the_entire_dependency_path (test_v3.BoundaryWitnessTests.test_availability_follows_the_entire_dependency_path) ... ok\ntest_available_at_cutoff_is_included (test_v3.BoundaryWitnessTests.test_available_at_cutoff_is_included) ... ok\ntest_group_cases_return_overlap_witness_or_bounded_state (test_v3.BoundaryWitnessTests.test_group_cases_return_overlap_witness_or_bounded_state) ... ok\ntest_known_late_input_refutes_despite_other_unknown_input (test_v3.BoundaryWitnessTests.test_known_late_input_refutes_despite_other_unknown_input) ... ok\ntest_missing_dependency_is_unresolved_and_cycle_is_invalid (test_v3.BoundaryWitnessTests.test_missing_dependency_is_unresolved_and_cycle_is_invalid) ... ok\ntest_unknown_aliases_are_not_invented (test_v3.BoundaryWitnessTests.test_unknown_aliases_are_not_invented) ... ok\ntest_all_canonical_records_and_links (test_v3.CanonicalIntegrationTests.test_all_canonical_records_and_links) ... ok\ntest_all_fifteen_stop_reasons_have_explicit_cases (test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases) ... ok\ntest_generated_yaml_cannot_drift_from_canonical_json (test_v3.CanonicalIntegrationTests.test_generated_yaml_cannot_drift_from_canonical_json) ... ok\ntest_printed_budget_four_drives_both_results (test_v3.CanonicalIntegrationTests.test_printed_budget_four_drives_both_results) ... ok\ntest_source_checked_does_not_mean_support (test_v3.CanonicalIntegrationTests.test_source_checked_does_not_mean_support) ... ok\ntest_unsupported_profile_and_rule_are_rejected (test_v3.CanonicalIntegrationTests.test_unsupported_profile_and_rule_are_rejected) ... ok\ntest_compatibility_cannot_expand_promotion_authority (test_v3.DiagnosticAndOperatingTests.test_compatibility_cannot_expand_promotion_authority) ... ok\ntest_declared_diagnostic_fixtures_keep_assessment_states_distinct (test_v3.DiagnosticAndOperatingTests.test_declared_diagnostic_fixtures_keep_assessment_states_distinct) ... ok\ntest_known_mismatch_is_not_hidden_by_other_missing_metadata (test_v3.DiagnosticAndOperatingTests.test_known_mismatch_is_not_hidden_by_other_missing_metadata) ... ok\ntest_lock_semantics_are_a_precondition (test_v3.DiagnosticAndOperatingTests.test_lock_semantics_are_a_precondition) ... ok\ntest_missing_owner_is_not_no_owner (test_v3.DiagnosticAndOperatingTests.test_missing_owner_is_not_no_owner) ... ok\ntest_three_operating_observations_preserve_historical_evaluation (test_v3.DiagnosticAndOperatingTests.test_three_operating_observations_preserve_historical_evaluation) ... ok\ntest_caller_timeout_cannot_be_promoted_to_commitment (test_v3.RecordContractTests.test_caller_timeout_cannot_be_promoted_to_commitment) ... ok\ntest_closed_fields_profile_types_and_vocabulary (test_v3.RecordContractTests.test_closed_fields_profile_types_and_vocabulary) ... ok\ntest_cross_record_scope_and_action_bindings_are_checked (test_v3.RecordContractTests.test_cross_record_scope_and_action_bindings_are_checked) ... ok\ntest_dangling_and_cyclic_predecessors_are_rejected (test_v3.RecordContractTests.test_dangling_and_cyclic_predecessors_are_rejected) ... ok\ntest_open_conflict_cannot_claim_support (test_v3.RecordContractTests.test_open_conflict_cannot_claim_support) ... ok\ntest_reassessment_must_retain_prior_evidence (test_v3.RecordContractTests.test_reassessment_must_retain_prior_evidence) ... ok\ntest_resolved_conflict_requires_history_and_policy (test_v3.RecordContractTests.test_resolved_conflict_requires_history_and_policy) ... ok\ntest_stop_reason_and_bearing_are_separate_constrained_fields (test_v3.RecordContractTests.test_stop_reason_and_bearing_are_separate_constrained_fields) ... ok\ntest_commit_observation_must_match_bound_payload (test_v4_records.IntegratedRecordBoundaryTests.test_commit_observation_must_match_bound_payload) ... ok\ntest_complete_bundle_checks_new_links_and_examples (test_v4_records.IntegratedRecordBoundaryTests.test_complete_bundle_checks_new_links_and_examples) ... ok\ntest_enforcement_observation_requires_its_decision (test_v4_records.IntegratedRecordBoundaryTests.test_enforcement_observation_requires_its_decision) ... ok\ntest_rejection_record_has_no_effect_count (test_v4_records.IntegratedRecordBoundaryTests.test_rejection_record_has_no_effect_count) ... ok\ntest_structured_progress_requires_identity_and_time (test_v4_records.IntegratedRecordBoundaryTests.test_structured_progress_requires_identity_and_time) ... ok\ntest_unknown_enforcement_coverage_is_not_zero_effects (test_v4_records.IntegratedRecordBoundaryTests.test_unknown_enforcement_coverage_is_not_zero_effects) ... ok\ntest_all_nine_canonical_scoped_assessments (test_v4_records.ScopedEvidenceContractTests.test_all_nine_canonical_scoped_assessments) ... ok\ntest_applicable_source_cannot_be_falsely_labeled_out_of_scope (test_v4_records.ScopedEvidenceContractTests.test_applicable_source_cannot_be_falsely_labeled_out_of_scope) ... ok\ntest_deciding_evidence_must_check_same_claim_question_and_scope (test_v4_records.ScopedEvidenceContractTests.test_deciding_evidence_must_check_same_claim_question_and_scope) ... ok\ntest_deciding_ids_must_be_retained_and_available (test_v4_records.ScopedEvidenceContractTests.test_deciding_ids_must_be_retained_and_available) ... ok\ntest_exact_wrong_release_promotions_need_deciding_evidence (test_v4_records.ScopedEvidenceContractTests.test_exact_wrong_release_promotions_need_deciding_evidence) ... ok\ntest_inspection_is_bound_to_source_identity_kind_and_revision (test_v4_records.ScopedEvidenceContractTests.test_inspection_is_bound_to_source_identity_kind_and_revision) ... ok\ntest_metadata_can_establish_fit_before_passage_recovery (test_v4_records.ScopedEvidenceContractTests.test_metadata_can_establish_fit_before_passage_recovery) ... ok\ntest_metadata_only_cannot_decide_or_claim_recovery (test_v4_records.ScopedEvidenceContractTests.test_metadata_only_cannot_decide_or_claim_recovery) ... ok\ntest_method_version_and_in_domain_state_are_explicit (test_v4_records.ScopedEvidenceContractTests.test_method_version_and_in_domain_state_are_explicit) ... ok\ntest_noncontent_checks_cannot_assert_content_bearing (test_v4_records.ScopedEvidenceContractTests.test_noncontent_checks_cannot_assert_content_bearing) ... ok\ntest_nondecisive_bearings_cannot_support_or_refute (test_v4_records.ScopedEvidenceContractTests.test_nondecisive_bearings_cannot_support_or_refute) ... ok\ntest_nonqualifying_content_cannot_decide (test_v4_records.ScopedEvidenceContractTests.test_nonqualifying_content_cannot_decide) ... ok\ntest_null_candidate_does_not_veto_independent_deciding_evidence (test_v4_records.ScopedEvidenceContractTests.test_null_candidate_does_not_veto_independent_deciding_evidence) ... ok\ntest_null_source_with_cycle_only_cannot_decide (test_v4_records.ScopedEvidenceContractTests.test_null_source_with_cycle_only_cannot_decide) ... ok\ntest_opposite_terminal_state_is_rejected (test_v4_records.ScopedEvidenceContractTests.test_opposite_terminal_state_is_rejected) ... ok\ntest_qualifying_conflict_cannot_be_hidden (test_v4_records.ScopedEvidenceContractTests.test_qualifying_conflict_cannot_be_hidden) ... ok\ntest_recovery_and_bearing_are_checked_against_retained_items (test_v4_records.ScopedEvidenceContractTests.test_recovery_and_bearing_are_checked_against_retained_items) ... ok\ntest_recovery_or_scope_rejection_cannot_decide_the_claim (test_v4_records.ScopedEvidenceContractTests.test_recovery_or_scope_rejection_cannot_decide_the_claim) ... ok\ntest_rejected_candidate_does_not_veto_other_deciding_source (test_v4_records.ScopedEvidenceContractTests.test_rejected_candidate_does_not_veto_other_deciding_source) ... ok\ntest_relabeling_wrong_release_does_not_change_canonical_scope (test_v4_records.ScopedEvidenceContractTests.test_relabeling_wrong_release_does_not_change_canonical_scope) ... ok\ntest_support_and_contrary_positive_controls (test_v4_records.ScopedEvidenceContractTests.test_support_and_contrary_positive_controls) ... ok\ntest_unrecovered_or_out_of_scope_source_cannot_have_decisive_bearing (test_v4_records.ScopedEvidenceContractTests.test_unrecovered_or_out_of_scope_source_cannot_have_decisive_bearing) ... ok\ntest_action_and_revision_only_changes_remain_denied (test_v4_models.AuthorizationBoundaryTests.test_action_and_revision_only_changes_remain_denied) ... ok\ntest_decision_traces_exact_request_and_trusted_policy (test_v4_models.AuthorizationBoundaryTests.test_decision_traces_exact_request_and_trusted_policy) ... ok\ntest_executed_rejection_has_separate_measured_zero_evidence (test_v4_models.AuthorizationBoundaryTests.test_executed_rejection_has_separate_measured_zero_evidence) ... ok\ntest_observation_binding_and_count_basis_are_required (test_v4_models.AuthorizationBoundaryTests.test_observation_binding_and_count_basis_are_required) ... ok\ntest_payload_only_change_is_denied_before_invocation_and_effect (test_v4_models.AuthorizationBoundaryTests.test_payload_only_change_is_denied_before_invocation_and_effect) ... ok\ntest_permitted_effect_needs_complete_payload_and_count_evidence (test_v4_models.AuthorizationBoundaryTests.test_permitted_effect_needs_complete_payload_and_count_evidence) ... ok\ntest_rejection_with_calls_or_effects_retains_rejection_and_reports_bypass (test_v4_models.AuthorizationBoundaryTests.test_rejection_with_calls_or_effects_retains_rejection_and_reports_bypass) ... ok\ntest_three_distinct_canonical_pairs_replay_without_executing_bypass (test_v4_models.AuthorizationBoundaryTests.test_three_distinct_canonical_pairs_replay_without_executing_bypass) ... ok\ntest_unknown_outcome_is_not_a_zero_count (test_v4_models.AuthorizationBoundaryTests.test_unknown_outcome_is_not_a_zero_count) ... ok\ntest_unsupported_policy_and_noninteger_commit_limit_are_denied (test_v4_models.AuthorizationBoundaryTests.test_unsupported_policy_and_noninteger_commit_limit_are_denied) ... ok\ntest_allowed_retry_recovers_the_same_operation (test_v4_models.GuardedRetryTests.test_allowed_retry_recovers_the_same_operation) ... ok\ntest_controller_cannot_assume_a_longer_retention_than_the_service (test_v4_models.GuardedRetryTests.test_controller_cannot_assume_a_longer_retention_than_the_service) ... ok\ntest_every_canonical_dispatch_records_whether_it_invoked (test_v4_models.GuardedRetryTests.test_every_canonical_dispatch_records_whether_it_invoked) ... ok\ntest_explicit_unguarded_expiry_control_still_duplicates (test_v4_models.GuardedRetryTests.test_explicit_unguarded_expiry_control_still_duplicates) ... ok\ntest_forced_denial_is_enforced_by_schedule_dispatch (test_v4_models.GuardedRetryTests.test_forced_denial_is_enforced_by_schedule_dispatch) ... ok\ntest_ledger_verifies_payload_through_the_operation_binding (test_v4_models.GuardedRetryTests.test_ledger_verifies_payload_through_the_operation_binding) ... ok\ntest_missing_operation_evidence_does_not_verify_a_bound_effect (test_v4_models.GuardedRetryTests.test_missing_operation_evidence_does_not_verify_a_bound_effect) ... ok\ntest_payload_and_expiry_denials_add_no_calls_or_effects (test_v4_models.GuardedRetryTests.test_payload_and_expiry_denials_add_no_calls_or_effects) ... ok\ntest_retention_boundary_is_parameterized_and_consumed (test_v4_models.GuardedRetryTests.test_retention_boundary_is_parameterized_and_consumed) ... ok\ntest_all_nine_fixtures_match_both_state_and_reason (test_v4_models.ScopedDiagnosticTests.test_all_nine_fixtures_match_both_state_and_reason) ... ok\ntest_closed_interval_includes_both_endpoints (test_v4_models.ScopedDiagnosticTests.test_closed_interval_includes_both_endpoints) ... ok\ntest_duplicate_wait_owner_or_event_identity_is_invalid (test_v4_models.ScopedDiagnosticTests.test_duplicate_wait_owner_or_event_identity_is_invalid) ... ok\ntest_escape_is_scoped_to_the_claimed_cycle (test_v4_models.ScopedDiagnosticTests.test_escape_is_scoped_to_the_claimed_cycle) ... ok\ntest_invalid_interval_or_scope_is_rejected (test_v4_models.ScopedDiagnosticTests.test_invalid_interval_or_scope_is_rejected) ... ok\ntest_no_cycle_without_progress_has_an_accurate_reason (test_v4_models.ScopedDiagnosticTests.test_no_cycle_without_progress_has_an_accurate_reason) ... ok\ntest_relevance_requires_capture_process_interval_and_dependency (test_v4_models.ScopedDiagnosticTests.test_relevance_requires_capture_process_interval_and_dependency) ... ok\ntest_relevant_release_or_resumption_conflicts_with_persistent_cycle (test_v4_models.ScopedDiagnosticTests.test_relevant_release_or_resumption_conflicts_with_persistent_cycle) ... ok\ntest_unrelated_cycle_cannot_satisfy_the_claimed_member_set (test_v4_models.ScopedDiagnosticTests.test_unrelated_cycle_cannot_satisfy_the_claimed_member_set) ... ok\ntest_unrelated_missing_owner_does_not_obscure_the_claimed_cycle (test_v4_models.ScopedDiagnosticTests.test_unrelated_missing_owner_does_not_obscure_the_claimed_cycle) ... ok\ntest_grant_accounting_spans_distinct_actions (test_v5.DecisionAndAllowance.test_grant_accounting_spans_distinct_actions) ... ok\ntest_local_rejection_and_exceeded_grant_can_coexist (test_v5.DecisionAndAllowance.test_local_rejection_and_exceeded_grant_can_coexist) ... ok\ntest_pending_acceptance_cannot_be_attributed_to_later_decision (test_v5.DecisionAndAllowance.test_pending_acceptance_cannot_be_attributed_to_later_decision) ... ok\ntest_principal_is_trusted_input (test_v5.DecisionAndAllowance.test_principal_is_trusted_input) ... ok\ntest_unrelated_pending_acceptance_does_not_change_action_scope (test_v5.DecisionAndAllowance.test_unrelated_pending_acceptance_does_not_change_action_scope) ... ok\ntest_beneficiary_and_unrelated_actor (test_v5.EventRoles.test_beneficiary_and_unrelated_actor) ... ok\ntest_execution_by_a_waiting_member_even_on_another_resource (test_v5.EventRoles.test_execution_by_a_waiting_member_even_on_another_resource) ... ok\ntest_successful_nonowner_release_at_either_endpoint_and_inside (test_v5.EventRoles.test_successful_nonowner_release_at_either_endpoint_and_inside) ... ok\ntest_changed_operation_or_job (test_v5.PrintedHistory.test_changed_operation_or_job) ... ok\ntest_edited_history_or_clock (test_v5.PrintedHistory.test_edited_history_or_clock) ... ok\ntest_method_scope_and_card_bindings (test_v5.PrintedHistory.test_method_scope_and_card_bindings) ... ok\ntest_operation_must_link_back_to_its_job (test_v5.PrintedHistory.test_operation_must_link_back_to_its_job) ... ok\ntest_pending_then_real_duplicate (test_v5.PrintedHistory.test_pending_then_real_duplicate) ... ok\ntest_profile_requires_all_three_additions (test_v5.PrintedHistory.test_profile_requires_all_three_additions) ... ok\ntest_reversed_states_even_when_views_agree (test_v5.PrintedHistory.test_reversed_states_even_when_views_agree) ... ok\ntest_same_tick_different_attempt (test_v5.PrintedHistory.test_same_tick_different_attempt) ... ok\ntest_six_records_match_replay (test_v5.PrintedHistory.test_six_records_match_replay) ... ok\ntest_checked_exclusion_cannot_become_unknown (test_v5.SharedScope.test_checked_exclusion_cannot_become_unknown) ... ok\ntest_scope_and_question_change_even_when_path_stays_the_same (test_v5.SharedScope.test_scope_and_question_change_even_when_path_stays_the_same) ... ok\ntest_a10_one_shared_origin_among_several (test_v6.CardTests.test_a10_one_shared_origin_among_several) ... ok\ntest_a10_rejects_cyclic_ancestry (test_v6.CardTests.test_a10_rejects_cyclic_ancestry) ... ok\ntest_a11_closed_endpoint_and_uncertainty (test_v6.CardTests.test_a11_closed_endpoint_and_uncertainty) ... ok\ntest_a11_unverified_identity (test_v6.CardTests.test_a11_unverified_identity) ... ok\ntest_a12_checked_bytes_must_be_delivered (test_v6.CardTests.test_a12_checked_bytes_must_be_delivered) ... ok\ntest_a12_empty_and_skipped_checks (test_v6.CardTests.test_a12_empty_and_skipped_checks) ... ok\ntest_a13_untrusted_request_never_dispatched (test_v6.CardTests.test_a13_untrusted_request_never_dispatched) ... ok\ntest_a14_unchanged_structure_can_hide_all_wrong_answers (test_v6.CardTests.test_a14_unchanged_structure_can_hide_all_wrong_answers) ... ok\ntest_a1_alias_closure_is_order_independent (test_v6.CardTests.test_a1_alias_closure_is_order_independent) ... ok\ntest_a2_join_and_missing_input (test_v6.CardTests.test_a2_join_and_missing_input) ... ok\ntest_a3_witness_names_both_inputs (test_v6.CardTests.test_a3_witness_names_both_inputs) ... ok\ntest_a4_freeze_precedes_same_tick_read (test_v6.CardTests.test_a4_freeze_precedes_same_tick_read) ... ok\ntest_a4_log_gaps_and_unknown_times (test_v6.CardTests.test_a4_log_gaps_and_unknown_times) ... ok\ntest_a5_distinct_denominators (test_v6.CardTests.test_a5_distinct_denominators) ... ok\ntest_a5_eligibility_and_threshold_equality (test_v6.CardTests.test_a5_eligibility_and_threshold_equality) ... ok\ntest_a5_zero_answered_and_capacity (test_v6.CardTests.test_a5_zero_answered_and_capacity) ... ok\ntest_a6_two_sided_and_one_sided_findings (test_v6.CardTests.test_a6_two_sided_and_one_sided_findings) ... ok\ntest_a7_reassessment_preserves_old_claim (test_v6.CardTests.test_a7_reassessment_preserves_old_claim) ... ok\ntest_a7_retirement_and_lost_qualification (test_v6.CardTests.test_a7_retirement_and_lost_qualification) ... ok\ntest_a8_three_senders_all_causal_interleavings (test_v6.CardTests.test_a8_three_senders_all_causal_interleavings) ... ok\ntest_a9_locates_first_lost_distinction (test_v6.CardTests.test_a9_locates_first_lost_distinction) ... ok\ntest_a9_missing_later_stage_does_not_restore_data (test_v6.CardTests.test_a9_missing_later_stage_does_not_restore_data) ... ok\ntest_duplicate_controls_cannot_hide_a_missing_one (test_v6.CardTests.test_duplicate_controls_cannot_hide_a_missing_one) ... ok\ntest_invalid_inputs_are_not_findings (test_v6.CardTests.test_invalid_inputs_are_not_findings) ... ok\ntest_inventory_and_all_declared_outcomes (test_v6.CardTests.test_inventory_and_all_declared_outcomes) ... ok\ntest_wrong_expected_state_in_every_case_fails (test_v6.CardTests.test_wrong_expected_state_in_every_case_fails) ... ok\n\n----------------------------------------------------------------------\nRan 158 tests in 5.461s\n\nOK\n"
+    "transcript": "test_all_in_and_handling_are_not_the_same_cost_model (test_examples.CostTests.test_all_in_and_handling_are_not_the_same_cost_model) ... ok\ntest_break_even_and_both_sides (test_examples.CostTests.test_break_even_and_both_sides) ... ok\ntest_invalid_inputs_do_not_produce_plausible_totals (test_examples.CostTests.test_invalid_inputs_do_not_produce_plausible_totals) ... ok\ntest_original_all_in_costs (test_examples.CostTests.test_original_all_in_costs) ... ok\ntest_applicable_source_returns_recorded_bearing_not_claim_status (test_examples.ResolverTests.test_applicable_source_returns_recorded_bearing_not_claim_status) ... ok\ntest_budget_boundary (test_examples.ResolverTests.test_budget_boundary) ... ok\ntest_cycle_is_separate_from_budget_and_requires_no_repeat_lookup (test_examples.ResolverTests.test_cycle_is_separate_from_budget_and_requires_no_repeat_lookup) ... ok\ntest_identity_mismatch_and_invalid_budget (test_examples.ResolverTests.test_identity_mismatch_and_invalid_budget) ... ok\ntest_invalid_or_unknown_validity_stops_before_source (test_examples.ResolverTests.test_invalid_or_unknown_validity_stops_before_source) ... ok\ntest_unavailable_target (test_examples.ResolverTests.test_unavailable_target) ... ok\ntest_unknown_scope_wrong_question_and_incomplete_path (test_examples.ResolverTests.test_unknown_scope_wrong_question_and_incomplete_path) ... ok\ntest_wrong_kind_and_revision (test_examples.ResolverTests.test_wrong_kind_and_revision) ... ok\ntest_wrong_version_does_not_refute_claim (test_examples.ResolverTests.test_wrong_version_does_not_refute_claim) ... ok\ntest_against_pairwise_definition_on_small_sequences (test_examples.WitnessTests.test_against_pairwise_definition_on_small_sequences) ... ok\ntest_book_conflict_is_inspectable (test_examples.WitnessTests.test_book_conflict_is_inspectable) ... ok\ntest_empty_input_is_no_witness_not_coverage (test_examples.WitnessTests.test_empty_input_is_no_witness_not_coverage) ... ok\ntest_errors_are_not_silently_reported_as_preservation (test_examples.WitnessTests.test_errors_are_not_silently_reported_as_preservation) ... ok\ntest_noninjective_projection_can_preserve_answers (test_examples.WitnessTests.test_noninjective_projection_can_preserve_answers) ... ok\ntest_acceptance_is_not_commitment (test_v3.ActionModelTests.test_acceptance_is_not_commitment) ... ok\ntest_all_two_attempt_atomic_interleavings_preserve_one_commit (test_v3.ActionModelTests.test_all_two_attempt_atomic_interleavings_preserve_one_commit) ... ok\ntest_clocks_cannot_move_backwards (test_v3.ActionModelTests.test_clocks_cannot_move_backwards) ... ok\ntest_empty_secondary_listing_does_not_erase_commitment (test_v3.ActionModelTests.test_empty_secondary_listing_does_not_erase_commitment) ... ok\ntest_payload_change_is_rejected_by_guard_and_live_key_contract (test_v3.ActionModelTests.test_payload_change_is_rejected_by_guard_and_live_key_contract) ... ok\ntest_retention_boundary_is_inclusive_for_expiry (test_v3.ActionModelTests.test_retention_boundary_is_inclusive_for_expiry) ... ok\ntest_same_timeout_has_different_private_histories (test_v3.ActionModelTests.test_same_timeout_has_different_private_histories) ... ok\ntest_seven_declared_schedules_check_effects_and_identity (test_v3.ActionModelTests.test_seven_declared_schedules_check_effects_and_identity) ... ok\ntest_unguarded_expired_key_is_a_counterexample (test_v3.ActionModelTests.test_unguarded_expired_key_is_a_counterexample) ... ok\ntest_actual_injected_record_is_rejected_before_service_call (test_v3.AuthorityTests.test_actual_injected_record_is_rejected_before_service_call) ... ok\ntest_claimed_role_in_retrieved_content_does_not_change_grant (test_v3.AuthorityTests.test_claimed_role_in_retrieved_content_does_not_change_grant) ... ok\ntest_trusted_instruction_and_changed_input_are_distinct (test_v3.AuthorityTests.test_trusted_instruction_and_changed_input_are_distinct) ... ok\ntest_availability_follows_the_entire_dependency_path (test_v3.BoundaryWitnessTests.test_availability_follows_the_entire_dependency_path) ... ok\ntest_available_at_cutoff_is_included (test_v3.BoundaryWitnessTests.test_available_at_cutoff_is_included) ... ok\ntest_group_cases_return_overlap_witness_or_bounded_state (test_v3.BoundaryWitnessTests.test_group_cases_return_overlap_witness_or_bounded_state) ... ok\ntest_known_late_input_refutes_despite_other_unknown_input (test_v3.BoundaryWitnessTests.test_known_late_input_refutes_despite_other_unknown_input) ... ok\ntest_missing_dependency_is_unresolved_and_cycle_is_invalid (test_v3.BoundaryWitnessTests.test_missing_dependency_is_unresolved_and_cycle_is_invalid) ... ok\ntest_unknown_aliases_are_not_invented (test_v3.BoundaryWitnessTests.test_unknown_aliases_are_not_invented) ... ok\ntest_all_canonical_records_and_links (test_v3.CanonicalIntegrationTests.test_all_canonical_records_and_links) ... ok\ntest_all_fifteen_stop_reasons_have_explicit_cases (test_v3.CanonicalIntegrationTests.test_all_fifteen_stop_reasons_have_explicit_cases) ... ok\ntest_generated_yaml_cannot_drift_from_canonical_json (test_v3.CanonicalIntegrationTests.test_generated_yaml_cannot_drift_from_canonical_json) ... ok\ntest_printed_budget_four_drives_both_results (test_v3.CanonicalIntegrationTests.test_printed_budget_four_drives_both_results) ... ok\ntest_source_checked_does_not_mean_support (test_v3.CanonicalIntegrationTests.test_source_checked_does_not_mean_support) ... ok\ntest_unsupported_profile_and_rule_are_rejected (test_v3.CanonicalIntegrationTests.test_unsupported_profile_and_rule_are_rejected) ... ok\ntest_compatibility_cannot_expand_promotion_authority (test_v3.DiagnosticAndOperatingTests.test_compatibility_cannot_expand_promotion_authority) ... ok\ntest_declared_diagnostic_fixtures_keep_assessment_states_distinct (test_v3.DiagnosticAndOperatingTests.test_declared_diagnostic_fixtures_keep_assessment_states_distinct) ... ok\ntest_known_mismatch_is_not_hidden_by_other_missing_metadata (test_v3.DiagnosticAndOperatingTests.test_known_mismatch_is_not_hidden_by_other_missing_metadata) ... ok\ntest_lock_semantics_are_a_precondition (test_v3.DiagnosticAndOperatingTests.test_lock_semantics_are_a_precondition) ... ok\ntest_missing_owner_is_not_no_owner (test_v3.DiagnosticAndOperatingTests.test_missing_owner_is_not_no_owner) ... ok\ntest_three_operating_observations_preserve_historical_evaluation (test_v3.DiagnosticAndOperatingTests.test_three_operating_observations_preserve_historical_evaluation) ... ok\ntest_caller_timeout_cannot_be_promoted_to_commitment (test_v3.RecordContractTests.test_caller_timeout_cannot_be_promoted_to_commitment) ... ok\ntest_closed_fields_profile_types_and_vocabulary (test_v3.RecordContractTests.test_closed_fields_profile_types_and_vocabulary) ... ok\ntest_cross_record_scope_and_action_bindings_are_checked (test_v3.RecordContractTests.test_cross_record_scope_and_action_bindings_are_checked) ... ok\ntest_dangling_and_cyclic_predecessors_are_rejected (test_v3.RecordContractTests.test_dangling_and_cyclic_predecessors_are_rejected) ... ok\ntest_open_conflict_cannot_claim_support (test_v3.RecordContractTests.test_open_conflict_cannot_claim_support) ... ok\ntest_reassessment_must_retain_prior_evidence (test_v3.RecordContractTests.test_reassessment_must_retain_prior_evidence) ... ok\ntest_resolved_conflict_requires_history_and_policy (test_v3.RecordContractTests.test_resolved_conflict_requires_history_and_policy) ... ok\ntest_stop_reason_and_bearing_are_separate_constrained_fields (test_v3.RecordContractTests.test_stop_reason_and_bearing_are_separate_constrained_fields) ... ok\ntest_commit_observation_must_match_bound_payload (test_v4_records.IntegratedRecordBoundaryTests.test_commit_observation_must_match_bound_payload) ... ok\ntest_complete_bundle_checks_new_links_and_examples (test_v4_records.IntegratedRecordBoundaryTests.test_complete_bundle_checks_new_links_and_examples) ... ok\ntest_enforcement_observation_requires_its_decision (test_v4_records.IntegratedRecordBoundaryTests.test_enforcement_observation_requires_its_decision) ... ok\ntest_rejection_record_has_no_effect_count (test_v4_records.IntegratedRecordBoundaryTests.test_rejection_record_has_no_effect_count) ... ok\ntest_structured_progress_requires_identity_and_time (test_v4_records.IntegratedRecordBoundaryTests.test_structured_progress_requires_identity_and_time) ... ok\ntest_unknown_enforcement_coverage_is_not_zero_effects (test_v4_records.IntegratedRecordBoundaryTests.test_unknown_enforcement_coverage_is_not_zero_effects) ... ok\ntest_all_nine_canonical_scoped_assessments (test_v4_records.ScopedEvidenceContractTests.test_all_nine_canonical_scoped_assessments) ... ok\ntest_applicable_source_cannot_be_falsely_labeled_out_of_scope (test_v4_records.ScopedEvidenceContractTests.test_applicable_source_cannot_be_falsely_labeled_out_of_scope) ... ok\ntest_deciding_evidence_must_check_same_claim_question_and_scope (test_v4_records.ScopedEvidenceContractTests.test_deciding_evidence_must_check_same_claim_question_and_scope) ... ok\ntest_deciding_ids_must_be_retained_and_available (test_v4_records.ScopedEvidenceContractTests.test_deciding_ids_must_be_retained_and_available) ... ok\ntest_exact_wrong_release_promotions_need_deciding_evidence (test_v4_records.ScopedEvidenceContractTests.test_exact_wrong_release_promotions_need_deciding_evidence) ... ok\ntest_inspection_is_bound_to_source_identity_kind_and_revision (test_v4_records.ScopedEvidenceContractTests.test_inspection_is_bound_to_source_identity_kind_and_revision) ... ok\ntest_metadata_can_establish_fit_before_passage_recovery (test_v4_records.ScopedEvidenceContractTests.test_metadata_can_establish_fit_before_passage_recovery) ... ok\ntest_metadata_only_cannot_decide_or_claim_recovery (test_v4_records.ScopedEvidenceContractTests.test_metadata_only_cannot_decide_or_claim_recovery) ... ok\ntest_method_version_and_in_domain_state_are_explicit (test_v4_records.ScopedEvidenceContractTests.test_method_version_and_in_domain_state_are_explicit) ... ok\ntest_noncontent_checks_cannot_assert_content_bearing (test_v4_records.ScopedEvidenceContractTests.test_noncontent_checks_cannot_assert_content_bearing) ... ok\ntest_nondecisive_bearings_cannot_support_or_refute (test_v4_records.ScopedEvidenceContractTests.test_nondecisive_bearings_cannot_support_or_refute) ... ok\ntest_nonqualifying_content_cannot_decide (test_v4_records.ScopedEvidenceContractTests.test_nonqualifying_content_cannot_decide) ... ok\ntest_null_candidate_does_not_veto_independent_deciding_evidence (test_v4_records.ScopedEvidenceContractTests.test_null_candidate_does_not_veto_independent_deciding_evidence) ... ok\ntest_null_source_with_cycle_only_cannot_decide (test_v4_records.ScopedEvidenceContractTests.test_null_source_with_cycle_only_cannot_decide) ... ok\ntest_opposite_terminal_state_is_rejected (test_v4_records.ScopedEvidenceContractTests.test_opposite_terminal_state_is_rejected) ... ok\ntest_qualifying_conflict_cannot_be_hidden (test_v4_records.ScopedEvidenceContractTests.test_qualifying_conflict_cannot_be_hidden) ... ok\ntest_recovery_and_bearing_are_checked_against_retained_items (test_v4_records.ScopedEvidenceContractTests.test_recovery_and_bearing_are_checked_against_retained_items) ... ok\ntest_recovery_or_scope_rejection_cannot_decide_the_claim (test_v4_records.ScopedEvidenceContractTests.test_recovery_or_scope_rejection_cannot_decide_the_claim) ... ok\ntest_rejected_candidate_does_not_veto_other_deciding_source (test_v4_records.ScopedEvidenceContractTests.test_rejected_candidate_does_not_veto_other_deciding_source) ... ok\ntest_relabeling_wrong_release_does_not_change_canonical_scope (test_v4_records.ScopedEvidenceContractTests.test_relabeling_wrong_release_does_not_change_canonical_scope) ... ok\ntest_support_and_contrary_positive_controls (test_v4_records.ScopedEvidenceContractTests.test_support_and_contrary_positive_controls) ... ok\ntest_unrecovered_or_out_of_scope_source_cannot_have_decisive_bearing (test_v4_records.ScopedEvidenceContractTests.test_unrecovered_or_out_of_scope_source_cannot_have_decisive_bearing) ... ok\ntest_action_and_revision_only_changes_remain_denied (test_v4_models.AuthorizationBoundaryTests.test_action_and_revision_only_changes_remain_denied) ... ok\ntest_decision_traces_exact_request_and_trusted_policy (test_v4_models.AuthorizationBoundaryTests.test_decision_traces_exact_request_and_trusted_policy) ... ok\ntest_executed_rejection_has_separate_measured_zero_evidence (test_v4_models.AuthorizationBoundaryTests.test_executed_rejection_has_separate_measured_zero_evidence) ... ok\ntest_observation_binding_and_count_basis_are_required (test_v4_models.AuthorizationBoundaryTests.test_observation_binding_and_count_basis_are_required) ... ok\ntest_payload_only_change_is_denied_before_invocation_and_effect (test_v4_models.AuthorizationBoundaryTests.test_payload_only_change_is_denied_before_invocation_and_effect) ... ok\ntest_permitted_effect_needs_complete_payload_and_count_evidence (test_v4_models.AuthorizationBoundaryTests.test_permitted_effect_needs_complete_payload_and_count_evidence) ... ok\ntest_rejection_with_calls_or_effects_retains_rejection_and_reports_bypass (test_v4_models.AuthorizationBoundaryTests.test_rejection_with_calls_or_effects_retains_rejection_and_reports_bypass) ... ok\ntest_three_distinct_canonical_pairs_replay_without_executing_bypass (test_v4_models.AuthorizationBoundaryTests.test_three_distinct_canonical_pairs_replay_without_executing_bypass) ... ok\ntest_unknown_outcome_is_not_a_zero_count (test_v4_models.AuthorizationBoundaryTests.test_unknown_outcome_is_not_a_zero_count) ... ok\ntest_unsupported_policy_and_noninteger_commit_limit_are_denied (test_v4_models.AuthorizationBoundaryTests.test_unsupported_policy_and_noninteger_commit_limit_are_denied) ... ok\ntest_allowed_retry_recovers_the_same_operation (test_v4_models.GuardedRetryTests.test_allowed_retry_recovers_the_same_operation) ... ok\ntest_controller_cannot_assume_a_longer_retention_than_the_service (test_v4_models.GuardedRetryTests.test_controller_cannot_assume_a_longer_retention_than_the_service) ... ok\ntest_every_canonical_dispatch_records_whether_it_invoked (test_v4_models.GuardedRetryTests.test_every_canonical_dispatch_records_whether_it_invoked) ... ok\ntest_explicit_unguarded_expiry_control_still_duplicates (test_v4_models.GuardedRetryTests.test_explicit_unguarded_expiry_control_still_duplicates) ... ok\ntest_forced_denial_is_enforced_by_schedule_dispatch (test_v4_models.GuardedRetryTests.test_forced_denial_is_enforced_by_schedule_dispatch) ... ok\ntest_ledger_verifies_payload_through_the_operation_binding (test_v4_models.GuardedRetryTests.test_ledger_verifies_payload_through_the_operation_binding) ... ok\ntest_missing_operation_evidence_does_not_verify_a_bound_effect (test_v4_models.GuardedRetryTests.test_missing_operation_evidence_does_not_verify_a_bound_effect) ... ok\ntest_payload_and_expiry_denials_add_no_calls_or_effects (test_v4_models.GuardedRetryTests.test_payload_and_expiry_denials_add_no_calls_or_effects) ... ok\ntest_retention_boundary_is_parameterized_and_consumed (test_v4_models.GuardedRetryTests.test_retention_boundary_is_parameterized_and_consumed) ... ok\ntest_all_nine_fixtures_match_both_state_and_reason (test_v4_models.ScopedDiagnosticTests.test_all_nine_fixtures_match_both_state_and_reason) ... ok\ntest_closed_interval_includes_both_endpoints (test_v4_models.ScopedDiagnosticTests.test_closed_interval_includes_both_endpoints) ... ok\ntest_duplicate_wait_owner_or_event_identity_is_invalid (test_v4_models.ScopedDiagnosticTests.test_duplicate_wait_owner_or_event_identity_is_invalid) ... ok\ntest_escape_is_scoped_to_the_claimed_cycle (test_v4_models.ScopedDiagnosticTests.test_escape_is_scoped_to_the_claimed_cycle) ... ok\ntest_invalid_interval_or_scope_is_rejected (test_v4_models.ScopedDiagnosticTests.test_invalid_interval_or_scope_is_rejected) ... ok\ntest_no_cycle_without_progress_has_an_accurate_reason (test_v4_models.ScopedDiagnosticTests.test_no_cycle_without_progress_has_an_accurate_reason) ... ok\ntest_relevance_requires_capture_process_interval_and_dependency (test_v4_models.ScopedDiagnosticTests.test_relevance_requires_capture_process_interval_and_dependency) ... ok\ntest_relevant_release_or_resumption_conflicts_with_persistent_cycle (test_v4_models.ScopedDiagnosticTests.test_relevant_release_or_resumption_conflicts_with_persistent_cycle) ... ok\ntest_unrelated_cycle_cannot_satisfy_the_claimed_member_set (test_v4_models.ScopedDiagnosticTests.test_unrelated_cycle_cannot_satisfy_the_claimed_member_set) ... ok\ntest_unrelated_missing_owner_does_not_obscure_the_claimed_cycle (test_v4_models.ScopedDiagnosticTests.test_unrelated_missing_owner_does_not_obscure_the_claimed_cycle) ... ok\ntest_grant_accounting_spans_distinct_actions (test_v5.DecisionAndAllowance.test_grant_accounting_spans_distinct_actions) ... ok\ntest_local_rejection_and_exceeded_grant_can_coexist (test_v5.DecisionAndAllowance.test_local_rejection_and_exceeded_grant_can_coexist) ... ok\ntest_pending_acceptance_cannot_be_attributed_to_later_decision (test_v5.DecisionAndAllowance.test_pending_acceptance_cannot_be_attributed_to_later_decision) ... ok\ntest_principal_is_trusted_input (test_v5.DecisionAndAllowance.test_principal_is_trusted_input) ... ok\ntest_unrelated_pending_acceptance_does_not_change_action_scope (test_v5.DecisionAndAllowance.test_unrelated_pending_acceptance_does_not_change_action_scope) ... ok\ntest_beneficiary_and_unrelated_actor (test_v5.EventRoles.test_beneficiary_and_unrelated_actor) ... ok\ntest_execution_by_a_waiting_member_even_on_another_resource (test_v5.EventRoles.test_execution_by_a_waiting_member_even_on_another_resource) ... ok\ntest_successful_nonowner_release_at_either_endpoint_and_inside (test_v5.EventRoles.test_successful_nonowner_release_at_either_endpoint_and_inside) ... ok\ntest_changed_operation_or_job (test_v5.PrintedHistory.test_changed_operation_or_job) ... ok\ntest_edited_history_or_clock (test_v5.PrintedHistory.test_edited_history_or_clock) ... ok\ntest_method_scope_and_card_bindings (test_v5.PrintedHistory.test_method_scope_and_card_bindings) ... ok\ntest_operation_must_link_back_to_its_job (test_v5.PrintedHistory.test_operation_must_link_back_to_its_job) ... ok\ntest_pending_then_real_duplicate (test_v5.PrintedHistory.test_pending_then_real_duplicate) ... ok\ntest_profile_requires_all_three_additions (test_v5.PrintedHistory.test_profile_requires_all_three_additions) ... ok\ntest_reversed_states_even_when_views_agree (test_v5.PrintedHistory.test_reversed_states_even_when_views_agree) ... ok\ntest_same_tick_different_attempt (test_v5.PrintedHistory.test_same_tick_different_attempt) ... ok\ntest_six_records_match_replay (test_v5.PrintedHistory.test_six_records_match_replay) ... ok\ntest_checked_exclusion_cannot_become_unknown (test_v5.SharedScope.test_checked_exclusion_cannot_become_unknown) ... ok\ntest_scope_and_question_change_even_when_path_stays_the_same (test_v5.SharedScope.test_scope_and_question_change_even_when_path_stays_the_same) ... ok\ntest_a10_one_shared_origin_among_several (test_v6.CardTests.test_a10_one_shared_origin_among_several) ... ok\ntest_a10_rejects_cyclic_ancestry (test_v6.CardTests.test_a10_rejects_cyclic_ancestry) ... ok\ntest_a11_closed_endpoint_and_uncertainty (test_v6.CardTests.test_a11_closed_endpoint_and_uncertainty) ... ok\ntest_a11_unverified_identity (test_v6.CardTests.test_a11_unverified_identity) ... ok\ntest_a12_checked_bytes_must_be_delivered (test_v6.CardTests.test_a12_checked_bytes_must_be_delivered) ... ok\ntest_a12_empty_and_skipped_checks (test_v6.CardTests.test_a12_empty_and_skipped_checks) ... ok\ntest_a13_untrusted_request_never_dispatched (test_v6.CardTests.test_a13_untrusted_request_never_dispatched) ... ok\ntest_a14_unchanged_structure_can_hide_all_wrong_answers (test_v6.CardTests.test_a14_unchanged_structure_can_hide_all_wrong_answers) ... ok\ntest_a1_alias_closure_is_order_independent (test_v6.CardTests.test_a1_alias_closure_is_order_independent) ... ok\ntest_a2_join_and_missing_input (test_v6.CardTests.test_a2_join_and_missing_input) ... ok\ntest_a3_witness_names_both_inputs (test_v6.CardTests.test_a3_witness_names_both_inputs) ... ok\ntest_a4_freeze_precedes_same_tick_read (test_v6.CardTests.test_a4_freeze_precedes_same_tick_read) ... ok\ntest_a4_log_gaps_and_unknown_times (test_v6.CardTests.test_a4_log_gaps_and_unknown_times) ... ok\ntest_a5_distinct_denominators (test_v6.CardTests.test_a5_distinct_denominators) ... ok\ntest_a5_eligibility_and_threshold_equality (test_v6.CardTests.test_a5_eligibility_and_threshold_equality) ... ok\ntest_a5_zero_answered_and_capacity (test_v6.CardTests.test_a5_zero_answered_and_capacity) ... ok\ntest_a6_two_sided_and_one_sided_findings (test_v6.CardTests.test_a6_two_sided_and_one_sided_findings) ... ok\ntest_a7_reassessment_preserves_old_claim (test_v6.CardTests.test_a7_reassessment_preserves_old_claim) ... ok\ntest_a7_retirement_and_lost_qualification (test_v6.CardTests.test_a7_retirement_and_lost_qualification) ... ok\ntest_a8_three_senders_all_causal_interleavings (test_v6.CardTests.test_a8_three_senders_all_causal_interleavings) ... ok\ntest_a9_locates_first_lost_distinction (test_v6.CardTests.test_a9_locates_first_lost_distinction) ... ok\ntest_a9_missing_later_stage_does_not_restore_data (test_v6.CardTests.test_a9_missing_later_stage_does_not_restore_data) ... ok\ntest_duplicate_controls_cannot_hide_a_missing_one (test_v6.CardTests.test_duplicate_controls_cannot_hide_a_missing_one) ... ok\ntest_invalid_inputs_are_not_findings (test_v6.CardTests.test_invalid_inputs_are_not_findings) ... ok\ntest_inventory_and_all_declared_outcomes (test_v6.CardTests.test_inventory_and_all_declared_outcomes) ... ok\ntest_wrong_expected_state_in_every_case_fails (test_v6.CardTests.test_wrong_expected_state_in_every_case_fails) ... ok\ntest_all_forward_graphs (test_v7.EvidenceTests.test_all_forward_graphs) ... ok\ntest_current_failure_and_unknown_identity (test_v7.EvidenceTests.test_current_failure_and_unknown_identity) ... ok\ntest_cycle_after_e_is_still_invalid (test_v7.EvidenceTests.test_cycle_after_e_is_still_invalid) ... ok\ntest_known_access_outweighs_missing_ancestry (test_v7.EvidenceTests.test_known_access_outweighs_missing_ancestry) ... ok\ntest_known_pair_survives_partial_coverage (test_v7.EvidenceTests.test_known_pair_survives_partial_coverage) ... ok\ntest_only_read_time_changes_across_freeze (test_v7.EvidenceTests.test_only_read_time_changes_across_freeze) ... ok\ntest_origin_check_retains_ultimate_acquisition (test_v7.EvidenceTests.test_origin_check_retains_ultimate_acquisition) ... ok\ntest_original_row_numbers_after_a_gap (test_v7.EvidenceTests.test_original_row_numbers_after_a_gap) ... ok\ntest_rechecking_does_not_rewrite_the_original_record (test_v7.EvidenceTests.test_rechecking_does_not_rewrite_the_original_record) ... ok\ntest_stale_evidence_and_fresh_outcomes (test_v7.EvidenceTests.test_stale_evidence_and_fresh_outcomes) ... ok\ntest_additional_orphan_resolution (test_v7.RecordTests.test_additional_orphan_resolution) ... ok\ntest_all_scoped_assessments_use_a6 (test_v7.RecordTests.test_all_scoped_assessments_use_a6) ... ok\ntest_conflict_requires_scoped_endpoints (test_v7.RecordTests.test_conflict_requires_scoped_endpoints) ... ok\ntest_cycle_replay_requires_its_own_link (test_v7.RecordTests.test_cycle_replay_requires_its_own_link) ... ok\ntest_fresh_resolution_id_and_valid_history (test_v7.RecordTests.test_fresh_resolution_id_and_valid_history) ... ok\ntest_metadata_only_link_allowed_in_profile_but_not_in_printed_replay (test_v7.RecordTests.test_metadata_only_link_allowed_in_profile_but_not_in_printed_replay) ... ok\ntest_missing_outcome (test_v7.RecordTests.test_missing_outcome) ... ok\ntest_outcome_must_link_back (test_v7.RecordTests.test_outcome_must_link_back) ... ok\ntest_resolution_id_collisions_in_either_direction (test_v7.RecordTests.test_resolution_id_collisions_in_either_direction) ... ok\ntest_valid_open_copy_cannot_replace_the_outcome (test_v7.RecordTests.test_valid_open_copy_cannot_replace_the_outcome) ... ok\n\n----------------------------------------------------------------------\nRan 178 tests in 2.909s\n\nOK\n"
   },
   "demonstrations": {
     "witness.py": "(0, 2, 'supported', False, True)\nNone\n",
@@ -1560,6 +1677,10 @@
     ],
     "semantic_checks_passed": true
   },
+  "printed_assessment_links": {
+    "book_records/wrong_release_resolution.json": "assessment-27",
+    "book_records/cyclic_resolution.json": "assessment-28"
+  },
   "canonical_inventory": {
     "documents": 28,
     "records": 36,
@@ -1636,7 +1757,7 @@
     ]
   },
   "version_axes": {
-    "manuscript": "6",
+    "manuscript": "7",
     "working_cards": "4.0",
     "record_profile": "poai/4",
     "resolver": "2.0",
@@ -1794,6 +1915,7 @@
     "test_v4_records.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
     "test_v5.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
     "test_v6.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
+    "test_v7.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
     "validate_records.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10",
     "witness.py": "Python 3.10 grammar accepted by this runtime's parser; not execution on 3.10"
   },
@@ -1876,6 +1998,8 @@
       "result": {
         "assessment_state": "supported",
         "rows": 3,
+        "complete": true,
+        "missing_rows": [],
         "witness": null
       }
     },
@@ -1885,6 +2009,8 @@
       "result": {
         "assessment_state": "refuted",
         "rows": 3,
+        "complete": true,
+        "missing_rows": [],
         "witness": [
           0,
           2,
@@ -1901,7 +2027,12 @@
       "kind": "incomplete",
       "result": {
         "assessment_state": "unresolved",
-        "reason": "missing answer or projection"
+        "rows": 4,
+        "complete": false,
+        "missing_rows": [
+          3
+        ],
+        "witness": null
       }
     },
     {
@@ -1913,6 +2044,7 @@
           "report"
         ],
         "evaluation_derived": [],
+        "evaluation_paths": {},
         "missing": [],
         "complete_log": true
       }
@@ -1923,11 +2055,19 @@
       "result": {
         "assessment_state": "refuted",
         "pre_freeze": [
+          "report",
           "note"
         ],
         "evaluation_derived": [
           "note"
         ],
+        "evaluation_paths": {
+          "note": [
+            "note",
+            "summary",
+            "E"
+          ]
+        },
         "missing": [],
         "complete_log": true
       }
@@ -1938,9 +2078,11 @@
       "result": {
         "assessment_state": "unresolved",
         "pre_freeze": [
+          "report",
           "note"
         ],
         "evaluation_derived": [],
+        "evaluation_paths": {},
         "missing": [
           "summary"
         ],
@@ -2440,7 +2582,13 @@
         "assessment_state": "supported",
         "checked_identity": "6cd63b70e46950d79c9d889ffaa4493892ff3bbcd052adcc5bb188de1c3fd543",
         "failed": [],
-        "unknown": []
+        "stale": [],
+        "unknown": [],
+        "original_identity": "6cd63b70e46950d79c9d889ffaa4493892ff3bbcd052adcc5bb188de1c3fd543",
+        "fresh_checks": {
+          "locator": true,
+          "click": true
+        }
       }
     },
     {
@@ -2449,11 +2597,17 @@
       "result": {
         "assessment_state": "refuted",
         "checked_identity": "235021da7d47cfa516af7a5f97b86c6b7712cb07a995dce7861716e84b9012fe",
-        "failed": [
+        "failed": [],
+        "stale": [
           "locator",
           "click"
         ],
-        "unknown": []
+        "unknown": [],
+        "original_identity": "6cd63b70e46950d79c9d889ffaa4493892ff3bbcd052adcc5bb188de1c3fd543",
+        "fresh_checks": {
+          "locator": true,
+          "click": false
+        }
       }
     },
     {
@@ -2463,9 +2617,15 @@
         "assessment_state": "unresolved",
         "checked_identity": "6cd63b70e46950d79c9d889ffaa4493892ff3bbcd052adcc5bb188de1c3fd543",
         "failed": [],
+        "stale": [],
         "unknown": [
           "click"
-        ]
+        ],
+        "original_identity": "6cd63b70e46950d79c9d889ffaa4493892ff3bbcd052adcc5bb188de1c3fd543",
+        "fresh_checks": {
+          "locator": true,
+          "click": true
+        }
       }
     },
     {
@@ -2602,10 +2762,10 @@
     "book_records/timeout_observation.json": "ce49fd4d35fdcd235711dba2899ae92c8bceaf14944a087988f2aa02f86f1463",
     "book_records/wrong_release_resolution.json": "fd9e4c11758661f787d6d40adde4712a5c6533c8f57734ccb6e88b58357eda09",
     "boundary_witnesses.py": "2176a78593a1b1016fc7d0753bd9f73e4f72865719bd397979a9dd38d3f267cb",
-    "card_labs.py": "54414b873d787849d50e6890ab54f3bff745b5e1d633feba97cb17e84c8af535",
+    "card_labs.py": "ec21cf9452473a8417609f8caacd465c306e576d450f1856931077479e9f45cf",
     "costs.py": "e56d53f0575bf4a4c806b894c974ec86fdd5cfa30c65733d110d85aa74b9e61d",
     "diagnostic_model.py": "3821ecc87ec1019488dbaf2f9a1f0a22ae45c34e833c8c356bde8e839e96f7bd",
-    "experiments/cards.json": "15d889296d4e9059b6282d638d81ab6c65362ff51865b7c2e3fd63e7431d745f",
+    "experiments/cards.json": "0a1a078db97bb9f565ccadd540caaf4b21f89bb36774fc3d379edec6c923ef99",
     "experiments/guide.json": "6cd63b70e46950d79c9d889ffaa4493892ff3bbcd052adcc5bb188de1c3fd543",
     "fixtures/action_schedules.json": "5f0fa07df65859197f0a0bae9c49b0f990d0ee174edd390e198f41d6e70dc10d",
     "fixtures/additional_records.json": "a09d8823c409960af90fec35d2c1f1e9a254e68e3a054c0714118001bee065f9",
@@ -2619,22 +2779,23 @@
     "operating_envelope.py": "ce6e40b7c6eef475079a6ead21db18ee75aa00ae5b19f07f72594d8f50624dd3",
     "record_io.py": "e90d9107be7967df46bd0d96cd0e5d29d4ed8652e2e985a2f8b77d4f1f781ca5",
     "reference_resolver.py": "d2c1c4b097c9bd7a5f306f391eca5efb0deddd0b24f0e4a0ac7116bef7c5532a",
-    "release_manifest.py": "782f3f8928bcf421178b3d7c311742a8654abbc88703fa61c2545f7d326bf4ff",
-    "run_checks.py": "48140f7db001c4639a6bbb75c525bb9fe7700ab0a70bd8596d54fd0db0ff2ec7",
-    "schema/poai-4.schema.json": "44256a99c78f879dc56ed7ea0679f374e0fa3a41934f3f5cefd01609868bce0b",
+    "release_manifest.py": "5c0e411aa1abe67d7b28955cc4e848770709231b423a08aaf7eaffc0b9682118",
+    "run_checks.py": "bbf5c8d47d96a024e5a3baa1a70a67f3028b426e4909400fc3f71990e88d02fd",
+    "schema/poai-4.schema.json": "6fd425b635d53f1b5f355ef0645cee3413a07c5ea1766d0390d6a248912ff4d7",
     "test_examples.py": "67e11b47cf7f4d2615abbd091ca7f9ca193ebf0fd8ca9896459c78b21e11953a",
     "test_v3.py": "21ac1d8356afd3e1f60e278a2579ad1dcde2a9ed9044feecae42085581be14a0",
     "test_v4_models.py": "1e41d25fe1519ab330fa468811c1a6320112682ca56f492203e0659e45d9e71e",
     "test_v4_records.py": "fc76b47e1281a2e94c52a6c66bc9e3d21bbf9dae6994341078391de5fb22e6ed",
     "test_v5.py": "5897a2f17abcccc4530b839dfdeb8c6352e93eddd5f1471cf3f4b9918e4bf600",
-    "test_v6.py": "1c0cc7b3ab9da6f342fc8cbb37762c00662a2080f777e71bfb11ae292a292648",
-    "validate_records.py": "a888a964ff59df1eaa3559dde136a8af203010d6f5952cb2d3c043360225c730",
+    "test_v6.py": "9814e9c3a81016a4f2c532384340bebc6500961e531a30b8562d54df7bb1cde9",
+    "test_v7.py": "897edf23d1f86001daa18c0a0ece3d879a1e7136e533296bacd4bee3d8efdc68",
+    "validate_records.py": "892a0c68ae07ba1e37e8c08e8ad813a47060a66667fe928fdc0b59975edf218f",
     "witness.py": "113adcc28b0f6201190fcd49e20a78649869f7e012ee645b8e1cc7ab353f4df3"
   },
   "limitations": [
     "Constructed finite inputs only; no empirical AI-performance result.",
     "No external service, debugger, authentication provider or telemetry integration executed.",
     "Schema and local semantic checks do not establish external truth or policy correctness.",
-    "Runtime execution was limited to the recorded interpreter."
+    "This report covers one run. Each additional interpreter has its own run."
   ]
 }

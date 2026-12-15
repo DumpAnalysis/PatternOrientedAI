@@ -218,8 +218,7 @@
           "minLength": 1
         },
         "pattern_id": {
-          "type": "string",
-          "pattern": "^A(?:[1-9]|1[0-4])$"
+          "const": "A6"
         },
         "pattern_version": {
           "const": "4.0"

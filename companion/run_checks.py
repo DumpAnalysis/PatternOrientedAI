@@ -18,7 +18,7 @@ import unittest
 from collections import Counter
 from record_io import ROOT, canonical_documents, generated_book_records, load_json
 from reference_resolver import STOP_REASONS
-from validate_records import all_records, full_jsonschema_check, semantic_checks
+from validate_records import all_records, full_jsonschema_check, semantic_checks, printed_resolution_checks
 
 
 class RecordedResult(unittest.TextTestResult):
@@ -51,12 +51,13 @@ def main():
     args = parser.parse_args()
     sys.dont_write_bytecode = True
     stream = io.StringIO()
-    test_modules = ["test_examples", "test_v3", "test_v4_records", "test_v4_models", "test_v5", "test_v6"]
+    test_modules = ["test_examples", "test_v3", "test_v4_records", "test_v4_models", "test_v5", "test_v6", "test_v7"]
     suite = unittest.defaultTestLoader.loadTestsFromNames(test_modules)
     result = unittest.TextTestRunner(stream=stream, verbosity=2, resultclass=RecordedResult).run(suite)
-    report = {"release": "Pattern-Oriented AI Version 6 companion", "profile": "poai/4",
+    report = {"release": "Pattern-Oriented AI Version 7 companion", "profile": "poai/4",
               "executed_python": sys.version, "executable": Path(sys.executable).name,
-              "intended_minimum_python": "3.10", "other_interpreters_executed": [],
+              "intended_minimum_python": "3.10",
+              "report_scope": "One invocation on the interpreter recorded in executed_python.",
               "tests": {"modules": test_modules, "count": result.testsRun, "failures": len(result.failures),
                         "errors": len(result.errors), "successful": result.wasSuccessful(),
                         "individual_results": result.results, "subtests": result.subtests,
@@ -81,6 +82,7 @@ def main():
         report["demonstrations"][module + ".py"] = output.getvalue()
     documents = list(canonical_documents())
     report["finite_semantic_checks"] = semantic_checks(documents)
+    report["printed_assessment_links"] = printed_resolution_checks(documents)
     records = list(all_records(documents))
     report["canonical_inventory"] = {
         "documents": len(documents), "records": len(records),
@@ -89,7 +91,7 @@ def main():
         "book_records": [name for name, _ in documents if name.startswith("book_records/")],
     }
     report["version_axes"] = {
-        "manuscript": "6", "working_cards": "4.0", "record_profile": "poai/4",
+        "manuscript": "7", "working_cards": "4.0", "record_profile": "poai/4",
         "resolver": "2.0", "resolver_validity_rule": "source-scope-v1",
         "source_assessment_method": "source-scope-check/2",
         "caller_method": "caller-observation-v1", "ledger_method": "effect-ledger-v1",
@@ -136,7 +138,7 @@ def main():
     report["limitations"] = ["Constructed finite inputs only; no empirical AI-performance result.",
                              "No external service, debugger, authentication provider or telemetry integration executed.",
                              "Schema and local semantic checks do not establish external truth or policy correctness.",
-                             "Runtime execution was limited to the recorded interpreter."]
+                             "This report covers one run. Each additional interpreter has its own run."]
     (ROOT / "results").mkdir(exist_ok=True)
     (ROOT / "results/check_results.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps({"tests": result.testsRun, "passed": result.wasSuccessful(),

@@ -1,5 +1,5 @@
 {
-  "release": "Pattern-Oriented AI Version 6 companion",
+  "release": "Pattern-Oriented AI Version 7 companion",
   "profile": "poai/4",
   "algorithm": "SHA256",
   "excludes": [
@@ -10,18 +10,18 @@
   "files": [
     {
       "path": "CHANGES.md",
-      "size": 1156,
-      "sha256": "5e1eff40f05d05428157fcad659760959042c67eeba8e49be6895831c8b3b817"
+      "size": 2073,
+      "sha256": "2ba00f069b1219576f341386acfec1560a7056a728d8bd275c5e72da1943f0f6"
     },
     {
       "path": "CHECKS.md",
-      "size": 1583,
-      "sha256": "e50e2a6bd5f727bf1027b68fdc817ff47da3ba6ac12b2d4d8100d1ee414a3146"
+      "size": 1814,
+      "sha256": "09d2be2447940a7e840133f212e2849dfb6e5308639d10403816e35cb8cdc49c"
     },
     {
       "path": "Card_evidence.csv",
-      "size": 4773,
-      "sha256": "a5323f57c1d86a190d65e8272dd1d2b94a0b4cd2a88d588a7bd198296e2b3966"
+      "size": 4931,
+      "sha256": "3a1573065c97be9ebfed5cde6ae571f24f07d7e42848fd1904c927c056bb401b"
     },
     {
       "path": "LICENSE.md",
@@ -30,8 +30,8 @@
     },
     {
       "path": "README.md",
-      "size": 17208,
-      "sha256": "f455dbdf0912851a1bfedccb04b25c4965a4d3dfc04c41c2e42989d1df0a1420"
+      "size": 17846,
+      "sha256": "861b64d396e9622a8d9e7ea6c5152197a8bc3ee3097301496f212a52743eefaf"
     },
     {
       "path": "REVIEW_QUESTIONS.md",
@@ -55,8 +55,8 @@
     },
     {
       "path": "book_records/INDEX.md",
-      "size": 4811,
-      "sha256": "6901ed1149bd6e3e85f3919679d7abc6253a98b03a65c40515e2f8cfdd787908"
+      "size": 5251,
+      "sha256": "514980b5d5088fc147c50d70398c3e45a14f39f453e82289213e6c5537c1981f"
     },
     {
       "path": "book_records/action_assessment_timeout.json",
@@ -255,8 +255,8 @@
     },
     {
       "path": "card_labs.py",
-      "size": 17981,
-      "sha256": "54414b873d787849d50e6890ab54f3bff745b5e1d633feba97cb17e84c8af535"
+      "size": 19016,
+      "sha256": "ec21cf9452473a8417609f8caacd465c306e576d450f1856931077479e9f45cf"
     },
     {
       "path": "costs.py",
@@ -270,8 +270,8 @@
     },
     {
       "path": "experiments/cards.json",
-      "size": 23006,
-      "sha256": "15d889296d4e9059b6282d638d81ab6c65362ff51865b7c2e3fd63e7431d745f"
+      "size": 23591,
+      "sha256": "0a1a078db97bb9f565ccadd540caaf4b21f89bb36774fc3d379edec6c923ef99"
     },
     {
       "path": "experiments/guide.json",
@@ -341,7 +341,7 @@
     {
       "path": "release_manifest.py",
       "size": 1683,
-      "sha256": "782f3f8928bcf421178b3d7c311742a8654abbc88703fa61c2545f7d326bf4ff"
+      "sha256": "5c0e411aa1abe67d7b28955cc4e848770709231b423a08aaf7eaffc0b9682118"
     },
     {
       "path": "requirements-dev.txt",
@@ -350,13 +350,13 @@
     },
     {
       "path": "results/check_results.json",
-      "size": 136015,
-      "sha256": "9f5294c8f8f77b30611897af543004f0034ccdc6b4bc74caae72f7ed19446dce"
+      "size": 143553,
+      "sha256": "f45045c4e60a303530f4d18d7edf172979cf18ed5dd8c6734f6ca80ea6a9da0a"
     },
     {
       "path": "run_checks.py",
-      "size": 8083,
-      "sha256": "48140f7db001c4639a6bbb75c525bb9fe7700ab0a70bd8596d54fd0db0ff2ec7"
+      "size": 8274,
+      "sha256": "bbf5c8d47d96a024e5a3baa1a70a67f3028b426e4909400fc3f71990e88d02fd"
     },
     {
       "path": "schema/MIGRATION.md",
@@ -365,8 +365,8 @@
     },
     {
       "path": "schema/PROFILE.md",
-      "size": 16498,
-      "sha256": "eb89c86fd1558a0c7d5836c19a7326b9e7f0ed269d2ea8b86acfe4abb5a07dd5"
+      "size": 17618,
+      "sha256": "835b0a8a3b083f2854ba58cf7aa5df031ce488de6dcfb6f00cf96a369102dd47"
     },
     {
       "path": "schema/STOP_REASONS.md",
@@ -375,8 +375,8 @@
     },
     {
       "path": "schema/poai-4.schema.json",
-      "size": 64427,
-      "sha256": "44256a99c78f879dc56ed7ea0679f374e0fa3a41934f3f5cefd01609868bce0b"
+      "size": 64380,
+      "sha256": "6fd425b635d53f1b5f355ef0645cee3413a07c5ea1766d0390d6a248912ff4d7"
     },
     {
       "path": "test_examples.py",
@@ -405,13 +405,18 @@
     },
     {
       "path": "test_v6.py",
-      "size": 9666,
-      "sha256": "1c0cc7b3ab9da6f342fc8cbb37762c00662a2080f777e71bfb11ae292a292648"
+      "size": 9665,
+      "sha256": "9814e9c3a81016a4f2c532384340bebc6500961e531a30b8562d54df7bb1cde9"
+    },
+    {
+      "path": "test_v7.py",
+      "size": 9473,
+      "sha256": "897edf23d1f86001daa18c0a0ece3d879a1e7136e533296bacd4bee3d8efdc68"
     },
     {
       "path": "validate_records.py",
-      "size": 26220,
-      "sha256": "a888a964ff59df1eaa3559dde136a8af203010d6f5952cb2d3c043360225c730"
+      "size": 28181,
+      "sha256": "892a0c68ae07ba1e37e8c08e8ad813a47060a66667fe928fdc0b59975edf218f"
     },
     {
       "path": "witness.py",

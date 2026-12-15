@@ -270,7 +270,10 @@
         }
       },
       "expect": {
-        "assessment_state": "unresolved"
+        "assessment_state": "unresolved",
+        "missing_rows": [
+          3
+        ]
       }
     }
   ],
@@ -327,6 +330,10 @@
         "frozen_at": 5,
         "inspections": [
           {
+            "record": "report",
+            "at": 2
+          },
+          {
             "record": "note",
             "at": 4
           }
@@ -337,19 +344,34 @@
         "assessment_state": "refuted",
         "evaluation_derived": [
           "note"
-        ]
+        ],
+        "evaluation_paths": {
+          "note": [
+            "note",
+            "summary",
+            "E"
+          ]
+        }
       }
     },
     {
       "kind": "incomplete",
       "inputs": {
         "parents": {
+          "report": [
+            "D"
+          ],
+          "D": [],
           "note": [
             "summary"
           ]
         },
         "frozen_at": 5,
         "inspections": [
+          {
+            "record": "report",
+            "at": 2
+          },
           {
             "record": "note",
             "at": 4
@@ -1038,7 +1060,16 @@
         "omit": false
       },
       "expect": {
-        "assessment_state": "refuted"
+        "assessment_state": "refuted",
+        "stale": [
+          "locator",
+          "click"
+        ],
+        "failed": [],
+        "fresh_checks": {
+          "locator": true,
+          "click": false
+        }
       }
     },
     {

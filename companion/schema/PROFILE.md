@@ -16,7 +16,7 @@ No live exporter, MCP server, or telemetry collector is deployed by this code.
 
 | Identity | Meaning in this release |
 | --- | --- |
-| Manuscript Version 6 | Book edition |
+| Manuscript Version 7 | Book edition |
 | `pattern_version: "4.0"` | Revision of the working pattern card |
 | `profile: poai/4` | Incompatible record and semantic contract revision |
 | Resolver `2.0` | Traversal implementation; unchanged in this edition |
@@ -263,3 +263,23 @@ They are not a reason to close every vocabulary in the book. Maturity,
 context-transition and relationship vocabularies require their own explicit
 extension decisions. Introduce a new profile or a documented compatible
 extension rather than silently accepting a new meaning under an old identity.
+
+## Record links and printed replay
+
+`semantic_checks` checks the profile. A scoped assessment using
+`source-scope-check/2` has card A6. An action assessment has card A8.
+Each `reference_resolution` has a unique `resolution_id`. Each
+`conflict_resolution` has a unique `resolution_record_id` in its own
+namespace. It must link an open scoped predecessor to a resolved scoped
+outcome on the same subject. The outcome must point back to this decision,
+use the same predecessor, preserve the policy and evidence, and retain an
+unresolved claim for the supplied policy.
+
+For a reference resolution, the linked assessment must match the fixture,
+question and scope. This allows different evidence about the same question.
+In the wrong-release case, `assessment-27` records recovery and the scope
+check. `assessment-32` records the scope check using metadata alone. The
+claim stays unresolved in both. Only the former reproduces the evidence
+printed in the book. `printed_resolution_checks` enforces this binding and
+the cycle example's link to `assessment-28`. Both command-line validators
+apply it after the profile checks.

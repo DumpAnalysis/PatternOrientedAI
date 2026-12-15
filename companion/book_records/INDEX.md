@@ -1,4 +1,4 @@
-# Version 6 book record selection: poai/4
+# Version 7 book record selection: poai/4
 
 Each YAML view is generated from its same-named canonical JSON file by
 `python record_io.py`. All emitted lines fit within 42 columns. Typesetting
@@ -71,3 +71,12 @@ can still be pending at tick 10 when the current snapshot has one matching
 job. A deliberately unguarded acceptance at expiry commits at tick 11.
 Two jobs, only one matching, refute the condition. The guarded send at
 expiry is denied. These examples assume a complete finite ledger.
+
+## Printed reference links
+
+The example on pages 271–272 binds `ref-M-1` to `assessment-27`. The
+cyclic example binds `ref-M-cycle` to `assessment-28`. Run
+`python validate_records.py` from the companion directory for both
+the general profile check and this narrower printed replay. A fresh
+resolution ID is allowed if unique. See [the profile](../schema/PROFILE.md)
+for the distinction between recovery and a metadata-only scope check.

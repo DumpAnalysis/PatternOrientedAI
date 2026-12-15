@@ -74,22 +74,37 @@ def projection(fields, extra_row=None):
     rows = example_rows()
     if extra_row is not None:
         rows.append(extra_row)
-    if any(row.get("release") is None or any(row.get(k) is None for k in fields) for row in rows):
-        return finding("unresolved", reason="missing answer or projection")
-    conflict = first_conflict(rows, lambda r: tuple(r[k] for k in fields), lambda r: r["release"] == 5)
-    return finding("refuted" if conflict else "supported", rows=len(rows), witness=conflict)
+    usable, indices, missing = [], [], []
+    for i, row in enumerate(rows):
+        if row.get("release") is None or any(row.get(k) is None for k in fields):
+            missing.append(i)
+        else:
+            usable.append(row)
+            indices.append(i)
+    conflict = first_conflict(usable, lambda r: tuple(r[k] for k in fields),
+                              lambda r: r["release"] == 5)
+    if conflict:
+        i, j, key, a, b = conflict
+        conflict = (indices[i], indices[j], key, a, b)
+    state = "refuted" if conflict else "unresolved" if missing else "supported"
+    return finding(state, rows=len(rows), complete=not missing, missing_rows=missing,
+                   witness=conflict)
 
 
-def ancestry(identifier, parents):
-    """Explicit empty parents denote an acquisition. Missing parents are unknown."""
+def ancestry(identifier, parents, *, paths=None):
+    """Report acquisition roots and gaps, optionally recording a path to each node."""
     roots, unknown = set(), set()
     done, visiting = set(), set()
+    trail = []
 
     def visit(name):
         require(isinstance(name, str) and name, "invalid node")
         require(name not in visiting, "ancestry cycle")
         if name in done:
             return
+        trail.append(name)
+        if paths is not None:
+            paths[name] = trail.copy()
         edges = parents.get(name)
         if edges is None:
             unknown.add(name)
@@ -101,6 +116,7 @@ def ancestry(identifier, parents):
             for parent in edges:
                 visit(parent)
             visiting.remove(name)
+        trail.pop()
         done.add(name)
 
     visit(identifier)
@@ -108,9 +124,10 @@ def ancestry(identifier, parents):
 
 
 def feedback(parents, inspections, frozen_at, complete):
-    """A4. Inspection before the fixed freeze boundary includes derived summaries."""
+    """A4. Any path to E witnesses access, even if E has earlier inputs."""
     tick(frozen_at)
     crossed, missing, checked = [], [], []
+    witnesses = {}
     for event in inspections:
         moment = event.get("at")
         name = event["record"]
@@ -119,14 +136,16 @@ def feedback(parents, inspections, frozen_at, complete):
             continue
         if tick(moment) >= frozen_at:  # freeze precedes reads at the same tick
             continue
-        roots, unknown = ancestry(name, parents)
+        paths = {}
+        _, unknown = ancestry(name, parents, paths=paths)
         checked.append(name)
-        if "E" in roots:
+        if "E" in paths:
             crossed.append(name)
+            witnesses[name] = paths["E"]
         missing.extend(unknown)
     state = "refuted" if crossed else "unresolved" if missing or complete is not True else "supported"
     return finding(state, pre_freeze=checked, evaluation_derived=crossed,
-                   missing=sorted(set(missing)), complete_log=complete)
+                   evaluation_paths=witnesses, missing=sorted(set(missing)), complete_log=complete)
 
 
 def selective(rows, threshold, capacity):
@@ -290,36 +309,50 @@ def outcome(delivered, required, records, complete):
     digest = sha256(delivered).hexdigest()
     by_id = {r["check"]: r for r in records}
     require(len(by_id) == len(records), "duplicate check")
-    failed, unknown = [], []
+    failed, stale, unknown = [], [], []
     for name in required:
         r = by_id.get(name)
         if r is None:
             (failed if complete is True else unknown).append(name)
             continue
-        if (r.get("executed") is False or r.get("passed") is False or
-                (r.get("sha256") and r["sha256"] != digest)):
+        if r.get("sha256") and r["sha256"] != digest:
+            stale.append(name)
+        elif r.get("executed") is False:
             failed.append(name)
-        elif r.get("executed") is not True or r.get("passed") is not True or r.get("sha256") != digest:
+        elif r.get("sha256") != digest or r.get("executed") is not True:
             unknown.append(name)
-    return finding("refuted" if failed else "unresolved" if unknown else "supported",
-                   checked_identity=digest, failed=failed, unknown=unknown)
+        elif r.get("passed") is False:
+            failed.append(name)
+        elif r.get("passed") is not True:
+            unknown.append(name)
+    return finding("refuted" if failed or stale else "unresolved" if unknown else "supported",
+                   checked_identity=digest, failed=failed, stale=stale, unknown=unknown)
+
+
+def navigation_checks(data):
+    """Read both destinations from this specific guide."""
+    obj = json.loads(data)
+    target = obj["headings"].index("Appendix A") + 1
+    return {"locator": obj["locator"] == target, "click": obj["click"] == target}
 
 
 def delivery_demo(change, omit):
-    """Check a tiny real document with two independent navigation obligations."""
+    """Assess the original evidence, then separately retest the delivered guide."""
     checked = (ROOT / "experiments" / "guide.json").read_bytes()
-    obj = json.loads(checked)
-    target = obj["headings"].index("Appendix A") + 1
-    results = {"locator": obj["locator"] == target, "click": obj["click"] == target}
+    results = navigation_checks(checked)
     records = [dict(check=name, sha256=sha256(checked).hexdigest(), executed=True, passed=ok)
                for name, ok in results.items()]
     if omit:
         records[1]["sha256"] = None
     delivered = checked
     if change:
+        obj = json.loads(checked)
         obj["click"] = 1
         delivered = json.dumps(obj, sort_keys=True).encode()
-    return outcome(delivered, list(results), records, True)
+    report = outcome(delivered, list(results), records, True)
+    report["original_identity"] = sha256(checked).hexdigest()
+    report["fresh_checks"] = navigation_checks(delivered)
+    return report
 
 
 def authority(action_id, trusted):

@@ -34,7 +34,7 @@ def main():
             raise SystemExit("Manifest mismatch: payload added, removed, or changed")
         print(json.dumps({"manifest_verified": True, "payload_files": len(actual)}))
     else:
-        manifest = {"release": "Pattern-Oriented AI Version 6 companion", "profile": "poai/4",
+        manifest = {"release": "Pattern-Oriented AI Version 7 companion", "profile": "poai/4",
                     "algorithm": "SHA256", "excludes": ["MANIFEST.json", "__pycache__/", "*.pyc"],
                     "files": actual}
         path.write_text(json.dumps(manifest, indent=2) + "\n")

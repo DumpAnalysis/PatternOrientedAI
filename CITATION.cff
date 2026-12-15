@@ -6,7 +6,8 @@ authors:
   - family-names: "Vostokov"
     given-names: "Dmitry"
     affiliation: "Software Diagnostics Institute"
-version: "book-v6"
+version: "book-v7"
+repository-code: "https://github.com/DumpAnalysis/PatternOrientedAI"
 date-released: "2026-12-15"
 abstract: "Finite experiments for fourteen working cards, with scoped assessment records, action histories and diagnostic controls."
 keywords:

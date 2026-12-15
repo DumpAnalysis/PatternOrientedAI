@@ -12,6 +12,7 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 COMP = ROOT / "companion"
+EXPECTED_TESTS = 178
 
 
 def require(condition, reason):
@@ -65,9 +66,14 @@ def mutations():
 
 
 def inspect_report(work, data, audit):
-    require(data["tests"]["successful"] and data["tests"]["count"] == 158, "test inventory")
+    require(data["tests"]["successful"] and data["tests"]["count"] == EXPECTED_TESTS, "test inventory")
     tests = {row["test"] for row in data["tests"]["individual_results"] if row["outcome"] == "passed"}
-    require(len(tests) == 158, "missing or duplicated test")
+    require(len(tests) == EXPECTED_TESTS, "missing or duplicated test")
+    require(data["version_axes"]["manuscript"] == "7" and data["report_scope"]
+            and "other_interpreters_executed" not in data, "report scope or edition")
+    require(data["printed_assessment_links"] == {
+        "book_records/wrong_release_resolution.json": "assessment-27",
+        "book_records/cyclic_resolution.json": "assessment-28"}, "printed resolution links")
     require(len(data["demonstrations"]) == 10, "missing demonstration")
     require(data["canonical_inventory"]["documents"] == 28 and
             data["canonical_inventory"]["records"] == 36, "canonical inventory")
@@ -90,6 +96,7 @@ def inspect_report(work, data, audit):
         key = row["Card"]
         require(row["Test"] in tests, "mapped test did not pass for " + key)
         require(CHECKS[key].__name__ == row["Function"], "wrong function for " + key)
+        require("**" + row["Question"] + "**" in patterns, "question mismatch for " + key)
         require(row["Name"] in chapters and row["Name"] in patterns, "documentation " + key)
         require(int(row["Card page"]) == 237 + 2*(i-1), "card page " + key)
         require(int(row["Lab page"]) == 301 + (i-1)//2, "lab page " + key)
@@ -121,7 +128,7 @@ def verify(audit):
         rejected = mutations()
         require(len(rejected) == 12, "mutation inventory")
         require(process(COMP, "release_manifest.py", "--check") == manifest, "source changed")
-        return {"release": "book-v6", "runtime": sys.version.split()[0], "audit": audit, "tests": report["tests"],
+        return {"release": "book-v7", "runtime": sys.version.split()[0], "audit": audit, "tests": report["tests"],
                 "cards": count, "card_examples": len(data["card_examples"]),
                 "printed_views": len(data["generated_book_views"]), "replayed_records": len(records),
                 "mutations_rejected": len(rejected), "companion_unchanged": True, "mutations": rejected}
